@@ -1,1 +1,8710 @@
-{"status":"awaiting_verified_dataset","expectedCount":1450,"wards":[],"schema":{"id":"string","name":"string","constituencyId":"string","countyCode":"string"}}
+{
+  "status": "historical_2022_baseline",
+  "source": "IEBC Gazette Notice No. 7290 (2022), repackaged by nyimbi/kenya_election_data_2022",
+  "sourceUrl": "https://www.iebc.or.ke/uploads/resources/L7k6ob1bau.pdf",
+  "upstreamDataUrl": "https://github.com/nyimbi/kenya_election_data_2022",
+  "disclaimer": "Historical administrative hierarchy; not a 2027 register or polling-station assignment.",
+  "expectedCount": 1450,
+  "wards": [
+    {
+      "id": "1",
+      "name": "Port Reitz",
+      "countyCode": "001",
+      "constituencyId": "1"
+    },
+    {
+      "id": "2",
+      "name": "Kipevu",
+      "countyCode": "001",
+      "constituencyId": "1"
+    },
+    {
+      "id": "3",
+      "name": "Airport",
+      "countyCode": "001",
+      "constituencyId": "1"
+    },
+    {
+      "id": "4",
+      "name": "Changamwe",
+      "countyCode": "001",
+      "constituencyId": "1"
+    },
+    {
+      "id": "5",
+      "name": "Chaani",
+      "countyCode": "001",
+      "constituencyId": "1"
+    },
+    {
+      "id": "6",
+      "name": "Jomvu Kuu",
+      "countyCode": "001",
+      "constituencyId": "2"
+    },
+    {
+      "id": "7",
+      "name": "Miritini",
+      "countyCode": "001",
+      "constituencyId": "2"
+    },
+    {
+      "id": "8",
+      "name": "Mikindani",
+      "countyCode": "001",
+      "constituencyId": "2"
+    },
+    {
+      "id": "9",
+      "name": "Mjambere",
+      "countyCode": "001",
+      "constituencyId": "3"
+    },
+    {
+      "id": "10",
+      "name": "Junda",
+      "countyCode": "001",
+      "constituencyId": "3"
+    },
+    {
+      "id": "11",
+      "name": "Bamburi",
+      "countyCode": "001",
+      "constituencyId": "3"
+    },
+    {
+      "id": "12",
+      "name": "Mwakirunge",
+      "countyCode": "001",
+      "constituencyId": "3"
+    },
+    {
+      "id": "13",
+      "name": "Mtopanga",
+      "countyCode": "001",
+      "constituencyId": "3"
+    },
+    {
+      "id": "14",
+      "name": "Magogoni",
+      "countyCode": "001",
+      "constituencyId": "3"
+    },
+    {
+      "id": "15",
+      "name": "Shanzu",
+      "countyCode": "001",
+      "constituencyId": "3"
+    },
+    {
+      "id": "16",
+      "name": "Frere Town",
+      "countyCode": "001",
+      "constituencyId": "4"
+    },
+    {
+      "id": "17",
+      "name": "Ziwa la Ng’ombe",
+      "countyCode": "001",
+      "constituencyId": "4"
+    },
+    {
+      "id": "18",
+      "name": "Mkomani",
+      "countyCode": "001",
+      "constituencyId": "4"
+    },
+    {
+      "id": "19",
+      "name": "Kongowea",
+      "countyCode": "001",
+      "constituencyId": "4"
+    },
+    {
+      "id": "20",
+      "name": "Kadzandani",
+      "countyCode": "001",
+      "constituencyId": "4"
+    },
+    {
+      "id": "21",
+      "name": "Mtongwe",
+      "countyCode": "001",
+      "constituencyId": "5"
+    },
+    {
+      "id": "22",
+      "name": "Shika Adabu",
+      "countyCode": "001",
+      "constituencyId": "5"
+    },
+    {
+      "id": "23",
+      "name": "Bofu",
+      "countyCode": "001",
+      "constituencyId": "5"
+    },
+    {
+      "id": "24",
+      "name": "Likoni",
+      "countyCode": "001",
+      "constituencyId": "5"
+    },
+    {
+      "id": "25",
+      "name": "Timbwani",
+      "countyCode": "001",
+      "constituencyId": "5"
+    },
+    {
+      "id": "26",
+      "name": "Mji Wa Kale/Makadara",
+      "countyCode": "001",
+      "constituencyId": "6"
+    },
+    {
+      "id": "27",
+      "name": "Tudor",
+      "countyCode": "001",
+      "constituencyId": "6"
+    },
+    {
+      "id": "28",
+      "name": "Tononoka",
+      "countyCode": "001",
+      "constituencyId": "6"
+    },
+    {
+      "id": "29",
+      "name": "Shimanzi/Ganjoni",
+      "countyCode": "001",
+      "constituencyId": "6"
+    },
+    {
+      "id": "30",
+      "name": "Majengo",
+      "countyCode": "001",
+      "constituencyId": "6"
+    },
+    {
+      "id": "31",
+      "name": "Gombato Bongwe",
+      "countyCode": "002",
+      "constituencyId": "7"
+    },
+    {
+      "id": "32",
+      "name": "Ukunda",
+      "countyCode": "002",
+      "constituencyId": "7"
+    },
+    {
+      "id": "33",
+      "name": "Kinondo",
+      "countyCode": "002",
+      "constituencyId": "7"
+    },
+    {
+      "id": "34",
+      "name": "Ramisi",
+      "countyCode": "002",
+      "constituencyId": "7"
+    },
+    {
+      "id": "35",
+      "name": "Pongwe/Kikoneni",
+      "countyCode": "002",
+      "constituencyId": "8"
+    },
+    {
+      "id": "36",
+      "name": "Dzombo",
+      "countyCode": "002",
+      "constituencyId": "8"
+    },
+    {
+      "id": "37",
+      "name": "Mwereni",
+      "countyCode": "002",
+      "constituencyId": "8"
+    },
+    {
+      "id": "38",
+      "name": "Vanga",
+      "countyCode": "002",
+      "constituencyId": "8"
+    },
+    {
+      "id": "39",
+      "name": "Tsimba Golini",
+      "countyCode": "002",
+      "constituencyId": "9"
+    },
+    {
+      "id": "40",
+      "name": "Waa",
+      "countyCode": "002",
+      "constituencyId": "9"
+    },
+    {
+      "id": "41",
+      "name": "Tiwi",
+      "countyCode": "002",
+      "constituencyId": "9"
+    },
+    {
+      "id": "42",
+      "name": "Kubo South",
+      "countyCode": "002",
+      "constituencyId": "9"
+    },
+    {
+      "id": "43",
+      "name": "Mkongani",
+      "countyCode": "002",
+      "constituencyId": "9"
+    },
+    {
+      "id": "44",
+      "name": "Ndavaya",
+      "countyCode": "002",
+      "constituencyId": "10"
+    },
+    {
+      "id": "45",
+      "name": "Puma",
+      "countyCode": "002",
+      "constituencyId": "10"
+    },
+    {
+      "id": "46",
+      "name": "Kinango",
+      "countyCode": "002",
+      "constituencyId": "10"
+    },
+    {
+      "id": "47",
+      "name": "Mackinnon Road",
+      "countyCode": "002",
+      "constituencyId": "10"
+    },
+    {
+      "id": "48",
+      "name": "Chengoni/Samburu",
+      "countyCode": "002",
+      "constituencyId": "10"
+    },
+    {
+      "id": "49",
+      "name": "Mwavumbo",
+      "countyCode": "002",
+      "constituencyId": "10"
+    },
+    {
+      "id": "50",
+      "name": "Kasemeni",
+      "countyCode": "002",
+      "constituencyId": "10"
+    },
+    {
+      "id": "51",
+      "name": "Tezo",
+      "countyCode": "003",
+      "constituencyId": "11"
+    },
+    {
+      "id": "52",
+      "name": "Sokoni",
+      "countyCode": "003",
+      "constituencyId": "11"
+    },
+    {
+      "id": "53",
+      "name": "Kibarani",
+      "countyCode": "003",
+      "constituencyId": "11"
+    },
+    {
+      "id": "54",
+      "name": "Dabaso",
+      "countyCode": "003",
+      "constituencyId": "11"
+    },
+    {
+      "id": "55",
+      "name": "Matsangoni",
+      "countyCode": "003",
+      "constituencyId": "11"
+    },
+    {
+      "id": "56",
+      "name": "Watamu",
+      "countyCode": "003",
+      "constituencyId": "11"
+    },
+    {
+      "id": "57",
+      "name": "Mnarani",
+      "countyCode": "003",
+      "constituencyId": "11"
+    },
+    {
+      "id": "58",
+      "name": "Junju",
+      "countyCode": "003",
+      "constituencyId": "12"
+    },
+    {
+      "id": "59",
+      "name": "Mwarakaya",
+      "countyCode": "003",
+      "constituencyId": "12"
+    },
+    {
+      "id": "60",
+      "name": "Shimo La Tewa",
+      "countyCode": "003",
+      "constituencyId": "12"
+    },
+    {
+      "id": "61",
+      "name": "Chasimba",
+      "countyCode": "003",
+      "constituencyId": "12"
+    },
+    {
+      "id": "62",
+      "name": "Mtepeni",
+      "countyCode": "003",
+      "constituencyId": "12"
+    },
+    {
+      "id": "63",
+      "name": "Mariakani",
+      "countyCode": "003",
+      "constituencyId": "13"
+    },
+    {
+      "id": "64",
+      "name": "Kayafungo",
+      "countyCode": "003",
+      "constituencyId": "13"
+    },
+    {
+      "id": "65",
+      "name": "Kaloleni",
+      "countyCode": "003",
+      "constituencyId": "13"
+    },
+    {
+      "id": "66",
+      "name": "Mwanamwinga",
+      "countyCode": "003",
+      "constituencyId": "13"
+    },
+    {
+      "id": "67",
+      "name": "Mwawesa",
+      "countyCode": "003",
+      "constituencyId": "14"
+    },
+    {
+      "id": "68",
+      "name": "Ruruma",
+      "countyCode": "003",
+      "constituencyId": "14"
+    },
+    {
+      "id": "69",
+      "name": "Kambe/Ribe",
+      "countyCode": "003",
+      "constituencyId": "14"
+    },
+    {
+      "id": "70",
+      "name": "Rabai/Kisurutini",
+      "countyCode": "003",
+      "constituencyId": "14"
+    },
+    {
+      "id": "71",
+      "name": "Ganze",
+      "countyCode": "003",
+      "constituencyId": "15"
+    },
+    {
+      "id": "72",
+      "name": "Bamba",
+      "countyCode": "003",
+      "constituencyId": "15"
+    },
+    {
+      "id": "73",
+      "name": "Jaribuni",
+      "countyCode": "003",
+      "constituencyId": "15"
+    },
+    {
+      "id": "74",
+      "name": "Sokoke",
+      "countyCode": "003",
+      "constituencyId": "15"
+    },
+    {
+      "id": "75",
+      "name": "Jilore",
+      "countyCode": "003",
+      "constituencyId": "16"
+    },
+    {
+      "id": "76",
+      "name": "Kakuyuni",
+      "countyCode": "003",
+      "constituencyId": "16"
+    },
+    {
+      "id": "77",
+      "name": "Ganda",
+      "countyCode": "003",
+      "constituencyId": "16"
+    },
+    {
+      "id": "78",
+      "name": "Malindi Town",
+      "countyCode": "003",
+      "constituencyId": "16"
+    },
+    {
+      "id": "79",
+      "name": "Shella",
+      "countyCode": "003",
+      "constituencyId": "16"
+    },
+    {
+      "id": "80",
+      "name": "Marafa",
+      "countyCode": "003",
+      "constituencyId": "17"
+    },
+    {
+      "id": "81",
+      "name": "Magarini",
+      "countyCode": "003",
+      "constituencyId": "17"
+    },
+    {
+      "id": "82",
+      "name": "Gongoni",
+      "countyCode": "003",
+      "constituencyId": "17"
+    },
+    {
+      "id": "83",
+      "name": "Adu",
+      "countyCode": "003",
+      "constituencyId": "17"
+    },
+    {
+      "id": "84",
+      "name": "Garashi",
+      "countyCode": "003",
+      "constituencyId": "17"
+    },
+    {
+      "id": "85",
+      "name": "Sabaki",
+      "countyCode": "003",
+      "constituencyId": "17"
+    },
+    {
+      "id": "86",
+      "name": "Kipini East",
+      "countyCode": "004",
+      "constituencyId": "18"
+    },
+    {
+      "id": "87",
+      "name": "Garsen South",
+      "countyCode": "004",
+      "constituencyId": "18"
+    },
+    {
+      "id": "88",
+      "name": "Kipini West",
+      "countyCode": "004",
+      "constituencyId": "18"
+    },
+    {
+      "id": "89",
+      "name": "Garsen Central",
+      "countyCode": "004",
+      "constituencyId": "18"
+    },
+    {
+      "id": "90",
+      "name": "Garsen West",
+      "countyCode": "004",
+      "constituencyId": "18"
+    },
+    {
+      "id": "91",
+      "name": "Garsen North",
+      "countyCode": "004",
+      "constituencyId": "18"
+    },
+    {
+      "id": "92",
+      "name": "Kinakomba",
+      "countyCode": "004",
+      "constituencyId": "19"
+    },
+    {
+      "id": "93",
+      "name": "Mikinduni",
+      "countyCode": "004",
+      "constituencyId": "19"
+    },
+    {
+      "id": "94",
+      "name": "Chewani",
+      "countyCode": "004",
+      "constituencyId": "19"
+    },
+    {
+      "id": "95",
+      "name": "Wayu",
+      "countyCode": "004",
+      "constituencyId": "19"
+    },
+    {
+      "id": "96",
+      "name": "Chewele",
+      "countyCode": "004",
+      "constituencyId": "20"
+    },
+    {
+      "id": "97",
+      "name": "Hirimani",
+      "countyCode": "004",
+      "constituencyId": "20"
+    },
+    {
+      "id": "98",
+      "name": "Bangale",
+      "countyCode": "004",
+      "constituencyId": "20"
+    },
+    {
+      "id": "99",
+      "name": "Sala",
+      "countyCode": "004",
+      "constituencyId": "20"
+    },
+    {
+      "id": "100",
+      "name": "Madogo",
+      "countyCode": "004",
+      "constituencyId": "20"
+    },
+    {
+      "id": "101",
+      "name": "Faza",
+      "countyCode": "005",
+      "constituencyId": "21"
+    },
+    {
+      "id": "102",
+      "name": "Kiunga",
+      "countyCode": "005",
+      "constituencyId": "21"
+    },
+    {
+      "id": "103",
+      "name": "Basuba",
+      "countyCode": "005",
+      "constituencyId": "21"
+    },
+    {
+      "id": "104",
+      "name": "Shella",
+      "countyCode": "005",
+      "constituencyId": "22"
+    },
+    {
+      "id": "105",
+      "name": "Mkomani",
+      "countyCode": "005",
+      "constituencyId": "22"
+    },
+    {
+      "id": "106",
+      "name": "Hindi",
+      "countyCode": "005",
+      "constituencyId": "22"
+    },
+    {
+      "id": "107",
+      "name": "Mkunumbi",
+      "countyCode": "005",
+      "constituencyId": "22"
+    },
+    {
+      "id": "108",
+      "name": "Hongwe",
+      "countyCode": "005",
+      "constituencyId": "22"
+    },
+    {
+      "id": "109",
+      "name": "Witu",
+      "countyCode": "005",
+      "constituencyId": "22"
+    },
+    {
+      "id": "110",
+      "name": "Bahari",
+      "countyCode": "005",
+      "constituencyId": "22"
+    },
+    {
+      "id": "111",
+      "name": "Chala",
+      "countyCode": "006",
+      "constituencyId": "23"
+    },
+    {
+      "id": "112",
+      "name": "Mahoo",
+      "countyCode": "006",
+      "constituencyId": "23"
+    },
+    {
+      "id": "113",
+      "name": "Bomani",
+      "countyCode": "006",
+      "constituencyId": "23"
+    },
+    {
+      "id": "114",
+      "name": "Mboghoni",
+      "countyCode": "006",
+      "constituencyId": "23"
+    },
+    {
+      "id": "115",
+      "name": "Mata",
+      "countyCode": "006",
+      "constituencyId": "23"
+    },
+    {
+      "id": "116",
+      "name": "Wundanyi/Mbale",
+      "countyCode": "006",
+      "constituencyId": "24"
+    },
+    {
+      "id": "117",
+      "name": "Werugha",
+      "countyCode": "006",
+      "constituencyId": "24"
+    },
+    {
+      "id": "118",
+      "name": "Wumingu/Kishushe",
+      "countyCode": "006",
+      "constituencyId": "24"
+    },
+    {
+      "id": "119",
+      "name": "Mwanda/Mgange",
+      "countyCode": "006",
+      "constituencyId": "24"
+    },
+    {
+      "id": "120",
+      "name": "Rong'e",
+      "countyCode": "006",
+      "constituencyId": "25"
+    },
+    {
+      "id": "121",
+      "name": "Mwatate",
+      "countyCode": "006",
+      "constituencyId": "25"
+    },
+    {
+      "id": "122",
+      "name": "Bura",
+      "countyCode": "006",
+      "constituencyId": "25"
+    },
+    {
+      "id": "123",
+      "name": "Chawia",
+      "countyCode": "006",
+      "constituencyId": "25"
+    },
+    {
+      "id": "124",
+      "name": "Wusi/Kishamba",
+      "countyCode": "006",
+      "constituencyId": "25"
+    },
+    {
+      "id": "125",
+      "name": "Mbololo",
+      "countyCode": "006",
+      "constituencyId": "26"
+    },
+    {
+      "id": "126",
+      "name": "Sagalla",
+      "countyCode": "006",
+      "constituencyId": "26"
+    },
+    {
+      "id": "127",
+      "name": "Kaloleni",
+      "countyCode": "006",
+      "constituencyId": "26"
+    },
+    {
+      "id": "128",
+      "name": "Marungu",
+      "countyCode": "006",
+      "constituencyId": "26"
+    },
+    {
+      "id": "129",
+      "name": "Kasigau",
+      "countyCode": "006",
+      "constituencyId": "26"
+    },
+    {
+      "id": "130",
+      "name": "Ngolia",
+      "countyCode": "006",
+      "constituencyId": "26"
+    },
+    {
+      "id": "131",
+      "name": "Waberi",
+      "countyCode": "007",
+      "constituencyId": "27"
+    },
+    {
+      "id": "132",
+      "name": "Galbet",
+      "countyCode": "007",
+      "constituencyId": "27"
+    },
+    {
+      "id": "133",
+      "name": "Township",
+      "countyCode": "007",
+      "constituencyId": "27"
+    },
+    {
+      "id": "134",
+      "name": "Iftin",
+      "countyCode": "007",
+      "constituencyId": "27"
+    },
+    {
+      "id": "135",
+      "name": "Balambala",
+      "countyCode": "007",
+      "constituencyId": "28"
+    },
+    {
+      "id": "136",
+      "name": "Danyere",
+      "countyCode": "007",
+      "constituencyId": "28"
+    },
+    {
+      "id": "137",
+      "name": "Jara Jara",
+      "countyCode": "007",
+      "constituencyId": "28"
+    },
+    {
+      "id": "138",
+      "name": "Saka",
+      "countyCode": "007",
+      "constituencyId": "28"
+    },
+    {
+      "id": "139",
+      "name": "Sankuri",
+      "countyCode": "007",
+      "constituencyId": "28"
+    },
+    {
+      "id": "140",
+      "name": "Modogashe",
+      "countyCode": "007",
+      "constituencyId": "29"
+    },
+    {
+      "id": "141",
+      "name": "Benane",
+      "countyCode": "007",
+      "constituencyId": "29"
+    },
+    {
+      "id": "142",
+      "name": "Goreale",
+      "countyCode": "007",
+      "constituencyId": "29"
+    },
+    {
+      "id": "143",
+      "name": "Maalimin",
+      "countyCode": "007",
+      "constituencyId": "29"
+    },
+    {
+      "id": "144",
+      "name": "Sabena",
+      "countyCode": "007",
+      "constituencyId": "29"
+    },
+    {
+      "id": "145",
+      "name": "Baraki",
+      "countyCode": "007",
+      "constituencyId": "29"
+    },
+    {
+      "id": "146",
+      "name": "Dertu",
+      "countyCode": "007",
+      "constituencyId": "30"
+    },
+    {
+      "id": "147",
+      "name": "Dadaab",
+      "countyCode": "007",
+      "constituencyId": "30"
+    },
+    {
+      "id": "148",
+      "name": "Labasigale",
+      "countyCode": "007",
+      "constituencyId": "30"
+    },
+    {
+      "id": "149",
+      "name": "Damajale",
+      "countyCode": "007",
+      "constituencyId": "30"
+    },
+    {
+      "id": "150",
+      "name": "Liboi",
+      "countyCode": "007",
+      "constituencyId": "30"
+    },
+    {
+      "id": "151",
+      "name": "Abakaile",
+      "countyCode": "007",
+      "constituencyId": "30"
+    },
+    {
+      "id": "152",
+      "name": "Bura",
+      "countyCode": "007",
+      "constituencyId": "31"
+    },
+    {
+      "id": "153",
+      "name": "Dekaharia",
+      "countyCode": "007",
+      "constituencyId": "31"
+    },
+    {
+      "id": "154",
+      "name": "Jarajila",
+      "countyCode": "007",
+      "constituencyId": "31"
+    },
+    {
+      "id": "155",
+      "name": "Fafi",
+      "countyCode": "007",
+      "constituencyId": "31"
+    },
+    {
+      "id": "156",
+      "name": "Nanighi",
+      "countyCode": "007",
+      "constituencyId": "31"
+    },
+    {
+      "id": "157",
+      "name": "Hulugho",
+      "countyCode": "007",
+      "constituencyId": "32"
+    },
+    {
+      "id": "158",
+      "name": "Sangailu",
+      "countyCode": "007",
+      "constituencyId": "32"
+    },
+    {
+      "id": "159",
+      "name": "Ijara",
+      "countyCode": "007",
+      "constituencyId": "32"
+    },
+    {
+      "id": "160",
+      "name": "Masalani",
+      "countyCode": "007",
+      "constituencyId": "32"
+    },
+    {
+      "id": "161",
+      "name": "Gurar",
+      "countyCode": "008",
+      "constituencyId": "33"
+    },
+    {
+      "id": "162",
+      "name": "Bute",
+      "countyCode": "008",
+      "constituencyId": "33"
+    },
+    {
+      "id": "163",
+      "name": "Korondile",
+      "countyCode": "008",
+      "constituencyId": "33"
+    },
+    {
+      "id": "164",
+      "name": "Malkagufu",
+      "countyCode": "008",
+      "constituencyId": "33"
+    },
+    {
+      "id": "165",
+      "name": "Batalu",
+      "countyCode": "008",
+      "constituencyId": "33"
+    },
+    {
+      "id": "166",
+      "name": "Danaba",
+      "countyCode": "008",
+      "constituencyId": "33"
+    },
+    {
+      "id": "167",
+      "name": "Godoma",
+      "countyCode": "008",
+      "constituencyId": "33"
+    },
+    {
+      "id": "168",
+      "name": "Wagberi",
+      "countyCode": "008",
+      "constituencyId": "34"
+    },
+    {
+      "id": "169",
+      "name": "Township",
+      "countyCode": "008",
+      "constituencyId": "34"
+    },
+    {
+      "id": "170",
+      "name": "Barwago",
+      "countyCode": "008",
+      "constituencyId": "34"
+    },
+    {
+      "id": "171",
+      "name": "Khorof/Harar",
+      "countyCode": "008",
+      "constituencyId": "34"
+    },
+    {
+      "id": "172",
+      "name": "Elben",
+      "countyCode": "008",
+      "constituencyId": "35"
+    },
+    {
+      "id": "173",
+      "name": "Sarman",
+      "countyCode": "008",
+      "constituencyId": "35"
+    },
+    {
+      "id": "174",
+      "name": "Tarbaj",
+      "countyCode": "008",
+      "constituencyId": "35"
+    },
+    {
+      "id": "175",
+      "name": "Wargadud",
+      "countyCode": "008",
+      "constituencyId": "35"
+    },
+    {
+      "id": "176",
+      "name": "Arbajahan",
+      "countyCode": "008",
+      "constituencyId": "36"
+    },
+    {
+      "id": "177",
+      "name": "Hadado/Athibohol",
+      "countyCode": "008",
+      "constituencyId": "36"
+    },
+    {
+      "id": "178",
+      "name": "Adamasajide",
+      "countyCode": "008",
+      "constituencyId": "36"
+    },
+    {
+      "id": "179",
+      "name": "Ganyure/Wagalla",
+      "countyCode": "008",
+      "constituencyId": "36"
+    },
+    {
+      "id": "180",
+      "name": "Eldas",
+      "countyCode": "008",
+      "constituencyId": "37"
+    },
+    {
+      "id": "181",
+      "name": "Della",
+      "countyCode": "008",
+      "constituencyId": "37"
+    },
+    {
+      "id": "182",
+      "name": "Lakoley South/Basir",
+      "countyCode": "008",
+      "constituencyId": "37"
+    },
+    {
+      "id": "183",
+      "name": "Elnur/Tula Tula",
+      "countyCode": "008",
+      "constituencyId": "37"
+    },
+    {
+      "id": "184",
+      "name": "Benane",
+      "countyCode": "008",
+      "constituencyId": "38"
+    },
+    {
+      "id": "185",
+      "name": "Burder",
+      "countyCode": "008",
+      "constituencyId": "38"
+    },
+    {
+      "id": "186",
+      "name": "Dadaja Bulla",
+      "countyCode": "008",
+      "constituencyId": "38"
+    },
+    {
+      "id": "187",
+      "name": "Habasswein",
+      "countyCode": "008",
+      "constituencyId": "38"
+    },
+    {
+      "id": "188",
+      "name": "Lagboghol South",
+      "countyCode": "008",
+      "constituencyId": "38"
+    },
+    {
+      "id": "189",
+      "name": "Ibrahim Ure",
+      "countyCode": "008",
+      "constituencyId": "38"
+    },
+    {
+      "id": "190",
+      "name": "Diif",
+      "countyCode": "008",
+      "constituencyId": "38"
+    },
+    {
+      "id": "191",
+      "name": "Takaba South",
+      "countyCode": "009",
+      "constituencyId": "39"
+    },
+    {
+      "id": "192",
+      "name": "Takaba",
+      "countyCode": "009",
+      "constituencyId": "39"
+    },
+    {
+      "id": "193",
+      "name": "Lagsure",
+      "countyCode": "009",
+      "constituencyId": "39"
+    },
+    {
+      "id": "194",
+      "name": "Dandu",
+      "countyCode": "009",
+      "constituencyId": "39"
+    },
+    {
+      "id": "195",
+      "name": "Gither",
+      "countyCode": "009",
+      "constituencyId": "39"
+    },
+    {
+      "id": "196",
+      "name": "Banissa",
+      "countyCode": "009",
+      "constituencyId": "40"
+    },
+    {
+      "id": "197",
+      "name": "Derkhale",
+      "countyCode": "009",
+      "constituencyId": "40"
+    },
+    {
+      "id": "198",
+      "name": "Guba",
+      "countyCode": "009",
+      "constituencyId": "40"
+    },
+    {
+      "id": "199",
+      "name": "Malkamari",
+      "countyCode": "009",
+      "constituencyId": "40"
+    },
+    {
+      "id": "200",
+      "name": "Kiliwehiri",
+      "countyCode": "009",
+      "constituencyId": "40"
+    },
+    {
+      "id": "201",
+      "name": "Ashabito",
+      "countyCode": "009",
+      "constituencyId": "41"
+    },
+    {
+      "id": "202",
+      "name": "Guticha",
+      "countyCode": "009",
+      "constituencyId": "41"
+    },
+    {
+      "id": "203",
+      "name": "Morothile",
+      "countyCode": "009",
+      "constituencyId": "41"
+    },
+    {
+      "id": "204",
+      "name": "Rhamu",
+      "countyCode": "009",
+      "constituencyId": "41"
+    },
+    {
+      "id": "205",
+      "name": "Rhamu-Dimtu",
+      "countyCode": "009",
+      "constituencyId": "41"
+    },
+    {
+      "id": "206",
+      "name": "Wargadud",
+      "countyCode": "009",
+      "constituencyId": "42"
+    },
+    {
+      "id": "207",
+      "name": "Kutulo",
+      "countyCode": "009",
+      "constituencyId": "42"
+    },
+    {
+      "id": "208",
+      "name": "Elwak South",
+      "countyCode": "009",
+      "constituencyId": "42"
+    },
+    {
+      "id": "209",
+      "name": "Elwak North",
+      "countyCode": "009",
+      "constituencyId": "42"
+    },
+    {
+      "id": "210",
+      "name": "Shimbir Fatuma",
+      "countyCode": "009",
+      "constituencyId": "42"
+    },
+    {
+      "id": "211",
+      "name": "Arabia",
+      "countyCode": "009",
+      "constituencyId": "43"
+    },
+    {
+      "id": "212",
+      "name": "Township",
+      "countyCode": "009",
+      "constituencyId": "43"
+    },
+    {
+      "id": "213",
+      "name": "Neboi",
+      "countyCode": "009",
+      "constituencyId": "43"
+    },
+    {
+      "id": "214",
+      "name": "Khalalio",
+      "countyCode": "009",
+      "constituencyId": "43"
+    },
+    {
+      "id": "215",
+      "name": "Libehia",
+      "countyCode": "009",
+      "constituencyId": "43"
+    },
+    {
+      "id": "216",
+      "name": "Sala",
+      "countyCode": "009",
+      "constituencyId": "44"
+    },
+    {
+      "id": "217",
+      "name": "Fino",
+      "countyCode": "009",
+      "constituencyId": "44"
+    },
+    {
+      "id": "218",
+      "name": "Lafey",
+      "countyCode": "009",
+      "constituencyId": "44"
+    },
+    {
+      "id": "219",
+      "name": "Waranqara",
+      "countyCode": "009",
+      "constituencyId": "44"
+    },
+    {
+      "id": "220",
+      "name": "Alango Gof",
+      "countyCode": "009",
+      "constituencyId": "44"
+    },
+    {
+      "id": "221",
+      "name": "Butiye",
+      "countyCode": "010",
+      "constituencyId": "45"
+    },
+    {
+      "id": "222",
+      "name": "Sololo",
+      "countyCode": "010",
+      "constituencyId": "45"
+    },
+    {
+      "id": "223",
+      "name": "Heillu/Manyatta",
+      "countyCode": "010",
+      "constituencyId": "45"
+    },
+    {
+      "id": "224",
+      "name": "Golbo",
+      "countyCode": "010",
+      "constituencyId": "45"
+    },
+    {
+      "id": "225",
+      "name": "Moyale Township",
+      "countyCode": "010",
+      "constituencyId": "45"
+    },
+    {
+      "id": "226",
+      "name": "Uran",
+      "countyCode": "010",
+      "constituencyId": "45"
+    },
+    {
+      "id": "227",
+      "name": "Obbu",
+      "countyCode": "010",
+      "constituencyId": "45"
+    },
+    {
+      "id": "228",
+      "name": "Dukana",
+      "countyCode": "010",
+      "constituencyId": "46"
+    },
+    {
+      "id": "229",
+      "name": "Maikona",
+      "countyCode": "010",
+      "constituencyId": "46"
+    },
+    {
+      "id": "230",
+      "name": "Turbi",
+      "countyCode": "010",
+      "constituencyId": "46"
+    },
+    {
+      "id": "231",
+      "name": "North Horr",
+      "countyCode": "010",
+      "constituencyId": "46"
+    },
+    {
+      "id": "232",
+      "name": "Illeret",
+      "countyCode": "010",
+      "constituencyId": "46"
+    },
+    {
+      "id": "233",
+      "name": "Sagante/Jaldesa",
+      "countyCode": "010",
+      "constituencyId": "47"
+    },
+    {
+      "id": "234",
+      "name": "Karare",
+      "countyCode": "010",
+      "constituencyId": "47"
+    },
+    {
+      "id": "235",
+      "name": "Marsabit Central",
+      "countyCode": "010",
+      "constituencyId": "47"
+    },
+    {
+      "id": "236",
+      "name": "Loiyangalani",
+      "countyCode": "010",
+      "constituencyId": "48"
+    },
+    {
+      "id": "237",
+      "name": "Kargi/South Horr",
+      "countyCode": "010",
+      "constituencyId": "48"
+    },
+    {
+      "id": "238",
+      "name": "Korr/Ngurunit",
+      "countyCode": "010",
+      "constituencyId": "48"
+    },
+    {
+      "id": "239",
+      "name": "Logo Logo",
+      "countyCode": "010",
+      "constituencyId": "48"
+    },
+    {
+      "id": "240",
+      "name": "Laisamis",
+      "countyCode": "010",
+      "constituencyId": "48"
+    },
+    {
+      "id": "241",
+      "name": "Wabera",
+      "countyCode": "011",
+      "constituencyId": "49"
+    },
+    {
+      "id": "242",
+      "name": "Bulla Pesa",
+      "countyCode": "011",
+      "constituencyId": "49"
+    },
+    {
+      "id": "243",
+      "name": "Chari",
+      "countyCode": "011",
+      "constituencyId": "49"
+    },
+    {
+      "id": "244",
+      "name": "Cherab",
+      "countyCode": "011",
+      "constituencyId": "49"
+    },
+    {
+      "id": "245",
+      "name": "Ngare Mara",
+      "countyCode": "011",
+      "constituencyId": "49"
+    },
+    {
+      "id": "246",
+      "name": "Burat",
+      "countyCode": "011",
+      "constituencyId": "49"
+    },
+    {
+      "id": "247",
+      "name": "Oldo/Nyiro",
+      "countyCode": "011",
+      "constituencyId": "49"
+    },
+    {
+      "id": "248",
+      "name": "Garbatulla",
+      "countyCode": "011",
+      "constituencyId": "50"
+    },
+    {
+      "id": "249",
+      "name": "Kinna",
+      "countyCode": "011",
+      "constituencyId": "50"
+    },
+    {
+      "id": "250",
+      "name": "Sericho",
+      "countyCode": "011",
+      "constituencyId": "50"
+    },
+    {
+      "id": "251",
+      "name": "Maua",
+      "countyCode": "012",
+      "constituencyId": "51"
+    },
+    {
+      "id": "252",
+      "name": "Kiegoi/Antubochiu",
+      "countyCode": "012",
+      "constituencyId": "51"
+    },
+    {
+      "id": "253",
+      "name": "Athiru Gaiti",
+      "countyCode": "012",
+      "constituencyId": "51"
+    },
+    {
+      "id": "254",
+      "name": "Akachiu",
+      "countyCode": "012",
+      "constituencyId": "51"
+    },
+    {
+      "id": "255",
+      "name": "Kanuni",
+      "countyCode": "012",
+      "constituencyId": "51"
+    },
+    {
+      "id": "256",
+      "name": "Akirang'ondu",
+      "countyCode": "012",
+      "constituencyId": "52"
+    },
+    {
+      "id": "257",
+      "name": "Athiru Ruujine",
+      "countyCode": "012",
+      "constituencyId": "52"
+    },
+    {
+      "id": "258",
+      "name": "Igembe East",
+      "countyCode": "012",
+      "constituencyId": "52"
+    },
+    {
+      "id": "259",
+      "name": "Njia",
+      "countyCode": "012",
+      "constituencyId": "52"
+    },
+    {
+      "id": "260",
+      "name": "Kangeta",
+      "countyCode": "012",
+      "constituencyId": "52"
+    },
+    {
+      "id": "261",
+      "name": "Antuambui",
+      "countyCode": "012",
+      "constituencyId": "53"
+    },
+    {
+      "id": "262",
+      "name": "Ntunene",
+      "countyCode": "012",
+      "constituencyId": "53"
+    },
+    {
+      "id": "263",
+      "name": "Antubetwe Kiongo",
+      "countyCode": "012",
+      "constituencyId": "53"
+    },
+    {
+      "id": "264",
+      "name": "Naathu",
+      "countyCode": "012",
+      "constituencyId": "53"
+    },
+    {
+      "id": "265",
+      "name": "Amwathi",
+      "countyCode": "012",
+      "constituencyId": "53"
+    },
+    {
+      "id": "266",
+      "name": "Athwana",
+      "countyCode": "012",
+      "constituencyId": "54"
+    },
+    {
+      "id": "267",
+      "name": "Akithii",
+      "countyCode": "012",
+      "constituencyId": "54"
+    },
+    {
+      "id": "268",
+      "name": "Kianjai",
+      "countyCode": "012",
+      "constituencyId": "54"
+    },
+    {
+      "id": "269",
+      "name": "Nkomo",
+      "countyCode": "012",
+      "constituencyId": "54"
+    },
+    {
+      "id": "270",
+      "name": "Mbeu",
+      "countyCode": "012",
+      "constituencyId": "54"
+    },
+    {
+      "id": "271",
+      "name": "Thangatha",
+      "countyCode": "012",
+      "constituencyId": "55"
+    },
+    {
+      "id": "272",
+      "name": "Mikinduri",
+      "countyCode": "012",
+      "constituencyId": "55"
+    },
+    {
+      "id": "273",
+      "name": "Kiguchwa",
+      "countyCode": "012",
+      "constituencyId": "55"
+    },
+    {
+      "id": "274",
+      "name": "Muthara",
+      "countyCode": "012",
+      "constituencyId": "55"
+    },
+    {
+      "id": "275",
+      "name": "Karama",
+      "countyCode": "012",
+      "constituencyId": "55"
+    },
+    {
+      "id": "276",
+      "name": "Municipality",
+      "countyCode": "012",
+      "constituencyId": "56"
+    },
+    {
+      "id": "277",
+      "name": "Ntima East",
+      "countyCode": "012",
+      "constituencyId": "56"
+    },
+    {
+      "id": "278",
+      "name": "Ntima West",
+      "countyCode": "012",
+      "constituencyId": "56"
+    },
+    {
+      "id": "279",
+      "name": "Nyaki West",
+      "countyCode": "012",
+      "constituencyId": "56"
+    },
+    {
+      "id": "280",
+      "name": "Nyaki East",
+      "countyCode": "012",
+      "constituencyId": "56"
+    },
+    {
+      "id": "281",
+      "name": "Timau",
+      "countyCode": "012",
+      "constituencyId": "57"
+    },
+    {
+      "id": "282",
+      "name": "Kisima",
+      "countyCode": "012",
+      "constituencyId": "57"
+    },
+    {
+      "id": "283",
+      "name": "Kiirua/Naari",
+      "countyCode": "012",
+      "constituencyId": "57"
+    },
+    {
+      "id": "284",
+      "name": "Ruiri/Rwarera",
+      "countyCode": "012",
+      "constituencyId": "57"
+    },
+    {
+      "id": "285",
+      "name": "Mwanganthia",
+      "countyCode": "012",
+      "constituencyId": "58"
+    },
+    {
+      "id": "286",
+      "name": "Abothuguchi Central",
+      "countyCode": "012",
+      "constituencyId": "58"
+    },
+    {
+      "id": "287",
+      "name": "Abothuguchi West",
+      "countyCode": "012",
+      "constituencyId": "58"
+    },
+    {
+      "id": "288",
+      "name": "Kiagu",
+      "countyCode": "012",
+      "constituencyId": "58"
+    },
+    {
+      "id": "289",
+      "name": "Kibirichia",
+      "countyCode": "012",
+      "constituencyId": "57"
+    },
+    {
+      "id": "290",
+      "name": "Mitunguu",
+      "countyCode": "012",
+      "constituencyId": "59"
+    },
+    {
+      "id": "291",
+      "name": "Igoji East",
+      "countyCode": "012",
+      "constituencyId": "59"
+    },
+    {
+      "id": "292",
+      "name": "Igoji West",
+      "countyCode": "012",
+      "constituencyId": "59"
+    },
+    {
+      "id": "293",
+      "name": "Abogeta East",
+      "countyCode": "012",
+      "constituencyId": "59"
+    },
+    {
+      "id": "294",
+      "name": "Abogeta West",
+      "countyCode": "012",
+      "constituencyId": "59"
+    },
+    {
+      "id": "295",
+      "name": "Nkuene",
+      "countyCode": "012",
+      "constituencyId": "59"
+    },
+    {
+      "id": "296",
+      "name": "Mitheru",
+      "countyCode": "013",
+      "constituencyId": "60"
+    },
+    {
+      "id": "297",
+      "name": "Muthambi",
+      "countyCode": "013",
+      "constituencyId": "60"
+    },
+    {
+      "id": "298",
+      "name": "Mwimbi",
+      "countyCode": "013",
+      "constituencyId": "60"
+    },
+    {
+      "id": "299",
+      "name": "Ganga",
+      "countyCode": "013",
+      "constituencyId": "60"
+    },
+    {
+      "id": "300",
+      "name": "Chogoria",
+      "countyCode": "013",
+      "constituencyId": "60"
+    },
+    {
+      "id": "301",
+      "name": "Mariani",
+      "countyCode": "013",
+      "constituencyId": "61"
+    },
+    {
+      "id": "302",
+      "name": "Karingani",
+      "countyCode": "013",
+      "constituencyId": "61"
+    },
+    {
+      "id": "303",
+      "name": "Magumoni",
+      "countyCode": "013",
+      "constituencyId": "61"
+    },
+    {
+      "id": "304",
+      "name": "Mugwe",
+      "countyCode": "013",
+      "constituencyId": "61"
+    },
+    {
+      "id": "305",
+      "name": "Igambang'ombe",
+      "countyCode": "013",
+      "constituencyId": "61"
+    },
+    {
+      "id": "306",
+      "name": "Gatunga",
+      "countyCode": "013",
+      "constituencyId": "62"
+    },
+    {
+      "id": "307",
+      "name": "Mukothima",
+      "countyCode": "013",
+      "constituencyId": "62"
+    },
+    {
+      "id": "308",
+      "name": "Nkondi",
+      "countyCode": "013",
+      "constituencyId": "62"
+    },
+    {
+      "id": "309",
+      "name": "Chiakariga",
+      "countyCode": "013",
+      "constituencyId": "62"
+    },
+    {
+      "id": "310",
+      "name": "Marimanti",
+      "countyCode": "013",
+      "constituencyId": "62"
+    },
+    {
+      "id": "311",
+      "name": "Ruguru/Ngandori",
+      "countyCode": "014",
+      "constituencyId": "63"
+    },
+    {
+      "id": "312",
+      "name": "Kithimu",
+      "countyCode": "014",
+      "constituencyId": "63"
+    },
+    {
+      "id": "313",
+      "name": "Nginda",
+      "countyCode": "014",
+      "constituencyId": "63"
+    },
+    {
+      "id": "314",
+      "name": "Mbeti North",
+      "countyCode": "014",
+      "constituencyId": "63"
+    },
+    {
+      "id": "315",
+      "name": "Kirimari",
+      "countyCode": "014",
+      "constituencyId": "63"
+    },
+    {
+      "id": "316",
+      "name": "Gaturi South",
+      "countyCode": "014",
+      "constituencyId": "63"
+    },
+    {
+      "id": "317",
+      "name": "Gaturi North",
+      "countyCode": "014",
+      "constituencyId": "64"
+    },
+    {
+      "id": "318",
+      "name": "Kagaari South",
+      "countyCode": "014",
+      "constituencyId": "64"
+    },
+    {
+      "id": "319",
+      "name": "Central Ward",
+      "countyCode": "014",
+      "constituencyId": "64"
+    },
+    {
+      "id": "320",
+      "name": "Kagaari North",
+      "countyCode": "014",
+      "constituencyId": "64"
+    },
+    {
+      "id": "321",
+      "name": "Kyeni North",
+      "countyCode": "014",
+      "constituencyId": "64"
+    },
+    {
+      "id": "322",
+      "name": "Kyeni South",
+      "countyCode": "014",
+      "constituencyId": "64"
+    },
+    {
+      "id": "323",
+      "name": "Mwea",
+      "countyCode": "014",
+      "constituencyId": "65"
+    },
+    {
+      "id": "324",
+      "name": "Makima",
+      "countyCode": "014",
+      "constituencyId": "65"
+    },
+    {
+      "id": "325",
+      "name": "Mbeti South",
+      "countyCode": "014",
+      "constituencyId": "65"
+    },
+    {
+      "id": "326",
+      "name": "Mavuria",
+      "countyCode": "014",
+      "constituencyId": "65"
+    },
+    {
+      "id": "327",
+      "name": "Kiambere",
+      "countyCode": "014",
+      "constituencyId": "65"
+    },
+    {
+      "id": "328",
+      "name": "Nthawa",
+      "countyCode": "014",
+      "constituencyId": "66"
+    },
+    {
+      "id": "329",
+      "name": "Muminji",
+      "countyCode": "014",
+      "constituencyId": "66"
+    },
+    {
+      "id": "330",
+      "name": "Evurore",
+      "countyCode": "014",
+      "constituencyId": "66"
+    },
+    {
+      "id": "331",
+      "name": "Ngomeni",
+      "countyCode": "015",
+      "constituencyId": "67"
+    },
+    {
+      "id": "332",
+      "name": "Kyuso",
+      "countyCode": "015",
+      "constituencyId": "67"
+    },
+    {
+      "id": "333",
+      "name": "Mumoni",
+      "countyCode": "015",
+      "constituencyId": "67"
+    },
+    {
+      "id": "334",
+      "name": "Tseikuru",
+      "countyCode": "015",
+      "constituencyId": "67"
+    },
+    {
+      "id": "335",
+      "name": "Tharaka",
+      "countyCode": "015",
+      "constituencyId": "67"
+    },
+    {
+      "id": "336",
+      "name": "Kyome/Thaana",
+      "countyCode": "015",
+      "constituencyId": "68"
+    },
+    {
+      "id": "337",
+      "name": "Nguutani",
+      "countyCode": "015",
+      "constituencyId": "68"
+    },
+    {
+      "id": "338",
+      "name": "Migwani",
+      "countyCode": "015",
+      "constituencyId": "68"
+    },
+    {
+      "id": "339",
+      "name": "Kiomo/Kyethani",
+      "countyCode": "015",
+      "constituencyId": "68"
+    },
+    {
+      "id": "340",
+      "name": "Central",
+      "countyCode": "015",
+      "constituencyId": "69"
+    },
+    {
+      "id": "341",
+      "name": "Kivou",
+      "countyCode": "015",
+      "constituencyId": "69"
+    },
+    {
+      "id": "342",
+      "name": "Nguni",
+      "countyCode": "015",
+      "constituencyId": "69"
+    },
+    {
+      "id": "343",
+      "name": "Nuu",
+      "countyCode": "015",
+      "constituencyId": "69"
+    },
+    {
+      "id": "344",
+      "name": "Mui",
+      "countyCode": "015",
+      "constituencyId": "69"
+    },
+    {
+      "id": "345",
+      "name": "Waita",
+      "countyCode": "015",
+      "constituencyId": "69"
+    },
+    {
+      "id": "346",
+      "name": "Mutonguni",
+      "countyCode": "015",
+      "constituencyId": "70"
+    },
+    {
+      "id": "347",
+      "name": "Kauwi",
+      "countyCode": "015",
+      "constituencyId": "70"
+    },
+    {
+      "id": "348",
+      "name": "Matinyani",
+      "countyCode": "015",
+      "constituencyId": "70"
+    },
+    {
+      "id": "349",
+      "name": "Kwa Mutonga/Kithumula",
+      "countyCode": "015",
+      "constituencyId": "70"
+    },
+    {
+      "id": "350",
+      "name": "Kisasi",
+      "countyCode": "015",
+      "constituencyId": "71"
+    },
+    {
+      "id": "351",
+      "name": "Mbitini",
+      "countyCode": "015",
+      "constituencyId": "71"
+    },
+    {
+      "id": "352",
+      "name": "Kwavonza/Yatta",
+      "countyCode": "015",
+      "constituencyId": "71"
+    },
+    {
+      "id": "353",
+      "name": "Kanyangi",
+      "countyCode": "015",
+      "constituencyId": "71"
+    },
+    {
+      "id": "354",
+      "name": "Miambani",
+      "countyCode": "015",
+      "constituencyId": "72"
+    },
+    {
+      "id": "355",
+      "name": "Township",
+      "countyCode": "015",
+      "constituencyId": "72"
+    },
+    {
+      "id": "356",
+      "name": "Kyangwithya West",
+      "countyCode": "015",
+      "constituencyId": "72"
+    },
+    {
+      "id": "357",
+      "name": "Mulango",
+      "countyCode": "015",
+      "constituencyId": "72"
+    },
+    {
+      "id": "358",
+      "name": "Kyangwithya East",
+      "countyCode": "015",
+      "constituencyId": "72"
+    },
+    {
+      "id": "359",
+      "name": "Zombe/Mwitika",
+      "countyCode": "015",
+      "constituencyId": "73"
+    },
+    {
+      "id": "360",
+      "name": "Nzambani",
+      "countyCode": "015",
+      "constituencyId": "73"
+    },
+    {
+      "id": "361",
+      "name": "Chuluni",
+      "countyCode": "015",
+      "constituencyId": "73"
+    },
+    {
+      "id": "362",
+      "name": "Voo/Kyamatu",
+      "countyCode": "015",
+      "constituencyId": "73"
+    },
+    {
+      "id": "363",
+      "name": "Endau/Malalani",
+      "countyCode": "015",
+      "constituencyId": "73"
+    },
+    {
+      "id": "364",
+      "name": "Mutito/Kaliku",
+      "countyCode": "015",
+      "constituencyId": "73"
+    },
+    {
+      "id": "365",
+      "name": "Ikanga/Kyatune",
+      "countyCode": "015",
+      "constituencyId": "74"
+    },
+    {
+      "id": "366",
+      "name": "Mutomo",
+      "countyCode": "015",
+      "constituencyId": "74"
+    },
+    {
+      "id": "367",
+      "name": "Mutha",
+      "countyCode": "015",
+      "constituencyId": "74"
+    },
+    {
+      "id": "368",
+      "name": "Ikutha",
+      "countyCode": "015",
+      "constituencyId": "74"
+    },
+    {
+      "id": "369",
+      "name": "Kanziko",
+      "countyCode": "015",
+      "constituencyId": "74"
+    },
+    {
+      "id": "370",
+      "name": "Athi",
+      "countyCode": "015",
+      "constituencyId": "74"
+    },
+    {
+      "id": "371",
+      "name": "Kivaa",
+      "countyCode": "016",
+      "constituencyId": "75"
+    },
+    {
+      "id": "372",
+      "name": "Masinga Central",
+      "countyCode": "016",
+      "constituencyId": "75"
+    },
+    {
+      "id": "373",
+      "name": "Ekalakala",
+      "countyCode": "016",
+      "constituencyId": "75"
+    },
+    {
+      "id": "374",
+      "name": "Muthesya",
+      "countyCode": "016",
+      "constituencyId": "75"
+    },
+    {
+      "id": "375",
+      "name": "Ndithini",
+      "countyCode": "016",
+      "constituencyId": "75"
+    },
+    {
+      "id": "376",
+      "name": "Ndalani",
+      "countyCode": "016",
+      "constituencyId": "76"
+    },
+    {
+      "id": "377",
+      "name": "Matuu",
+      "countyCode": "016",
+      "constituencyId": "76"
+    },
+    {
+      "id": "378",
+      "name": "Kithimani",
+      "countyCode": "016",
+      "constituencyId": "76"
+    },
+    {
+      "id": "379",
+      "name": "Ikombe",
+      "countyCode": "016",
+      "constituencyId": "76"
+    },
+    {
+      "id": "380",
+      "name": "Katangi",
+      "countyCode": "016",
+      "constituencyId": "76"
+    },
+    {
+      "id": "381",
+      "name": "Kangundo North",
+      "countyCode": "016",
+      "constituencyId": "77"
+    },
+    {
+      "id": "382",
+      "name": "Kangundo Central",
+      "countyCode": "016",
+      "constituencyId": "77"
+    },
+    {
+      "id": "383",
+      "name": "Kangundo East",
+      "countyCode": "016",
+      "constituencyId": "77"
+    },
+    {
+      "id": "384",
+      "name": "Kangundo West",
+      "countyCode": "016",
+      "constituencyId": "77"
+    },
+    {
+      "id": "385",
+      "name": "Tala",
+      "countyCode": "016",
+      "constituencyId": "78"
+    },
+    {
+      "id": "386",
+      "name": "Matungulu North",
+      "countyCode": "016",
+      "constituencyId": "78"
+    },
+    {
+      "id": "387",
+      "name": "Matungulu East",
+      "countyCode": "016",
+      "constituencyId": "78"
+    },
+    {
+      "id": "388",
+      "name": "Matungulu West",
+      "countyCode": "016",
+      "constituencyId": "78"
+    },
+    {
+      "id": "389",
+      "name": "Kyeleni",
+      "countyCode": "016",
+      "constituencyId": "78"
+    },
+    {
+      "id": "390",
+      "name": "Mitaboni",
+      "countyCode": "016",
+      "constituencyId": "79"
+    },
+    {
+      "id": "391",
+      "name": "Kathiani Central",
+      "countyCode": "016",
+      "constituencyId": "79"
+    },
+    {
+      "id": "392",
+      "name": "Upper Kaewa/Iveti",
+      "countyCode": "016",
+      "constituencyId": "79"
+    },
+    {
+      "id": "393",
+      "name": "Lower Kaewa/Kaani",
+      "countyCode": "016",
+      "constituencyId": "79"
+    },
+    {
+      "id": "394",
+      "name": "Athi River",
+      "countyCode": "016",
+      "constituencyId": "80"
+    },
+    {
+      "id": "395",
+      "name": "Kinanie",
+      "countyCode": "016",
+      "constituencyId": "80"
+    },
+    {
+      "id": "396",
+      "name": "Muthwani",
+      "countyCode": "016",
+      "constituencyId": "80"
+    },
+    {
+      "id": "397",
+      "name": "Syokimau/Mulolongo",
+      "countyCode": "016",
+      "constituencyId": "80"
+    },
+    {
+      "id": "398",
+      "name": "Kalama",
+      "countyCode": "016",
+      "constituencyId": "81"
+    },
+    {
+      "id": "399",
+      "name": "Mua",
+      "countyCode": "016",
+      "constituencyId": "81"
+    },
+    {
+      "id": "400",
+      "name": "Mutituni",
+      "countyCode": "016",
+      "constituencyId": "81"
+    },
+    {
+      "id": "401",
+      "name": "Machakos Central",
+      "countyCode": "016",
+      "constituencyId": "81"
+    },
+    {
+      "id": "402",
+      "name": "Mumbuni North",
+      "countyCode": "016",
+      "constituencyId": "81"
+    },
+    {
+      "id": "403",
+      "name": "Muvuti/Kiima-Kimwe",
+      "countyCode": "016",
+      "constituencyId": "81"
+    },
+    {
+      "id": "404",
+      "name": "Kola",
+      "countyCode": "016",
+      "constituencyId": "81"
+    },
+    {
+      "id": "405",
+      "name": "Mbiuni",
+      "countyCode": "016",
+      "constituencyId": "82"
+    },
+    {
+      "id": "406",
+      "name": "Makutano/ Mwala",
+      "countyCode": "016",
+      "constituencyId": "82"
+    },
+    {
+      "id": "407",
+      "name": "Masii",
+      "countyCode": "016",
+      "constituencyId": "82"
+    },
+    {
+      "id": "408",
+      "name": "Muthetheni",
+      "countyCode": "016",
+      "constituencyId": "82"
+    },
+    {
+      "id": "409",
+      "name": "Wamunyu",
+      "countyCode": "016",
+      "constituencyId": "82"
+    },
+    {
+      "id": "410",
+      "name": "Kibauni",
+      "countyCode": "016",
+      "constituencyId": "82"
+    },
+    {
+      "id": "411",
+      "name": "Tulimani",
+      "countyCode": "017",
+      "constituencyId": "83"
+    },
+    {
+      "id": "412",
+      "name": "Mbooni",
+      "countyCode": "017",
+      "constituencyId": "83"
+    },
+    {
+      "id": "413",
+      "name": "Kithungo/Kitundu",
+      "countyCode": "017",
+      "constituencyId": "83"
+    },
+    {
+      "id": "414",
+      "name": "Kiteta/Kisau",
+      "countyCode": "017",
+      "constituencyId": "83"
+    },
+    {
+      "id": "415",
+      "name": "Waia-Kako",
+      "countyCode": "017",
+      "constituencyId": "83"
+    },
+    {
+      "id": "416",
+      "name": "Kalawa",
+      "countyCode": "017",
+      "constituencyId": "83"
+    },
+    {
+      "id": "417",
+      "name": "Kasikeu",
+      "countyCode": "017",
+      "constituencyId": "84"
+    },
+    {
+      "id": "418",
+      "name": "Mukaa",
+      "countyCode": "017",
+      "constituencyId": "84"
+    },
+    {
+      "id": "419",
+      "name": "Kiima Kiu/Kalanzoni",
+      "countyCode": "017",
+      "constituencyId": "84"
+    },
+    {
+      "id": "420",
+      "name": "Ukia",
+      "countyCode": "017",
+      "constituencyId": "85"
+    },
+    {
+      "id": "421",
+      "name": "Kee",
+      "countyCode": "017",
+      "constituencyId": "85"
+    },
+    {
+      "id": "422",
+      "name": "Kilungu",
+      "countyCode": "017",
+      "constituencyId": "85"
+    },
+    {
+      "id": "423",
+      "name": "Ilima",
+      "countyCode": "017",
+      "constituencyId": "85"
+    },
+    {
+      "id": "424",
+      "name": "Wote",
+      "countyCode": "017",
+      "constituencyId": "86"
+    },
+    {
+      "id": "425",
+      "name": "Muvau/Kikuumini",
+      "countyCode": "017",
+      "constituencyId": "86"
+    },
+    {
+      "id": "426",
+      "name": "Mavindini",
+      "countyCode": "017",
+      "constituencyId": "86"
+    },
+    {
+      "id": "427",
+      "name": "Kitise/Kithuki",
+      "countyCode": "017",
+      "constituencyId": "86"
+    },
+    {
+      "id": "428",
+      "name": "Kathonzweni",
+      "countyCode": "017",
+      "constituencyId": "86"
+    },
+    {
+      "id": "429",
+      "name": "Nzaui/Kilili/Kalamba",
+      "countyCode": "017",
+      "constituencyId": "86"
+    },
+    {
+      "id": "430",
+      "name": "Mbitini",
+      "countyCode": "017",
+      "constituencyId": "86"
+    },
+    {
+      "id": "431",
+      "name": "Makindu",
+      "countyCode": "017",
+      "constituencyId": "87"
+    },
+    {
+      "id": "432",
+      "name": "Nguumo",
+      "countyCode": "017",
+      "constituencyId": "87"
+    },
+    {
+      "id": "433",
+      "name": "Kikumbulyu North",
+      "countyCode": "017",
+      "constituencyId": "87"
+    },
+    {
+      "id": "434",
+      "name": "Kikumbulyu South",
+      "countyCode": "017",
+      "constituencyId": "87"
+    },
+    {
+      "id": "435",
+      "name": "Nguu/Masumba",
+      "countyCode": "017",
+      "constituencyId": "87"
+    },
+    {
+      "id": "436",
+      "name": "Emali/Mulala",
+      "countyCode": "017",
+      "constituencyId": "87"
+    },
+    {
+      "id": "437",
+      "name": "Masongaleni",
+      "countyCode": "017",
+      "constituencyId": "88"
+    },
+    {
+      "id": "438",
+      "name": "Mtito Andei",
+      "countyCode": "017",
+      "constituencyId": "88"
+    },
+    {
+      "id": "439",
+      "name": "Thange",
+      "countyCode": "017",
+      "constituencyId": "88"
+    },
+    {
+      "id": "440",
+      "name": "Ivingoni/Nzambani",
+      "countyCode": "017",
+      "constituencyId": "88"
+    },
+    {
+      "id": "441",
+      "name": "Engineer",
+      "countyCode": "018",
+      "constituencyId": "89"
+    },
+    {
+      "id": "442",
+      "name": "Gathara",
+      "countyCode": "018",
+      "constituencyId": "89"
+    },
+    {
+      "id": "443",
+      "name": "North Kinangop",
+      "countyCode": "018",
+      "constituencyId": "89"
+    },
+    {
+      "id": "444",
+      "name": "Murungaru",
+      "countyCode": "018",
+      "constituencyId": "89"
+    },
+    {
+      "id": "445",
+      "name": "Njabini/Kiburu",
+      "countyCode": "018",
+      "constituencyId": "89"
+    },
+    {
+      "id": "446",
+      "name": "Nyakio",
+      "countyCode": "018",
+      "constituencyId": "89"
+    },
+    {
+      "id": "447",
+      "name": "Githabai",
+      "countyCode": "018",
+      "constituencyId": "89"
+    },
+    {
+      "id": "448",
+      "name": "Magumu",
+      "countyCode": "018",
+      "constituencyId": "89"
+    },
+    {
+      "id": "449",
+      "name": "Wanjohi",
+      "countyCode": "018",
+      "constituencyId": "90"
+    },
+    {
+      "id": "450",
+      "name": "Kipipiri",
+      "countyCode": "018",
+      "constituencyId": "90"
+    },
+    {
+      "id": "451",
+      "name": "Geta",
+      "countyCode": "018",
+      "constituencyId": "90"
+    },
+    {
+      "id": "452",
+      "name": "Githioro",
+      "countyCode": "018",
+      "constituencyId": "90"
+    },
+    {
+      "id": "453",
+      "name": "Karau",
+      "countyCode": "018",
+      "constituencyId": "91"
+    },
+    {
+      "id": "454",
+      "name": "Kanjuiri Range",
+      "countyCode": "018",
+      "constituencyId": "91"
+    },
+    {
+      "id": "455",
+      "name": "Mirangine",
+      "countyCode": "018",
+      "constituencyId": "91"
+    },
+    {
+      "id": "456",
+      "name": "Kaimbaga",
+      "countyCode": "018",
+      "constituencyId": "91"
+    },
+    {
+      "id": "457",
+      "name": "Rurii",
+      "countyCode": "018",
+      "constituencyId": "91"
+    },
+    {
+      "id": "458",
+      "name": "Gathanji",
+      "countyCode": "018",
+      "constituencyId": "92"
+    },
+    {
+      "id": "459",
+      "name": "Gatimu",
+      "countyCode": "018",
+      "constituencyId": "92"
+    },
+    {
+      "id": "460",
+      "name": "Weru",
+      "countyCode": "018",
+      "constituencyId": "92"
+    },
+    {
+      "id": "461",
+      "name": "Charagita",
+      "countyCode": "018",
+      "constituencyId": "92"
+    },
+    {
+      "id": "462",
+      "name": "Leshau/Pondo",
+      "countyCode": "018",
+      "constituencyId": "93"
+    },
+    {
+      "id": "463",
+      "name": "Kiriita",
+      "countyCode": "018",
+      "constituencyId": "93"
+    },
+    {
+      "id": "464",
+      "name": "Central",
+      "countyCode": "018",
+      "constituencyId": "93"
+    },
+    {
+      "id": "465",
+      "name": "Shamata",
+      "countyCode": "018",
+      "constituencyId": "93"
+    },
+    {
+      "id": "466",
+      "name": "Dedan Kimanthi",
+      "countyCode": "019",
+      "constituencyId": "94"
+    },
+    {
+      "id": "467",
+      "name": "Wamagana",
+      "countyCode": "019",
+      "constituencyId": "94"
+    },
+    {
+      "id": "468",
+      "name": "Aguthi-Gaaki",
+      "countyCode": "019",
+      "constituencyId": "94"
+    },
+    {
+      "id": "469",
+      "name": "Mweiga",
+      "countyCode": "019",
+      "constituencyId": "95"
+    },
+    {
+      "id": "470",
+      "name": "Naromoru Kiamathaga",
+      "countyCode": "019",
+      "constituencyId": "95"
+    },
+    {
+      "id": "471",
+      "name": "Mwiyogo/Endarasha",
+      "countyCode": "019",
+      "constituencyId": "95"
+    },
+    {
+      "id": "472",
+      "name": "Mugunda",
+      "countyCode": "019",
+      "constituencyId": "95"
+    },
+    {
+      "id": "473",
+      "name": "Gatarakwa",
+      "countyCode": "019",
+      "constituencyId": "95"
+    },
+    {
+      "id": "474",
+      "name": "Thegu River",
+      "countyCode": "019",
+      "constituencyId": "95"
+    },
+    {
+      "id": "475",
+      "name": "Kabaru",
+      "countyCode": "019",
+      "constituencyId": "95"
+    },
+    {
+      "id": "476",
+      "name": "Gakawa",
+      "countyCode": "019",
+      "constituencyId": "95"
+    },
+    {
+      "id": "477",
+      "name": "Ruguru",
+      "countyCode": "019",
+      "constituencyId": "96"
+    },
+    {
+      "id": "478",
+      "name": "Magutu",
+      "countyCode": "019",
+      "constituencyId": "96"
+    },
+    {
+      "id": "479",
+      "name": "Iriaini",
+      "countyCode": "019",
+      "constituencyId": "96"
+    },
+    {
+      "id": "480",
+      "name": "Konyu",
+      "countyCode": "019",
+      "constituencyId": "96"
+    },
+    {
+      "id": "481",
+      "name": "Kirimukuyu",
+      "countyCode": "019",
+      "constituencyId": "96"
+    },
+    {
+      "id": "482",
+      "name": "Karatina Town",
+      "countyCode": "019",
+      "constituencyId": "96"
+    },
+    {
+      "id": "483",
+      "name": "Mahiga",
+      "countyCode": "019",
+      "constituencyId": "97"
+    },
+    {
+      "id": "484",
+      "name": "Iria-Ini",
+      "countyCode": "019",
+      "constituencyId": "97"
+    },
+    {
+      "id": "485",
+      "name": "Chinga",
+      "countyCode": "019",
+      "constituencyId": "97"
+    },
+    {
+      "id": "486",
+      "name": "Karima",
+      "countyCode": "019",
+      "constituencyId": "97"
+    },
+    {
+      "id": "487",
+      "name": "Gikondi",
+      "countyCode": "019",
+      "constituencyId": "98"
+    },
+    {
+      "id": "488",
+      "name": "Rugi",
+      "countyCode": "019",
+      "constituencyId": "98"
+    },
+    {
+      "id": "489",
+      "name": "Mukurwe-Ini West",
+      "countyCode": "019",
+      "constituencyId": "98"
+    },
+    {
+      "id": "490",
+      "name": "Mukurwe-Ini Central",
+      "countyCode": "019",
+      "constituencyId": "98"
+    },
+    {
+      "id": "491",
+      "name": "Kiganjo/Mathari",
+      "countyCode": "019",
+      "constituencyId": "99"
+    },
+    {
+      "id": "492",
+      "name": "Rware",
+      "countyCode": "019",
+      "constituencyId": "99"
+    },
+    {
+      "id": "493",
+      "name": "Gatitu/Muruguru",
+      "countyCode": "019",
+      "constituencyId": "99"
+    },
+    {
+      "id": "494",
+      "name": "Ruring'u",
+      "countyCode": "019",
+      "constituencyId": "99"
+    },
+    {
+      "id": "495",
+      "name": "Kamakwa/Mukaro",
+      "countyCode": "019",
+      "constituencyId": "99"
+    },
+    {
+      "id": "496",
+      "name": "Mutithi",
+      "countyCode": "020",
+      "constituencyId": "100"
+    },
+    {
+      "id": "497",
+      "name": "Kangai",
+      "countyCode": "020",
+      "constituencyId": "100"
+    },
+    {
+      "id": "498",
+      "name": "Thiba",
+      "countyCode": "020",
+      "constituencyId": "100"
+    },
+    {
+      "id": "499",
+      "name": "Wamumu",
+      "countyCode": "020",
+      "constituencyId": "100"
+    },
+    {
+      "id": "500",
+      "name": "Nyangati",
+      "countyCode": "020",
+      "constituencyId": "100"
+    },
+    {
+      "id": "501",
+      "name": "Murinduko",
+      "countyCode": "020",
+      "constituencyId": "100"
+    },
+    {
+      "id": "502",
+      "name": "Gathigiriri",
+      "countyCode": "020",
+      "constituencyId": "100"
+    },
+    {
+      "id": "503",
+      "name": "Tebere",
+      "countyCode": "020",
+      "constituencyId": "100"
+    },
+    {
+      "id": "504",
+      "name": "Kabare",
+      "countyCode": "020",
+      "constituencyId": "101"
+    },
+    {
+      "id": "505",
+      "name": "Baragwi",
+      "countyCode": "020",
+      "constituencyId": "101"
+    },
+    {
+      "id": "506",
+      "name": "Njukiini",
+      "countyCode": "020",
+      "constituencyId": "101"
+    },
+    {
+      "id": "507",
+      "name": "Ngariama",
+      "countyCode": "020",
+      "constituencyId": "101"
+    },
+    {
+      "id": "508",
+      "name": "Karumandi",
+      "countyCode": "020",
+      "constituencyId": "101"
+    },
+    {
+      "id": "509",
+      "name": "Mukure",
+      "countyCode": "020",
+      "constituencyId": "102"
+    },
+    {
+      "id": "510",
+      "name": "Kiine",
+      "countyCode": "020",
+      "constituencyId": "102"
+    },
+    {
+      "id": "511",
+      "name": "Kariti",
+      "countyCode": "020",
+      "constituencyId": "102"
+    },
+    {
+      "id": "512",
+      "name": "Mutira",
+      "countyCode": "020",
+      "constituencyId": "103"
+    },
+    {
+      "id": "513",
+      "name": "Kanyekini",
+      "countyCode": "020",
+      "constituencyId": "103"
+    },
+    {
+      "id": "514",
+      "name": "Kerugoya",
+      "countyCode": "020",
+      "constituencyId": "103"
+    },
+    {
+      "id": "515",
+      "name": "Inoi",
+      "countyCode": "020",
+      "constituencyId": "103"
+    },
+    {
+      "id": "516",
+      "name": "Kanyenya-Ini",
+      "countyCode": "021",
+      "constituencyId": "104"
+    },
+    {
+      "id": "517",
+      "name": "Muguru",
+      "countyCode": "021",
+      "constituencyId": "104"
+    },
+    {
+      "id": "518",
+      "name": "Rwathia",
+      "countyCode": "021",
+      "constituencyId": "104"
+    },
+    {
+      "id": "519",
+      "name": "Gitugi",
+      "countyCode": "021",
+      "constituencyId": "105"
+    },
+    {
+      "id": "520",
+      "name": "Kiru",
+      "countyCode": "021",
+      "constituencyId": "105"
+    },
+    {
+      "id": "521",
+      "name": "Kamacharia",
+      "countyCode": "021",
+      "constituencyId": "105"
+    },
+    {
+      "id": "522",
+      "name": "Wangu",
+      "countyCode": "021",
+      "constituencyId": "106"
+    },
+    {
+      "id": "523",
+      "name": "Mugoiri",
+      "countyCode": "021",
+      "constituencyId": "106"
+    },
+    {
+      "id": "524",
+      "name": "Mbiri",
+      "countyCode": "021",
+      "constituencyId": "106"
+    },
+    {
+      "id": "525",
+      "name": "Township",
+      "countyCode": "021",
+      "constituencyId": "106"
+    },
+    {
+      "id": "526",
+      "name": "Murarandia",
+      "countyCode": "021",
+      "constituencyId": "106"
+    },
+    {
+      "id": "527",
+      "name": "Gaturi",
+      "countyCode": "021",
+      "constituencyId": "106"
+    },
+    {
+      "id": "528",
+      "name": "Kahumbu",
+      "countyCode": "021",
+      "constituencyId": "107"
+    },
+    {
+      "id": "529",
+      "name": "Muthithi",
+      "countyCode": "021",
+      "constituencyId": "107"
+    },
+    {
+      "id": "530",
+      "name": "Kigumo",
+      "countyCode": "021",
+      "constituencyId": "107"
+    },
+    {
+      "id": "531",
+      "name": "Kangari",
+      "countyCode": "021",
+      "constituencyId": "107"
+    },
+    {
+      "id": "532",
+      "name": "Kinyona",
+      "countyCode": "021",
+      "constituencyId": "107"
+    },
+    {
+      "id": "533",
+      "name": "Kimorori/Wempa",
+      "countyCode": "021",
+      "constituencyId": "108"
+    },
+    {
+      "id": "534",
+      "name": "Makuyu",
+      "countyCode": "021",
+      "constituencyId": "108"
+    },
+    {
+      "id": "535",
+      "name": "Kambiti",
+      "countyCode": "021",
+      "constituencyId": "108"
+    },
+    {
+      "id": "536",
+      "name": "Kamahuha",
+      "countyCode": "021",
+      "constituencyId": "108"
+    },
+    {
+      "id": "537",
+      "name": "Ichagaki",
+      "countyCode": "021",
+      "constituencyId": "108"
+    },
+    {
+      "id": "538",
+      "name": "Nginda",
+      "countyCode": "021",
+      "constituencyId": "108"
+    },
+    {
+      "id": "539",
+      "name": "Ng'araria",
+      "countyCode": "021",
+      "constituencyId": "109"
+    },
+    {
+      "id": "540",
+      "name": "Muruka",
+      "countyCode": "021",
+      "constituencyId": "109"
+    },
+    {
+      "id": "541",
+      "name": "Kagundu-Ini",
+      "countyCode": "021",
+      "constituencyId": "109"
+    },
+    {
+      "id": "542",
+      "name": "Gaichanjiru",
+      "countyCode": "021",
+      "constituencyId": "109"
+    },
+    {
+      "id": "543",
+      "name": "Ithiru",
+      "countyCode": "021",
+      "constituencyId": "109"
+    },
+    {
+      "id": "544",
+      "name": "Ruchu",
+      "countyCode": "021",
+      "constituencyId": "109"
+    },
+    {
+      "id": "545",
+      "name": "Ithanga",
+      "countyCode": "021",
+      "constituencyId": "110"
+    },
+    {
+      "id": "546",
+      "name": "Kakuzi/Mitubiri",
+      "countyCode": "021",
+      "constituencyId": "110"
+    },
+    {
+      "id": "547",
+      "name": "Mugumo-Ini",
+      "countyCode": "021",
+      "constituencyId": "110"
+    },
+    {
+      "id": "548",
+      "name": "Kihumbu-Ini",
+      "countyCode": "021",
+      "constituencyId": "110"
+    },
+    {
+      "id": "549",
+      "name": "Gatanga",
+      "countyCode": "021",
+      "constituencyId": "110"
+    },
+    {
+      "id": "550",
+      "name": "Kariara",
+      "countyCode": "021",
+      "constituencyId": "110"
+    },
+    {
+      "id": "551",
+      "name": "Kiamwangi",
+      "countyCode": "022",
+      "constituencyId": "111"
+    },
+    {
+      "id": "552",
+      "name": "Kiganjo",
+      "countyCode": "022",
+      "constituencyId": "111"
+    },
+    {
+      "id": "553",
+      "name": "Ndarugu",
+      "countyCode": "022",
+      "constituencyId": "111"
+    },
+    {
+      "id": "554",
+      "name": "Ngenda",
+      "countyCode": "022",
+      "constituencyId": "111"
+    },
+    {
+      "id": "555",
+      "name": "Gituamba",
+      "countyCode": "022",
+      "constituencyId": "112"
+    },
+    {
+      "id": "556",
+      "name": "Githobokoni",
+      "countyCode": "022",
+      "constituencyId": "112"
+    },
+    {
+      "id": "557",
+      "name": "Chania",
+      "countyCode": "022",
+      "constituencyId": "112"
+    },
+    {
+      "id": "558",
+      "name": "Mang'u",
+      "countyCode": "022",
+      "constituencyId": "112"
+    },
+    {
+      "id": "559",
+      "name": "Murera",
+      "countyCode": "022",
+      "constituencyId": "113"
+    },
+    {
+      "id": "560",
+      "name": "Theta",
+      "countyCode": "022",
+      "constituencyId": "113"
+    },
+    {
+      "id": "561",
+      "name": "Juja",
+      "countyCode": "022",
+      "constituencyId": "113"
+    },
+    {
+      "id": "562",
+      "name": "Witeithie",
+      "countyCode": "022",
+      "constituencyId": "113"
+    },
+    {
+      "id": "563",
+      "name": "Kalimoni",
+      "countyCode": "022",
+      "constituencyId": "113"
+    },
+    {
+      "id": "564",
+      "name": "Township",
+      "countyCode": "022",
+      "constituencyId": "114"
+    },
+    {
+      "id": "565",
+      "name": "Kamenu",
+      "countyCode": "022",
+      "constituencyId": "114"
+    },
+    {
+      "id": "566",
+      "name": "Hospital",
+      "countyCode": "022",
+      "constituencyId": "114"
+    },
+    {
+      "id": "567",
+      "name": "Gatuanyaga",
+      "countyCode": "022",
+      "constituencyId": "114"
+    },
+    {
+      "id": "568",
+      "name": "Ngoliba",
+      "countyCode": "022",
+      "constituencyId": "114"
+    },
+    {
+      "id": "569",
+      "name": "Gitothua",
+      "countyCode": "022",
+      "constituencyId": "115"
+    },
+    {
+      "id": "570",
+      "name": "Biashara",
+      "countyCode": "022",
+      "constituencyId": "115"
+    },
+    {
+      "id": "571",
+      "name": "Gatongora",
+      "countyCode": "022",
+      "constituencyId": "115"
+    },
+    {
+      "id": "572",
+      "name": "Kahawa Sukari",
+      "countyCode": "022",
+      "constituencyId": "115"
+    },
+    {
+      "id": "573",
+      "name": "Kahawa Wendani",
+      "countyCode": "022",
+      "constituencyId": "115"
+    },
+    {
+      "id": "574",
+      "name": "Kiuu",
+      "countyCode": "022",
+      "constituencyId": "115"
+    },
+    {
+      "id": "575",
+      "name": "Mwiki",
+      "countyCode": "022",
+      "constituencyId": "115"
+    },
+    {
+      "id": "576",
+      "name": "Mwihoko",
+      "countyCode": "022",
+      "constituencyId": "115"
+    },
+    {
+      "id": "577",
+      "name": "Githunguri",
+      "countyCode": "022",
+      "constituencyId": "116"
+    },
+    {
+      "id": "578",
+      "name": "Githiga",
+      "countyCode": "022",
+      "constituencyId": "116"
+    },
+    {
+      "id": "579",
+      "name": "Ikinu",
+      "countyCode": "022",
+      "constituencyId": "116"
+    },
+    {
+      "id": "580",
+      "name": "Ngewa",
+      "countyCode": "022",
+      "constituencyId": "116"
+    },
+    {
+      "id": "581",
+      "name": "Komothai",
+      "countyCode": "022",
+      "constituencyId": "116"
+    },
+    {
+      "id": "582",
+      "name": "Ting'ang'a",
+      "countyCode": "022",
+      "constituencyId": "117"
+    },
+    {
+      "id": "583",
+      "name": "Ndumberi",
+      "countyCode": "022",
+      "constituencyId": "117"
+    },
+    {
+      "id": "584",
+      "name": "Riabai",
+      "countyCode": "022",
+      "constituencyId": "117"
+    },
+    {
+      "id": "585",
+      "name": "Township",
+      "countyCode": "022",
+      "constituencyId": "117"
+    },
+    {
+      "id": "586",
+      "name": "Cianda",
+      "countyCode": "022",
+      "constituencyId": "118"
+    },
+    {
+      "id": "587",
+      "name": "Karuri",
+      "countyCode": "022",
+      "constituencyId": "118"
+    },
+    {
+      "id": "588",
+      "name": "Ndenderu",
+      "countyCode": "022",
+      "constituencyId": "118"
+    },
+    {
+      "id": "589",
+      "name": "Muchatha",
+      "countyCode": "022",
+      "constituencyId": "118"
+    },
+    {
+      "id": "590",
+      "name": "Kihara",
+      "countyCode": "022",
+      "constituencyId": "118"
+    },
+    {
+      "id": "591",
+      "name": "Gitaru",
+      "countyCode": "022",
+      "constituencyId": "119"
+    },
+    {
+      "id": "592",
+      "name": "Muguga",
+      "countyCode": "022",
+      "constituencyId": "119"
+    },
+    {
+      "id": "593",
+      "name": "Nyadhuna",
+      "countyCode": "022",
+      "constituencyId": "119"
+    },
+    {
+      "id": "594",
+      "name": "Kabete",
+      "countyCode": "022",
+      "constituencyId": "119"
+    },
+    {
+      "id": "595",
+      "name": "Uthiru",
+      "countyCode": "022",
+      "constituencyId": "119"
+    },
+    {
+      "id": "596",
+      "name": "Karai",
+      "countyCode": "022",
+      "constituencyId": "120"
+    },
+    {
+      "id": "597",
+      "name": "Nachu",
+      "countyCode": "022",
+      "constituencyId": "120"
+    },
+    {
+      "id": "598",
+      "name": "Sigona",
+      "countyCode": "022",
+      "constituencyId": "120"
+    },
+    {
+      "id": "599",
+      "name": "Kikuyu",
+      "countyCode": "022",
+      "constituencyId": "120"
+    },
+    {
+      "id": "600",
+      "name": "Kinoo",
+      "countyCode": "022",
+      "constituencyId": "120"
+    },
+    {
+      "id": "601",
+      "name": "Bibirioni",
+      "countyCode": "022",
+      "constituencyId": "121"
+    },
+    {
+      "id": "602",
+      "name": "Limuru Central",
+      "countyCode": "022",
+      "constituencyId": "121"
+    },
+    {
+      "id": "603",
+      "name": "Ndeiya",
+      "countyCode": "022",
+      "constituencyId": "121"
+    },
+    {
+      "id": "604",
+      "name": "Limuru East",
+      "countyCode": "022",
+      "constituencyId": "121"
+    },
+    {
+      "id": "605",
+      "name": "Ngecha Tigoni",
+      "countyCode": "022",
+      "constituencyId": "121"
+    },
+    {
+      "id": "606",
+      "name": "Kinale",
+      "countyCode": "022",
+      "constituencyId": "122"
+    },
+    {
+      "id": "607",
+      "name": "Kijabe",
+      "countyCode": "022",
+      "constituencyId": "122"
+    },
+    {
+      "id": "608",
+      "name": "Nyanduma",
+      "countyCode": "022",
+      "constituencyId": "122"
+    },
+    {
+      "id": "609",
+      "name": "Kamburu",
+      "countyCode": "022",
+      "constituencyId": "122"
+    },
+    {
+      "id": "610",
+      "name": "Lari/Kirenga",
+      "countyCode": "022",
+      "constituencyId": "122"
+    },
+    {
+      "id": "611",
+      "name": "Kaeris",
+      "countyCode": "023",
+      "constituencyId": "123"
+    },
+    {
+      "id": "612",
+      "name": "Lake Zone",
+      "countyCode": "023",
+      "constituencyId": "123"
+    },
+    {
+      "id": "613",
+      "name": "Lapur",
+      "countyCode": "023",
+      "constituencyId": "123"
+    },
+    {
+      "id": "614",
+      "name": "Kaaleng/Kaikor",
+      "countyCode": "023",
+      "constituencyId": "123"
+    },
+    {
+      "id": "615",
+      "name": "Kibish",
+      "countyCode": "023",
+      "constituencyId": "123"
+    },
+    {
+      "id": "616",
+      "name": "Nakalale",
+      "countyCode": "023",
+      "constituencyId": "123"
+    },
+    {
+      "id": "617",
+      "name": "Kakuma",
+      "countyCode": "023",
+      "constituencyId": "124"
+    },
+    {
+      "id": "618",
+      "name": "Lopur",
+      "countyCode": "023",
+      "constituencyId": "124"
+    },
+    {
+      "id": "619",
+      "name": "Letea",
+      "countyCode": "023",
+      "constituencyId": "124"
+    },
+    {
+      "id": "620",
+      "name": "Songot",
+      "countyCode": "023",
+      "constituencyId": "124"
+    },
+    {
+      "id": "621",
+      "name": "Kalobeyei",
+      "countyCode": "023",
+      "constituencyId": "124"
+    },
+    {
+      "id": "622",
+      "name": "Lokichoggio",
+      "countyCode": "023",
+      "constituencyId": "124"
+    },
+    {
+      "id": "623",
+      "name": "Nanaam",
+      "countyCode": "023",
+      "constituencyId": "124"
+    },
+    {
+      "id": "624",
+      "name": "Kerio Delta",
+      "countyCode": "023",
+      "constituencyId": "125"
+    },
+    {
+      "id": "625",
+      "name": "Kang'atotha",
+      "countyCode": "023",
+      "constituencyId": "125"
+    },
+    {
+      "id": "626",
+      "name": "Kalokol",
+      "countyCode": "023",
+      "constituencyId": "125"
+    },
+    {
+      "id": "627",
+      "name": "Lodwar Township",
+      "countyCode": "023",
+      "constituencyId": "125"
+    },
+    {
+      "id": "628",
+      "name": "Kanamkemer",
+      "countyCode": "023",
+      "constituencyId": "125"
+    },
+    {
+      "id": "629",
+      "name": "Kotaruk/Lobei",
+      "countyCode": "023",
+      "constituencyId": "126"
+    },
+    {
+      "id": "630",
+      "name": "Turkwel",
+      "countyCode": "023",
+      "constituencyId": "126"
+    },
+    {
+      "id": "631",
+      "name": "Loima",
+      "countyCode": "023",
+      "constituencyId": "126"
+    },
+    {
+      "id": "632",
+      "name": "Lokiriama/Lorengippi",
+      "countyCode": "023",
+      "constituencyId": "126"
+    },
+    {
+      "id": "633",
+      "name": "Kaputir",
+      "countyCode": "023",
+      "constituencyId": "127"
+    },
+    {
+      "id": "634",
+      "name": "Katilu",
+      "countyCode": "023",
+      "constituencyId": "127"
+    },
+    {
+      "id": "635",
+      "name": "Lobokat",
+      "countyCode": "023",
+      "constituencyId": "127"
+    },
+    {
+      "id": "636",
+      "name": "Kalapata",
+      "countyCode": "023",
+      "constituencyId": "127"
+    },
+    {
+      "id": "637",
+      "name": "Lokichar",
+      "countyCode": "023",
+      "constituencyId": "127"
+    },
+    {
+      "id": "638",
+      "name": "Kapedo/Napeitom",
+      "countyCode": "023",
+      "constituencyId": "128"
+    },
+    {
+      "id": "639",
+      "name": "Katilia",
+      "countyCode": "023",
+      "constituencyId": "128"
+    },
+    {
+      "id": "640",
+      "name": "Lokori/Kochodin",
+      "countyCode": "023",
+      "constituencyId": "128"
+    },
+    {
+      "id": "641",
+      "name": "Riwo",
+      "countyCode": "024",
+      "constituencyId": "129"
+    },
+    {
+      "id": "642",
+      "name": "Kapenguria",
+      "countyCode": "024",
+      "constituencyId": "129"
+    },
+    {
+      "id": "643",
+      "name": "Mnagei",
+      "countyCode": "024",
+      "constituencyId": "129"
+    },
+    {
+      "id": "644",
+      "name": "Siyoi",
+      "countyCode": "024",
+      "constituencyId": "129"
+    },
+    {
+      "id": "645",
+      "name": "Endugh",
+      "countyCode": "024",
+      "constituencyId": "129"
+    },
+    {
+      "id": "646",
+      "name": "Sook",
+      "countyCode": "024",
+      "constituencyId": "129"
+    },
+    {
+      "id": "647",
+      "name": "Sekerr",
+      "countyCode": "024",
+      "constituencyId": "130"
+    },
+    {
+      "id": "648",
+      "name": "Masool",
+      "countyCode": "024",
+      "constituencyId": "130"
+    },
+    {
+      "id": "649",
+      "name": "Lomut",
+      "countyCode": "024",
+      "constituencyId": "130"
+    },
+    {
+      "id": "650",
+      "name": "Weiwei",
+      "countyCode": "024",
+      "constituencyId": "130"
+    },
+    {
+      "id": "651",
+      "name": "Suam",
+      "countyCode": "024",
+      "constituencyId": "131"
+    },
+    {
+      "id": "652",
+      "name": "Kodich",
+      "countyCode": "024",
+      "constituencyId": "131"
+    },
+    {
+      "id": "653",
+      "name": "Kasei",
+      "countyCode": "024",
+      "constituencyId": "131"
+    },
+    {
+      "id": "654",
+      "name": "Kapchok",
+      "countyCode": "024",
+      "constituencyId": "131"
+    },
+    {
+      "id": "655",
+      "name": "Kiwawa",
+      "countyCode": "024",
+      "constituencyId": "131"
+    },
+    {
+      "id": "656",
+      "name": "Alale",
+      "countyCode": "024",
+      "constituencyId": "131"
+    },
+    {
+      "id": "657",
+      "name": "Chepareria",
+      "countyCode": "024",
+      "constituencyId": "132"
+    },
+    {
+      "id": "658",
+      "name": "Batei",
+      "countyCode": "024",
+      "constituencyId": "132"
+    },
+    {
+      "id": "659",
+      "name": "Lelan",
+      "countyCode": "024",
+      "constituencyId": "132"
+    },
+    {
+      "id": "660",
+      "name": "Tapach",
+      "countyCode": "024",
+      "constituencyId": "132"
+    },
+    {
+      "id": "661",
+      "name": "Lodokejek",
+      "countyCode": "025",
+      "constituencyId": "133"
+    },
+    {
+      "id": "662",
+      "name": "Suguta Marmar",
+      "countyCode": "025",
+      "constituencyId": "133"
+    },
+    {
+      "id": "663",
+      "name": "Maralal",
+      "countyCode": "025",
+      "constituencyId": "133"
+    },
+    {
+      "id": "664",
+      "name": "Loosuk",
+      "countyCode": "025",
+      "constituencyId": "133"
+    },
+    {
+      "id": "665",
+      "name": "Poro",
+      "countyCode": "025",
+      "constituencyId": "133"
+    },
+    {
+      "id": "666",
+      "name": "El-Barta",
+      "countyCode": "025",
+      "constituencyId": "134"
+    },
+    {
+      "id": "667",
+      "name": "Nachola",
+      "countyCode": "025",
+      "constituencyId": "134"
+    },
+    {
+      "id": "668",
+      "name": "Ndoto",
+      "countyCode": "025",
+      "constituencyId": "134"
+    },
+    {
+      "id": "669",
+      "name": "Nyiro",
+      "countyCode": "025",
+      "constituencyId": "134"
+    },
+    {
+      "id": "670",
+      "name": "Angata Nanyokie",
+      "countyCode": "025",
+      "constituencyId": "134"
+    },
+    {
+      "id": "671",
+      "name": "Baawa",
+      "countyCode": "025",
+      "constituencyId": "134"
+    },
+    {
+      "id": "672",
+      "name": "Waso",
+      "countyCode": "025",
+      "constituencyId": "135"
+    },
+    {
+      "id": "673",
+      "name": "Wamba West",
+      "countyCode": "025",
+      "constituencyId": "135"
+    },
+    {
+      "id": "674",
+      "name": "Wamba East",
+      "countyCode": "025",
+      "constituencyId": "135"
+    },
+    {
+      "id": "675",
+      "name": "Wamba North",
+      "countyCode": "025",
+      "constituencyId": "135"
+    },
+    {
+      "id": "676",
+      "name": "Kapomboi",
+      "countyCode": "026",
+      "constituencyId": "136"
+    },
+    {
+      "id": "677",
+      "name": "Kwanza",
+      "countyCode": "026",
+      "constituencyId": "136"
+    },
+    {
+      "id": "678",
+      "name": "Keiyo",
+      "countyCode": "026",
+      "constituencyId": "136"
+    },
+    {
+      "id": "679",
+      "name": "Bidii",
+      "countyCode": "026",
+      "constituencyId": "136"
+    },
+    {
+      "id": "680",
+      "name": "Chepchoina",
+      "countyCode": "026",
+      "constituencyId": "137"
+    },
+    {
+      "id": "681",
+      "name": "Endebess",
+      "countyCode": "026",
+      "constituencyId": "137"
+    },
+    {
+      "id": "682",
+      "name": "Matumbei",
+      "countyCode": "026",
+      "constituencyId": "137"
+    },
+    {
+      "id": "683",
+      "name": "Kinyoro",
+      "countyCode": "026",
+      "constituencyId": "138"
+    },
+    {
+      "id": "684",
+      "name": "Matisi",
+      "countyCode": "026",
+      "constituencyId": "138"
+    },
+    {
+      "id": "685",
+      "name": "Tuwani",
+      "countyCode": "026",
+      "constituencyId": "138"
+    },
+    {
+      "id": "686",
+      "name": "Saboti",
+      "countyCode": "026",
+      "constituencyId": "138"
+    },
+    {
+      "id": "687",
+      "name": "Machewa",
+      "countyCode": "026",
+      "constituencyId": "138"
+    },
+    {
+      "id": "688",
+      "name": "Kiminini",
+      "countyCode": "026",
+      "constituencyId": "139"
+    },
+    {
+      "id": "689",
+      "name": "Waitaluk",
+      "countyCode": "026",
+      "constituencyId": "139"
+    },
+    {
+      "id": "690",
+      "name": "Sirende",
+      "countyCode": "026",
+      "constituencyId": "139"
+    },
+    {
+      "id": "691",
+      "name": "Hospital",
+      "countyCode": "026",
+      "constituencyId": "139"
+    },
+    {
+      "id": "692",
+      "name": "Sikhendu",
+      "countyCode": "026",
+      "constituencyId": "139"
+    },
+    {
+      "id": "693",
+      "name": "Nabiswa",
+      "countyCode": "026",
+      "constituencyId": "139"
+    },
+    {
+      "id": "694",
+      "name": "Sinyerere",
+      "countyCode": "026",
+      "constituencyId": "140"
+    },
+    {
+      "id": "695",
+      "name": "Makutano",
+      "countyCode": "026",
+      "constituencyId": "140"
+    },
+    {
+      "id": "696",
+      "name": "Kaplamai",
+      "countyCode": "026",
+      "constituencyId": "140"
+    },
+    {
+      "id": "697",
+      "name": "Motosiet",
+      "countyCode": "026",
+      "constituencyId": "140"
+    },
+    {
+      "id": "698",
+      "name": "Cherangany/Suwerwa",
+      "countyCode": "026",
+      "constituencyId": "140"
+    },
+    {
+      "id": "699",
+      "name": "Chepsiro/Kiptoror",
+      "countyCode": "026",
+      "constituencyId": "140"
+    },
+    {
+      "id": "700",
+      "name": "Sitatunga",
+      "countyCode": "026",
+      "constituencyId": "140"
+    },
+    {
+      "id": "701",
+      "name": "Moi's Bridge",
+      "countyCode": "027",
+      "constituencyId": "141"
+    },
+    {
+      "id": "702",
+      "name": "Kapkures",
+      "countyCode": "027",
+      "constituencyId": "141"
+    },
+    {
+      "id": "703",
+      "name": "Ziwa",
+      "countyCode": "027",
+      "constituencyId": "141"
+    },
+    {
+      "id": "704",
+      "name": "Segero/Barsombe",
+      "countyCode": "027",
+      "constituencyId": "141"
+    },
+    {
+      "id": "705",
+      "name": "Kipsomba",
+      "countyCode": "027",
+      "constituencyId": "141"
+    },
+    {
+      "id": "706",
+      "name": "Soy",
+      "countyCode": "027",
+      "constituencyId": "141"
+    },
+    {
+      "id": "707",
+      "name": "Kuinet/Kapsuswa",
+      "countyCode": "027",
+      "constituencyId": "141"
+    },
+    {
+      "id": "708",
+      "name": "Ngenyilel",
+      "countyCode": "027",
+      "constituencyId": "142"
+    },
+    {
+      "id": "709",
+      "name": "Tapsagoi",
+      "countyCode": "027",
+      "constituencyId": "142"
+    },
+    {
+      "id": "710",
+      "name": "Kamagut",
+      "countyCode": "027",
+      "constituencyId": "142"
+    },
+    {
+      "id": "711",
+      "name": "Kiplombe",
+      "countyCode": "027",
+      "constituencyId": "142"
+    },
+    {
+      "id": "712",
+      "name": "Kapsaos",
+      "countyCode": "027",
+      "constituencyId": "142"
+    },
+    {
+      "id": "713",
+      "name": "Huruma",
+      "countyCode": "027",
+      "constituencyId": "142"
+    },
+    {
+      "id": "714",
+      "name": "Tembelio",
+      "countyCode": "027",
+      "constituencyId": "143"
+    },
+    {
+      "id": "715",
+      "name": "Sergoit",
+      "countyCode": "027",
+      "constituencyId": "143"
+    },
+    {
+      "id": "716",
+      "name": "Karuna/Meibeki",
+      "countyCode": "027",
+      "constituencyId": "143"
+    },
+    {
+      "id": "717",
+      "name": "Moiben",
+      "countyCode": "027",
+      "constituencyId": "143"
+    },
+    {
+      "id": "718",
+      "name": "Kimumu",
+      "countyCode": "027",
+      "constituencyId": "143"
+    },
+    {
+      "id": "719",
+      "name": "Kapsoya",
+      "countyCode": "027",
+      "constituencyId": "144"
+    },
+    {
+      "id": "720",
+      "name": "Kaptagat",
+      "countyCode": "027",
+      "constituencyId": "144"
+    },
+    {
+      "id": "721",
+      "name": "Ainabkoi/Olare",
+      "countyCode": "027",
+      "constituencyId": "144"
+    },
+    {
+      "id": "722",
+      "name": "Simat/Kapseret",
+      "countyCode": "027",
+      "constituencyId": "145"
+    },
+    {
+      "id": "723",
+      "name": "Kipkenyo",
+      "countyCode": "027",
+      "constituencyId": "145"
+    },
+    {
+      "id": "724",
+      "name": "Ngeria",
+      "countyCode": "027",
+      "constituencyId": "145"
+    },
+    {
+      "id": "725",
+      "name": "Megun",
+      "countyCode": "027",
+      "constituencyId": "145"
+    },
+    {
+      "id": "726",
+      "name": "Langas",
+      "countyCode": "027",
+      "constituencyId": "145"
+    },
+    {
+      "id": "727",
+      "name": "Racecourse",
+      "countyCode": "027",
+      "constituencyId": "146"
+    },
+    {
+      "id": "728",
+      "name": "Cheptiret/Kipchamo",
+      "countyCode": "027",
+      "constituencyId": "146"
+    },
+    {
+      "id": "729",
+      "name": "Tulwet/Chuiyat",
+      "countyCode": "027",
+      "constituencyId": "146"
+    },
+    {
+      "id": "730",
+      "name": "Tarakwa",
+      "countyCode": "027",
+      "constituencyId": "146"
+    },
+    {
+      "id": "731",
+      "name": "Kapyego",
+      "countyCode": "028",
+      "constituencyId": "147"
+    },
+    {
+      "id": "732",
+      "name": "Sambirir",
+      "countyCode": "028",
+      "constituencyId": "147"
+    },
+    {
+      "id": "733",
+      "name": "Endo",
+      "countyCode": "028",
+      "constituencyId": "147"
+    },
+    {
+      "id": "734",
+      "name": "Embobut / Embulot",
+      "countyCode": "028",
+      "constituencyId": "147"
+    },
+    {
+      "id": "735",
+      "name": "Lelan",
+      "countyCode": "028",
+      "constituencyId": "148"
+    },
+    {
+      "id": "736",
+      "name": "Sengwer",
+      "countyCode": "028",
+      "constituencyId": "148"
+    },
+    {
+      "id": "737",
+      "name": "Cherang'any/Chebororwa",
+      "countyCode": "028",
+      "constituencyId": "148"
+    },
+    {
+      "id": "738",
+      "name": "Moiben/Kuserwo",
+      "countyCode": "028",
+      "constituencyId": "148"
+    },
+    {
+      "id": "739",
+      "name": "Kapsowar",
+      "countyCode": "028",
+      "constituencyId": "148"
+    },
+    {
+      "id": "740",
+      "name": "Arror",
+      "countyCode": "028",
+      "constituencyId": "148"
+    },
+    {
+      "id": "741",
+      "name": "Emsoo",
+      "countyCode": "028",
+      "constituencyId": "149"
+    },
+    {
+      "id": "742",
+      "name": "Kamariny",
+      "countyCode": "028",
+      "constituencyId": "149"
+    },
+    {
+      "id": "743",
+      "name": "Kapchemutwa",
+      "countyCode": "028",
+      "constituencyId": "149"
+    },
+    {
+      "id": "744",
+      "name": "Tambach",
+      "countyCode": "028",
+      "constituencyId": "149"
+    },
+    {
+      "id": "745",
+      "name": "Kaptarakwa",
+      "countyCode": "028",
+      "constituencyId": "150"
+    },
+    {
+      "id": "746",
+      "name": "Chepkorio",
+      "countyCode": "028",
+      "constituencyId": "150"
+    },
+    {
+      "id": "747",
+      "name": "Soy North",
+      "countyCode": "028",
+      "constituencyId": "150"
+    },
+    {
+      "id": "748",
+      "name": "Soy South",
+      "countyCode": "028",
+      "constituencyId": "150"
+    },
+    {
+      "id": "749",
+      "name": "Kabiemit",
+      "countyCode": "028",
+      "constituencyId": "150"
+    },
+    {
+      "id": "750",
+      "name": "Metkei",
+      "countyCode": "028",
+      "constituencyId": "150"
+    },
+    {
+      "id": "751",
+      "name": "Songhor/Soba",
+      "countyCode": "029",
+      "constituencyId": "151"
+    },
+    {
+      "id": "752",
+      "name": "Tindiret",
+      "countyCode": "029",
+      "constituencyId": "151"
+    },
+    {
+      "id": "753",
+      "name": "Chemelil/Chemase",
+      "countyCode": "029",
+      "constituencyId": "151"
+    },
+    {
+      "id": "754",
+      "name": "Kapsimotwo",
+      "countyCode": "029",
+      "constituencyId": "151"
+    },
+    {
+      "id": "755",
+      "name": "Kabwareng",
+      "countyCode": "029",
+      "constituencyId": "152"
+    },
+    {
+      "id": "756",
+      "name": "Terik",
+      "countyCode": "029",
+      "constituencyId": "152"
+    },
+    {
+      "id": "757",
+      "name": "Kemeloi-Maraba",
+      "countyCode": "029",
+      "constituencyId": "152"
+    },
+    {
+      "id": "758",
+      "name": "Kobujoi",
+      "countyCode": "029",
+      "constituencyId": "152"
+    },
+    {
+      "id": "759",
+      "name": "Kaptumo-Kaboi",
+      "countyCode": "029",
+      "constituencyId": "152"
+    },
+    {
+      "id": "760",
+      "name": "Koyo-Ndurio",
+      "countyCode": "029",
+      "constituencyId": "152"
+    },
+    {
+      "id": "761",
+      "name": "Nandi Hills",
+      "countyCode": "029",
+      "constituencyId": "153"
+    },
+    {
+      "id": "762",
+      "name": "Chepkunyuk",
+      "countyCode": "029",
+      "constituencyId": "153"
+    },
+    {
+      "id": "763",
+      "name": "Ol'lessos",
+      "countyCode": "029",
+      "constituencyId": "153"
+    },
+    {
+      "id": "764",
+      "name": "Kapchorua",
+      "countyCode": "029",
+      "constituencyId": "153"
+    },
+    {
+      "id": "765",
+      "name": "Chemundu/Kapng'etuny",
+      "countyCode": "029",
+      "constituencyId": "154"
+    },
+    {
+      "id": "766",
+      "name": "Kosirai",
+      "countyCode": "029",
+      "constituencyId": "154"
+    },
+    {
+      "id": "767",
+      "name": "Lelmokwo/Ngechek",
+      "countyCode": "029",
+      "constituencyId": "154"
+    },
+    {
+      "id": "768",
+      "name": "Kaptel/Kamoiywo",
+      "countyCode": "029",
+      "constituencyId": "154"
+    },
+    {
+      "id": "769",
+      "name": "Kiptuya",
+      "countyCode": "029",
+      "constituencyId": "154"
+    },
+    {
+      "id": "770",
+      "name": "Chepkumia",
+      "countyCode": "029",
+      "constituencyId": "155"
+    },
+    {
+      "id": "771",
+      "name": "Kapkangani",
+      "countyCode": "029",
+      "constituencyId": "155"
+    },
+    {
+      "id": "772",
+      "name": "Kapsabet",
+      "countyCode": "029",
+      "constituencyId": "155"
+    },
+    {
+      "id": "773",
+      "name": "Kilibwoni",
+      "countyCode": "029",
+      "constituencyId": "155"
+    },
+    {
+      "id": "774",
+      "name": "Chepterwai",
+      "countyCode": "029",
+      "constituencyId": "156"
+    },
+    {
+      "id": "775",
+      "name": "Kipkaren",
+      "countyCode": "029",
+      "constituencyId": "156"
+    },
+    {
+      "id": "776",
+      "name": "Kurgung/Surungai",
+      "countyCode": "029",
+      "constituencyId": "156"
+    },
+    {
+      "id": "777",
+      "name": "Kabiyet",
+      "countyCode": "029",
+      "constituencyId": "156"
+    },
+    {
+      "id": "778",
+      "name": "Ndalat",
+      "countyCode": "029",
+      "constituencyId": "156"
+    },
+    {
+      "id": "779",
+      "name": "Kabisaga",
+      "countyCode": "029",
+      "constituencyId": "156"
+    },
+    {
+      "id": "780",
+      "name": "Sangalo/Kebulonik",
+      "countyCode": "029",
+      "constituencyId": "156"
+    },
+    {
+      "id": "781",
+      "name": "Tirioko",
+      "countyCode": "030",
+      "constituencyId": "157"
+    },
+    {
+      "id": "782",
+      "name": "Kolowa",
+      "countyCode": "030",
+      "constituencyId": "157"
+    },
+    {
+      "id": "783",
+      "name": "Ribkwo",
+      "countyCode": "030",
+      "constituencyId": "157"
+    },
+    {
+      "id": "784",
+      "name": "Silale",
+      "countyCode": "030",
+      "constituencyId": "157"
+    },
+    {
+      "id": "785",
+      "name": "Loiyamorock",
+      "countyCode": "030",
+      "constituencyId": "157"
+    },
+    {
+      "id": "786",
+      "name": "Tangulbei/Korossi",
+      "countyCode": "030",
+      "constituencyId": "157"
+    },
+    {
+      "id": "787",
+      "name": "Churo/Amaya",
+      "countyCode": "030",
+      "constituencyId": "157"
+    },
+    {
+      "id": "788",
+      "name": "Barwessa",
+      "countyCode": "030",
+      "constituencyId": "158"
+    },
+    {
+      "id": "789",
+      "name": "Kabartonjo",
+      "countyCode": "030",
+      "constituencyId": "158"
+    },
+    {
+      "id": "790",
+      "name": "Saimo/Kipsaraman",
+      "countyCode": "030",
+      "constituencyId": "158"
+    },
+    {
+      "id": "791",
+      "name": "Saimo/Soi",
+      "countyCode": "030",
+      "constituencyId": "158"
+    },
+    {
+      "id": "792",
+      "name": "Bartabwa",
+      "countyCode": "030",
+      "constituencyId": "158"
+    },
+    {
+      "id": "793",
+      "name": "Kabarnet",
+      "countyCode": "030",
+      "constituencyId": "159"
+    },
+    {
+      "id": "794",
+      "name": "Sacho",
+      "countyCode": "030",
+      "constituencyId": "159"
+    },
+    {
+      "id": "795",
+      "name": "Tenges",
+      "countyCode": "030",
+      "constituencyId": "159"
+    },
+    {
+      "id": "796",
+      "name": "Ewalel/Chapchap",
+      "countyCode": "030",
+      "constituencyId": "159"
+    },
+    {
+      "id": "797",
+      "name": "Kapropita",
+      "countyCode": "030",
+      "constituencyId": "159"
+    },
+    {
+      "id": "798",
+      "name": "Marigat",
+      "countyCode": "030",
+      "constituencyId": "160"
+    },
+    {
+      "id": "799",
+      "name": "Ilchamus",
+      "countyCode": "030",
+      "constituencyId": "160"
+    },
+    {
+      "id": "800",
+      "name": "Mochongoi",
+      "countyCode": "030",
+      "constituencyId": "160"
+    },
+    {
+      "id": "801",
+      "name": "Mukutani",
+      "countyCode": "030",
+      "constituencyId": "160"
+    },
+    {
+      "id": "802",
+      "name": "Mogotio",
+      "countyCode": "030",
+      "constituencyId": "161"
+    },
+    {
+      "id": "803",
+      "name": "Emining",
+      "countyCode": "030",
+      "constituencyId": "161"
+    },
+    {
+      "id": "804",
+      "name": "Kisanana",
+      "countyCode": "030",
+      "constituencyId": "161"
+    },
+    {
+      "id": "805",
+      "name": "Lembus",
+      "countyCode": "030",
+      "constituencyId": "162"
+    },
+    {
+      "id": "806",
+      "name": "Lembus Kwen",
+      "countyCode": "030",
+      "constituencyId": "162"
+    },
+    {
+      "id": "807",
+      "name": "Ravine",
+      "countyCode": "030",
+      "constituencyId": "162"
+    },
+    {
+      "id": "808",
+      "name": "Mumberes/Maji Mazuri",
+      "countyCode": "030",
+      "constituencyId": "162"
+    },
+    {
+      "id": "809",
+      "name": "Lembus/Perkerra",
+      "countyCode": "030",
+      "constituencyId": "162"
+    },
+    {
+      "id": "810",
+      "name": "Koibatek",
+      "countyCode": "030",
+      "constituencyId": "162"
+    },
+    {
+      "id": "811",
+      "name": "Ol-Moran",
+      "countyCode": "031",
+      "constituencyId": "163"
+    },
+    {
+      "id": "812",
+      "name": "Rumuruti Township",
+      "countyCode": "031",
+      "constituencyId": "163"
+    },
+    {
+      "id": "813",
+      "name": "Githiga",
+      "countyCode": "031",
+      "constituencyId": "163"
+    },
+    {
+      "id": "814",
+      "name": "Marmanet",
+      "countyCode": "031",
+      "constituencyId": "163"
+    },
+    {
+      "id": "815",
+      "name": "Igwamiti",
+      "countyCode": "031",
+      "constituencyId": "163"
+    },
+    {
+      "id": "816",
+      "name": "Salama",
+      "countyCode": "031",
+      "constituencyId": "163"
+    },
+    {
+      "id": "817",
+      "name": "Ngobit",
+      "countyCode": "031",
+      "constituencyId": "164"
+    },
+    {
+      "id": "818",
+      "name": "Tigithi",
+      "countyCode": "031",
+      "constituencyId": "164"
+    },
+    {
+      "id": "819",
+      "name": "Thingithu",
+      "countyCode": "031",
+      "constituencyId": "164"
+    },
+    {
+      "id": "820",
+      "name": "Nanyuki",
+      "countyCode": "031",
+      "constituencyId": "164"
+    },
+    {
+      "id": "821",
+      "name": "Umande",
+      "countyCode": "031",
+      "constituencyId": "164"
+    },
+    {
+      "id": "822",
+      "name": "Sosian",
+      "countyCode": "031",
+      "constituencyId": "165"
+    },
+    {
+      "id": "823",
+      "name": "Segera",
+      "countyCode": "031",
+      "constituencyId": "165"
+    },
+    {
+      "id": "824",
+      "name": "Mugogodo West",
+      "countyCode": "031",
+      "constituencyId": "165"
+    },
+    {
+      "id": "825",
+      "name": "Mugogodo East",
+      "countyCode": "031",
+      "constituencyId": "165"
+    },
+    {
+      "id": "826",
+      "name": "Mariashoni",
+      "countyCode": "032",
+      "constituencyId": "166"
+    },
+    {
+      "id": "827",
+      "name": "Elburgon",
+      "countyCode": "032",
+      "constituencyId": "166"
+    },
+    {
+      "id": "828",
+      "name": "Turi",
+      "countyCode": "032",
+      "constituencyId": "166"
+    },
+    {
+      "id": "829",
+      "name": "Molo",
+      "countyCode": "032",
+      "constituencyId": "166"
+    },
+    {
+      "id": "830",
+      "name": "Mau Narok",
+      "countyCode": "032",
+      "constituencyId": "167"
+    },
+    {
+      "id": "831",
+      "name": "Mauche",
+      "countyCode": "032",
+      "constituencyId": "167"
+    },
+    {
+      "id": "832",
+      "name": "Kihingo",
+      "countyCode": "032",
+      "constituencyId": "167"
+    },
+    {
+      "id": "833",
+      "name": "Nessuit",
+      "countyCode": "032",
+      "constituencyId": "167"
+    },
+    {
+      "id": "834",
+      "name": "Lare",
+      "countyCode": "032",
+      "constituencyId": "167"
+    },
+    {
+      "id": "835",
+      "name": "Njoro",
+      "countyCode": "032",
+      "constituencyId": "167"
+    },
+    {
+      "id": "836",
+      "name": "Biashara",
+      "countyCode": "032",
+      "constituencyId": "168"
+    },
+    {
+      "id": "837",
+      "name": "Hells Gate",
+      "countyCode": "032",
+      "constituencyId": "168"
+    },
+    {
+      "id": "838",
+      "name": "Lake View",
+      "countyCode": "032",
+      "constituencyId": "168"
+    },
+    {
+      "id": "839",
+      "name": "Mai Mahiu",
+      "countyCode": "032",
+      "constituencyId": "168"
+    },
+    {
+      "id": "840",
+      "name": "Maiella",
+      "countyCode": "032",
+      "constituencyId": "168"
+    },
+    {
+      "id": "841",
+      "name": "Olkaria",
+      "countyCode": "032",
+      "constituencyId": "168"
+    },
+    {
+      "id": "842",
+      "name": "Naivasha East",
+      "countyCode": "032",
+      "constituencyId": "168"
+    },
+    {
+      "id": "843",
+      "name": "Viwandani",
+      "countyCode": "032",
+      "constituencyId": "168"
+    },
+    {
+      "id": "844",
+      "name": "Gilgil",
+      "countyCode": "032",
+      "constituencyId": "169"
+    },
+    {
+      "id": "845",
+      "name": "Elementaita",
+      "countyCode": "032",
+      "constituencyId": "169"
+    },
+    {
+      "id": "846",
+      "name": "Mbaruk/Eburu",
+      "countyCode": "032",
+      "constituencyId": "169"
+    },
+    {
+      "id": "847",
+      "name": "Malewa West",
+      "countyCode": "032",
+      "constituencyId": "169"
+    },
+    {
+      "id": "848",
+      "name": "Murindati",
+      "countyCode": "032",
+      "constituencyId": "169"
+    },
+    {
+      "id": "849",
+      "name": "Amalo",
+      "countyCode": "032",
+      "constituencyId": "170"
+    },
+    {
+      "id": "850",
+      "name": "Keringet",
+      "countyCode": "032",
+      "constituencyId": "170"
+    },
+    {
+      "id": "851",
+      "name": "Kiptagich",
+      "countyCode": "032",
+      "constituencyId": "170"
+    },
+    {
+      "id": "852",
+      "name": "Tinet",
+      "countyCode": "032",
+      "constituencyId": "170"
+    },
+    {
+      "id": "853",
+      "name": "Kiptororo",
+      "countyCode": "032",
+      "constituencyId": "171"
+    },
+    {
+      "id": "854",
+      "name": "Nyota",
+      "countyCode": "032",
+      "constituencyId": "171"
+    },
+    {
+      "id": "855",
+      "name": "Sirikwa",
+      "countyCode": "032",
+      "constituencyId": "171"
+    },
+    {
+      "id": "856",
+      "name": "Kamara",
+      "countyCode": "032",
+      "constituencyId": "171"
+    },
+    {
+      "id": "857",
+      "name": "Subukia",
+      "countyCode": "032",
+      "constituencyId": "172"
+    },
+    {
+      "id": "858",
+      "name": "Waseges",
+      "countyCode": "032",
+      "constituencyId": "172"
+    },
+    {
+      "id": "859",
+      "name": "Kabazi",
+      "countyCode": "032",
+      "constituencyId": "172"
+    },
+    {
+      "id": "860",
+      "name": "Menengai West",
+      "countyCode": "032",
+      "constituencyId": "173"
+    },
+    {
+      "id": "861",
+      "name": "Soin",
+      "countyCode": "032",
+      "constituencyId": "173"
+    },
+    {
+      "id": "862",
+      "name": "Visoi",
+      "countyCode": "032",
+      "constituencyId": "173"
+    },
+    {
+      "id": "863",
+      "name": "Mosop",
+      "countyCode": "032",
+      "constituencyId": "173"
+    },
+    {
+      "id": "864",
+      "name": "Solai",
+      "countyCode": "032",
+      "constituencyId": "173"
+    },
+    {
+      "id": "865",
+      "name": "Dundori",
+      "countyCode": "032",
+      "constituencyId": "174"
+    },
+    {
+      "id": "866",
+      "name": "Kabatini",
+      "countyCode": "032",
+      "constituencyId": "174"
+    },
+    {
+      "id": "867",
+      "name": "Kiamaina",
+      "countyCode": "032",
+      "constituencyId": "174"
+    },
+    {
+      "id": "868",
+      "name": "Lanet/Umoja",
+      "countyCode": "032",
+      "constituencyId": "174"
+    },
+    {
+      "id": "869",
+      "name": "Bahati",
+      "countyCode": "032",
+      "constituencyId": "174"
+    },
+    {
+      "id": "870",
+      "name": "Barut",
+      "countyCode": "032",
+      "constituencyId": "175"
+    },
+    {
+      "id": "871",
+      "name": "London",
+      "countyCode": "032",
+      "constituencyId": "175"
+    },
+    {
+      "id": "872",
+      "name": "Kaptembwo",
+      "countyCode": "032",
+      "constituencyId": "175"
+    },
+    {
+      "id": "873",
+      "name": "Kapkures",
+      "countyCode": "032",
+      "constituencyId": "175"
+    },
+    {
+      "id": "874",
+      "name": "Rhoda",
+      "countyCode": "032",
+      "constituencyId": "175"
+    },
+    {
+      "id": "875",
+      "name": "Shaabab",
+      "countyCode": "032",
+      "constituencyId": "175"
+    },
+    {
+      "id": "876",
+      "name": "Biashara",
+      "countyCode": "032",
+      "constituencyId": "176"
+    },
+    {
+      "id": "877",
+      "name": "Kivumbini",
+      "countyCode": "032",
+      "constituencyId": "176"
+    },
+    {
+      "id": "878",
+      "name": "Flamingo",
+      "countyCode": "032",
+      "constituencyId": "176"
+    },
+    {
+      "id": "879",
+      "name": "Menengai",
+      "countyCode": "032",
+      "constituencyId": "176"
+    },
+    {
+      "id": "880",
+      "name": "Nakuru East",
+      "countyCode": "032",
+      "constituencyId": "176"
+    },
+    {
+      "id": "881",
+      "name": "Kilgoris Central",
+      "countyCode": "033",
+      "constituencyId": "177"
+    },
+    {
+      "id": "882",
+      "name": "Keyian",
+      "countyCode": "033",
+      "constituencyId": "177"
+    },
+    {
+      "id": "883",
+      "name": "Angata Barikoi",
+      "countyCode": "033",
+      "constituencyId": "177"
+    },
+    {
+      "id": "884",
+      "name": "Shankoe",
+      "countyCode": "033",
+      "constituencyId": "177"
+    },
+    {
+      "id": "885",
+      "name": "Kimintet",
+      "countyCode": "033",
+      "constituencyId": "177"
+    },
+    {
+      "id": "886",
+      "name": "Lolgorian",
+      "countyCode": "033",
+      "constituencyId": "177"
+    },
+    {
+      "id": "887",
+      "name": "Ilkerin",
+      "countyCode": "033",
+      "constituencyId": "178"
+    },
+    {
+      "id": "888",
+      "name": "Ololmasani",
+      "countyCode": "033",
+      "constituencyId": "178"
+    },
+    {
+      "id": "889",
+      "name": "Mogondo",
+      "countyCode": "033",
+      "constituencyId": "178"
+    },
+    {
+      "id": "890",
+      "name": "Kapsasian",
+      "countyCode": "033",
+      "constituencyId": "178"
+    },
+    {
+      "id": "891",
+      "name": "Olpusimoru",
+      "countyCode": "033",
+      "constituencyId": "179"
+    },
+    {
+      "id": "892",
+      "name": "Olokurto",
+      "countyCode": "033",
+      "constituencyId": "179"
+    },
+    {
+      "id": "893",
+      "name": "Narok Town",
+      "countyCode": "033",
+      "constituencyId": "179"
+    },
+    {
+      "id": "894",
+      "name": "Nkareta",
+      "countyCode": "033",
+      "constituencyId": "179"
+    },
+    {
+      "id": "895",
+      "name": "Olorropil",
+      "countyCode": "033",
+      "constituencyId": "179"
+    },
+    {
+      "id": "896",
+      "name": "Melili",
+      "countyCode": "033",
+      "constituencyId": "179"
+    },
+    {
+      "id": "897",
+      "name": "Mosiro",
+      "countyCode": "033",
+      "constituencyId": "180"
+    },
+    {
+      "id": "898",
+      "name": "Ildamat",
+      "countyCode": "033",
+      "constituencyId": "180"
+    },
+    {
+      "id": "899",
+      "name": "Keekonyokie",
+      "countyCode": "033",
+      "constituencyId": "180"
+    },
+    {
+      "id": "900",
+      "name": "Suswa",
+      "countyCode": "033",
+      "constituencyId": "180"
+    },
+    {
+      "id": "901",
+      "name": "Majimoto/Naroosura",
+      "countyCode": "033",
+      "constituencyId": "181"
+    },
+    {
+      "id": "902",
+      "name": "Ololulung'a",
+      "countyCode": "033",
+      "constituencyId": "181"
+    },
+    {
+      "id": "903",
+      "name": "Melelo",
+      "countyCode": "033",
+      "constituencyId": "181"
+    },
+    {
+      "id": "904",
+      "name": "Loita",
+      "countyCode": "033",
+      "constituencyId": "181"
+    },
+    {
+      "id": "905",
+      "name": "Sogoo",
+      "countyCode": "033",
+      "constituencyId": "181"
+    },
+    {
+      "id": "906",
+      "name": "Sagamian",
+      "countyCode": "033",
+      "constituencyId": "181"
+    },
+    {
+      "id": "907",
+      "name": "Ilmotiok",
+      "countyCode": "033",
+      "constituencyId": "182"
+    },
+    {
+      "id": "908",
+      "name": "Mara",
+      "countyCode": "033",
+      "constituencyId": "182"
+    },
+    {
+      "id": "909",
+      "name": "Siana",
+      "countyCode": "033",
+      "constituencyId": "182"
+    },
+    {
+      "id": "910",
+      "name": "Naikarra",
+      "countyCode": "033",
+      "constituencyId": "182"
+    },
+    {
+      "id": "911",
+      "name": "Olkeri",
+      "countyCode": "034",
+      "constituencyId": "183"
+    },
+    {
+      "id": "912",
+      "name": "Ongata Rongai",
+      "countyCode": "034",
+      "constituencyId": "183"
+    },
+    {
+      "id": "913",
+      "name": "Nkaimurunya",
+      "countyCode": "034",
+      "constituencyId": "183"
+    },
+    {
+      "id": "914",
+      "name": "Oloolua",
+      "countyCode": "034",
+      "constituencyId": "183"
+    },
+    {
+      "id": "915",
+      "name": "Ngong",
+      "countyCode": "034",
+      "constituencyId": "183"
+    },
+    {
+      "id": "916",
+      "name": "Purko",
+      "countyCode": "034",
+      "constituencyId": "184"
+    },
+    {
+      "id": "917",
+      "name": "Ildamat",
+      "countyCode": "034",
+      "constituencyId": "184"
+    },
+    {
+      "id": "918",
+      "name": "Dalalekutuk",
+      "countyCode": "034",
+      "constituencyId": "184"
+    },
+    {
+      "id": "919",
+      "name": "Matapato North",
+      "countyCode": "034",
+      "constituencyId": "184"
+    },
+    {
+      "id": "920",
+      "name": "Matapato South",
+      "countyCode": "034",
+      "constituencyId": "184"
+    },
+    {
+      "id": "921",
+      "name": "Kaputiei North",
+      "countyCode": "034",
+      "constituencyId": "185"
+    },
+    {
+      "id": "922",
+      "name": "Kitengela",
+      "countyCode": "034",
+      "constituencyId": "185"
+    },
+    {
+      "id": "923",
+      "name": "Oloosirkon/Sholinke",
+      "countyCode": "034",
+      "constituencyId": "185"
+    },
+    {
+      "id": "924",
+      "name": "Kenyawa-Poka",
+      "countyCode": "034",
+      "constituencyId": "185"
+    },
+    {
+      "id": "925",
+      "name": "Imaroro",
+      "countyCode": "034",
+      "constituencyId": "185"
+    },
+    {
+      "id": "926",
+      "name": "Keekonyokie",
+      "countyCode": "034",
+      "constituencyId": "186"
+    },
+    {
+      "id": "927",
+      "name": "Iloodokilani",
+      "countyCode": "034",
+      "constituencyId": "186"
+    },
+    {
+      "id": "928",
+      "name": "Magadi",
+      "countyCode": "034",
+      "constituencyId": "186"
+    },
+    {
+      "id": "929",
+      "name": "Ewuaso Oonkidong'i",
+      "countyCode": "034",
+      "constituencyId": "186"
+    },
+    {
+      "id": "930",
+      "name": "Mosiro",
+      "countyCode": "034",
+      "constituencyId": "186"
+    },
+    {
+      "id": "931",
+      "name": "Entonet/Lenkisim",
+      "countyCode": "034",
+      "constituencyId": "187"
+    },
+    {
+      "id": "932",
+      "name": "Mbirikani/Eselenkei",
+      "countyCode": "034",
+      "constituencyId": "187"
+    },
+    {
+      "id": "933",
+      "name": "Kuku",
+      "countyCode": "034",
+      "constituencyId": "187"
+    },
+    {
+      "id": "934",
+      "name": "Rombo",
+      "countyCode": "034",
+      "constituencyId": "187"
+    },
+    {
+      "id": "935",
+      "name": "Kimana",
+      "countyCode": "034",
+      "constituencyId": "187"
+    },
+    {
+      "id": "936",
+      "name": "Londiani",
+      "countyCode": "035",
+      "constituencyId": "188"
+    },
+    {
+      "id": "937",
+      "name": "Kedowa/Kimugul",
+      "countyCode": "035",
+      "constituencyId": "188"
+    },
+    {
+      "id": "938",
+      "name": "Chepseon",
+      "countyCode": "035",
+      "constituencyId": "188"
+    },
+    {
+      "id": "939",
+      "name": "Tendeno/Sorget",
+      "countyCode": "035",
+      "constituencyId": "188"
+    },
+    {
+      "id": "940",
+      "name": "Kunyak",
+      "countyCode": "035",
+      "constituencyId": "189"
+    },
+    {
+      "id": "941",
+      "name": "Kamasian",
+      "countyCode": "035",
+      "constituencyId": "189"
+    },
+    {
+      "id": "942",
+      "name": "Kipkelion",
+      "countyCode": "035",
+      "constituencyId": "189"
+    },
+    {
+      "id": "943",
+      "name": "Chilchila",
+      "countyCode": "035",
+      "constituencyId": "189"
+    },
+    {
+      "id": "944",
+      "name": "Kapsoit",
+      "countyCode": "035",
+      "constituencyId": "190"
+    },
+    {
+      "id": "945",
+      "name": "Ainamoi",
+      "countyCode": "035",
+      "constituencyId": "190"
+    },
+    {
+      "id": "946",
+      "name": "Kapkugerwet",
+      "countyCode": "035",
+      "constituencyId": "190"
+    },
+    {
+      "id": "947",
+      "name": "Kipchebor",
+      "countyCode": "035",
+      "constituencyId": "190"
+    },
+    {
+      "id": "948",
+      "name": "Kipchimchim",
+      "countyCode": "035",
+      "constituencyId": "190"
+    },
+    {
+      "id": "949",
+      "name": "Kapsaos",
+      "countyCode": "035",
+      "constituencyId": "190"
+    },
+    {
+      "id": "950",
+      "name": "Kisiara",
+      "countyCode": "035",
+      "constituencyId": "191"
+    },
+    {
+      "id": "951",
+      "name": "Tebesonik",
+      "countyCode": "035",
+      "constituencyId": "191"
+    },
+    {
+      "id": "952",
+      "name": "Cheboin",
+      "countyCode": "035",
+      "constituencyId": "191"
+    },
+    {
+      "id": "953",
+      "name": "Chemosot",
+      "countyCode": "035",
+      "constituencyId": "191"
+    },
+    {
+      "id": "954",
+      "name": "Litein",
+      "countyCode": "035",
+      "constituencyId": "191"
+    },
+    {
+      "id": "955",
+      "name": "Cheplanget",
+      "countyCode": "035",
+      "constituencyId": "191"
+    },
+    {
+      "id": "956",
+      "name": "Kapkatet",
+      "countyCode": "035",
+      "constituencyId": "191"
+    },
+    {
+      "id": "957",
+      "name": "Waldai",
+      "countyCode": "035",
+      "constituencyId": "192"
+    },
+    {
+      "id": "958",
+      "name": "Kabianga",
+      "countyCode": "035",
+      "constituencyId": "192"
+    },
+    {
+      "id": "959",
+      "name": "Cheptororiet/Seretut",
+      "countyCode": "035",
+      "constituencyId": "192"
+    },
+    {
+      "id": "960",
+      "name": "Chaik",
+      "countyCode": "035",
+      "constituencyId": "192"
+    },
+    {
+      "id": "961",
+      "name": "Kapsuser",
+      "countyCode": "035",
+      "constituencyId": "192"
+    },
+    {
+      "id": "962",
+      "name": "Sigowet",
+      "countyCode": "035",
+      "constituencyId": "193"
+    },
+    {
+      "id": "963",
+      "name": "Kaplelartet",
+      "countyCode": "035",
+      "constituencyId": "193"
+    },
+    {
+      "id": "964",
+      "name": "Soliat",
+      "countyCode": "035",
+      "constituencyId": "193"
+    },
+    {
+      "id": "965",
+      "name": "Soin",
+      "countyCode": "035",
+      "constituencyId": "193"
+    },
+    {
+      "id": "966",
+      "name": "Ndanai/Abosi",
+      "countyCode": "036",
+      "constituencyId": "194"
+    },
+    {
+      "id": "967",
+      "name": "Chemagel",
+      "countyCode": "036",
+      "constituencyId": "194"
+    },
+    {
+      "id": "968",
+      "name": "Kipsonoi",
+      "countyCode": "036",
+      "constituencyId": "194"
+    },
+    {
+      "id": "969",
+      "name": "Kapletundo",
+      "countyCode": "036",
+      "constituencyId": "194"
+    },
+    {
+      "id": "970",
+      "name": "Rongena/Manaret",
+      "countyCode": "036",
+      "constituencyId": "194"
+    },
+    {
+      "id": "971",
+      "name": "Kong'asis",
+      "countyCode": "036",
+      "constituencyId": "195"
+    },
+    {
+      "id": "972",
+      "name": "Nyangores",
+      "countyCode": "036",
+      "constituencyId": "195"
+    },
+    {
+      "id": "973",
+      "name": "Sigor",
+      "countyCode": "036",
+      "constituencyId": "195"
+    },
+    {
+      "id": "974",
+      "name": "Chebunyo",
+      "countyCode": "036",
+      "constituencyId": "195"
+    },
+    {
+      "id": "975",
+      "name": "Siongiroi",
+      "countyCode": "036",
+      "constituencyId": "195"
+    },
+    {
+      "id": "976",
+      "name": "Merigi",
+      "countyCode": "036",
+      "constituencyId": "196"
+    },
+    {
+      "id": "977",
+      "name": "Kembu",
+      "countyCode": "036",
+      "constituencyId": "196"
+    },
+    {
+      "id": "978",
+      "name": "Longisa",
+      "countyCode": "036",
+      "constituencyId": "196"
+    },
+    {
+      "id": "979",
+      "name": "Kipreres",
+      "countyCode": "036",
+      "constituencyId": "196"
+    },
+    {
+      "id": "980",
+      "name": "Chemaner",
+      "countyCode": "036",
+      "constituencyId": "196"
+    },
+    {
+      "id": "981",
+      "name": "Silibwet Township",
+      "countyCode": "036",
+      "constituencyId": "197"
+    },
+    {
+      "id": "982",
+      "name": "Ndaraweta",
+      "countyCode": "036",
+      "constituencyId": "197"
+    },
+    {
+      "id": "983",
+      "name": "Singorwet",
+      "countyCode": "036",
+      "constituencyId": "197"
+    },
+    {
+      "id": "984",
+      "name": "Chesoen",
+      "countyCode": "036",
+      "constituencyId": "197"
+    },
+    {
+      "id": "985",
+      "name": "Mutarakwa",
+      "countyCode": "036",
+      "constituencyId": "197"
+    },
+    {
+      "id": "986",
+      "name": "Chepchabas",
+      "countyCode": "036",
+      "constituencyId": "198"
+    },
+    {
+      "id": "987",
+      "name": "Kimulot",
+      "countyCode": "036",
+      "constituencyId": "198"
+    },
+    {
+      "id": "988",
+      "name": "Mogogosiek",
+      "countyCode": "036",
+      "constituencyId": "198"
+    },
+    {
+      "id": "989",
+      "name": "Boito",
+      "countyCode": "036",
+      "constituencyId": "198"
+    },
+    {
+      "id": "990",
+      "name": "Embomos",
+      "countyCode": "036",
+      "constituencyId": "198"
+    },
+    {
+      "id": "991",
+      "name": "Mautuma",
+      "countyCode": "037",
+      "constituencyId": "199"
+    },
+    {
+      "id": "992",
+      "name": "Lugari",
+      "countyCode": "037",
+      "constituencyId": "199"
+    },
+    {
+      "id": "993",
+      "name": "Lumakanda",
+      "countyCode": "037",
+      "constituencyId": "199"
+    },
+    {
+      "id": "994",
+      "name": "Chekalini",
+      "countyCode": "037",
+      "constituencyId": "199"
+    },
+    {
+      "id": "995",
+      "name": "Chevaywa",
+      "countyCode": "037",
+      "constituencyId": "199"
+    },
+    {
+      "id": "996",
+      "name": "Lwandeti",
+      "countyCode": "037",
+      "constituencyId": "199"
+    },
+    {
+      "id": "997",
+      "name": "Likuyani",
+      "countyCode": "037",
+      "constituencyId": "200"
+    },
+    {
+      "id": "998",
+      "name": "Sango",
+      "countyCode": "037",
+      "constituencyId": "200"
+    },
+    {
+      "id": "999",
+      "name": "Kongoni",
+      "countyCode": "037",
+      "constituencyId": "200"
+    },
+    {
+      "id": "1000",
+      "name": "Nzoia",
+      "countyCode": "037",
+      "constituencyId": "200"
+    },
+    {
+      "id": "1001",
+      "name": "Sinoko",
+      "countyCode": "037",
+      "constituencyId": "200"
+    },
+    {
+      "id": "1002",
+      "name": "West Kabras",
+      "countyCode": "037",
+      "constituencyId": "201"
+    },
+    {
+      "id": "1003",
+      "name": "Chemuche",
+      "countyCode": "037",
+      "constituencyId": "201"
+    },
+    {
+      "id": "1004",
+      "name": "East Kabras",
+      "countyCode": "037",
+      "constituencyId": "201"
+    },
+    {
+      "id": "1005",
+      "name": "Butali/Chegulo",
+      "countyCode": "037",
+      "constituencyId": "201"
+    },
+    {
+      "id": "1006",
+      "name": "Manda-Shivanga",
+      "countyCode": "037",
+      "constituencyId": "201"
+    },
+    {
+      "id": "1007",
+      "name": "Shirugu-Mugai",
+      "countyCode": "037",
+      "constituencyId": "201"
+    },
+    {
+      "id": "1008",
+      "name": "South Kabras",
+      "countyCode": "037",
+      "constituencyId": "201"
+    },
+    {
+      "id": "1009",
+      "name": "Butsotso East",
+      "countyCode": "037",
+      "constituencyId": "202"
+    },
+    {
+      "id": "1010",
+      "name": "Butsotso South",
+      "countyCode": "037",
+      "constituencyId": "202"
+    },
+    {
+      "id": "1011",
+      "name": "Butsotso Central",
+      "countyCode": "037",
+      "constituencyId": "202"
+    },
+    {
+      "id": "1012",
+      "name": "Sheywe",
+      "countyCode": "037",
+      "constituencyId": "202"
+    },
+    {
+      "id": "1013",
+      "name": "Mahiakalo",
+      "countyCode": "037",
+      "constituencyId": "202"
+    },
+    {
+      "id": "1014",
+      "name": "Shirere",
+      "countyCode": "037",
+      "constituencyId": "202"
+    },
+    {
+      "id": "1015",
+      "name": "Ingostse-Mathia",
+      "countyCode": "037",
+      "constituencyId": "203"
+    },
+    {
+      "id": "1016",
+      "name": "Shinoyi-Shikomari-Esumeyia",
+      "countyCode": "037",
+      "constituencyId": "203"
+    },
+    {
+      "id": "1017",
+      "name": "Bunyala West",
+      "countyCode": "037",
+      "constituencyId": "203"
+    },
+    {
+      "id": "1018",
+      "name": "Bunyala East",
+      "countyCode": "037",
+      "constituencyId": "203"
+    },
+    {
+      "id": "1019",
+      "name": "Bunyala Central",
+      "countyCode": "037",
+      "constituencyId": "203"
+    },
+    {
+      "id": "1020",
+      "name": "Mumias Central",
+      "countyCode": "037",
+      "constituencyId": "204"
+    },
+    {
+      "id": "1021",
+      "name": "Mumias North",
+      "countyCode": "037",
+      "constituencyId": "204"
+    },
+    {
+      "id": "1022",
+      "name": "Etenje",
+      "countyCode": "037",
+      "constituencyId": "204"
+    },
+    {
+      "id": "1023",
+      "name": "Musanda",
+      "countyCode": "037",
+      "constituencyId": "204"
+    },
+    {
+      "id": "1024",
+      "name": "Lusheya/Lubinu",
+      "countyCode": "037",
+      "constituencyId": "205"
+    },
+    {
+      "id": "1025",
+      "name": "Malaha/Isongo/Makunga",
+      "countyCode": "037",
+      "constituencyId": "205"
+    },
+    {
+      "id": "1026",
+      "name": "East Wanga",
+      "countyCode": "037",
+      "constituencyId": "205"
+    },
+    {
+      "id": "1027",
+      "name": "Koyonzo",
+      "countyCode": "037",
+      "constituencyId": "206"
+    },
+    {
+      "id": "1028",
+      "name": "Kholera",
+      "countyCode": "037",
+      "constituencyId": "206"
+    },
+    {
+      "id": "1029",
+      "name": "Khalaba",
+      "countyCode": "037",
+      "constituencyId": "206"
+    },
+    {
+      "id": "1030",
+      "name": "Mayoni",
+      "countyCode": "037",
+      "constituencyId": "206"
+    },
+    {
+      "id": "1031",
+      "name": "Namamali",
+      "countyCode": "037",
+      "constituencyId": "206"
+    },
+    {
+      "id": "1032",
+      "name": "Marama West",
+      "countyCode": "037",
+      "constituencyId": "207"
+    },
+    {
+      "id": "1033",
+      "name": "Marama Central",
+      "countyCode": "037",
+      "constituencyId": "207"
+    },
+    {
+      "id": "1034",
+      "name": "Marenyo - Shianda",
+      "countyCode": "037",
+      "constituencyId": "207"
+    },
+    {
+      "id": "1035",
+      "name": "Marama North",
+      "countyCode": "037",
+      "constituencyId": "207"
+    },
+    {
+      "id": "1036",
+      "name": "Marama South",
+      "countyCode": "037",
+      "constituencyId": "207"
+    },
+    {
+      "id": "1037",
+      "name": "Kisa North",
+      "countyCode": "037",
+      "constituencyId": "208"
+    },
+    {
+      "id": "1038",
+      "name": "Kisa East",
+      "countyCode": "037",
+      "constituencyId": "208"
+    },
+    {
+      "id": "1039",
+      "name": "Kisa West",
+      "countyCode": "037",
+      "constituencyId": "208"
+    },
+    {
+      "id": "1040",
+      "name": "Kisa Central",
+      "countyCode": "037",
+      "constituencyId": "208"
+    },
+    {
+      "id": "1041",
+      "name": "Isukha North",
+      "countyCode": "037",
+      "constituencyId": "209"
+    },
+    {
+      "id": "1042",
+      "name": "Murhanda",
+      "countyCode": "037",
+      "constituencyId": "209"
+    },
+    {
+      "id": "1043",
+      "name": "Isukha Central",
+      "countyCode": "037",
+      "constituencyId": "209"
+    },
+    {
+      "id": "1044",
+      "name": "Isukha South",
+      "countyCode": "037",
+      "constituencyId": "209"
+    },
+    {
+      "id": "1045",
+      "name": "Isukha East",
+      "countyCode": "037",
+      "constituencyId": "209"
+    },
+    {
+      "id": "1046",
+      "name": "Isukha West",
+      "countyCode": "037",
+      "constituencyId": "209"
+    },
+    {
+      "id": "1047",
+      "name": "Idakho South",
+      "countyCode": "037",
+      "constituencyId": "210"
+    },
+    {
+      "id": "1048",
+      "name": "Idakho East",
+      "countyCode": "037",
+      "constituencyId": "210"
+    },
+    {
+      "id": "1049",
+      "name": "Idakho North",
+      "countyCode": "037",
+      "constituencyId": "210"
+    },
+    {
+      "id": "1050",
+      "name": "Idakho Central",
+      "countyCode": "037",
+      "constituencyId": "210"
+    },
+    {
+      "id": "1051",
+      "name": "Lugaga-Wamuluma",
+      "countyCode": "038",
+      "constituencyId": "211"
+    },
+    {
+      "id": "1052",
+      "name": "South Maragoli",
+      "countyCode": "038",
+      "constituencyId": "211"
+    },
+    {
+      "id": "1053",
+      "name": "Central Maragoli",
+      "countyCode": "038",
+      "constituencyId": "211"
+    },
+    {
+      "id": "1054",
+      "name": "Mungoma",
+      "countyCode": "038",
+      "constituencyId": "211"
+    },
+    {
+      "id": "1055",
+      "name": "Lyaduywa/Izava",
+      "countyCode": "038",
+      "constituencyId": "212"
+    },
+    {
+      "id": "1056",
+      "name": "West Sabatia",
+      "countyCode": "038",
+      "constituencyId": "212"
+    },
+    {
+      "id": "1057",
+      "name": "Chavakali",
+      "countyCode": "038",
+      "constituencyId": "212"
+    },
+    {
+      "id": "1058",
+      "name": "North Maragoli",
+      "countyCode": "038",
+      "constituencyId": "212"
+    },
+    {
+      "id": "1059",
+      "name": "Wodanga",
+      "countyCode": "038",
+      "constituencyId": "212"
+    },
+    {
+      "id": "1060",
+      "name": "Busali",
+      "countyCode": "038",
+      "constituencyId": "212"
+    },
+    {
+      "id": "1061",
+      "name": "Shiru",
+      "countyCode": "038",
+      "constituencyId": "213"
+    },
+    {
+      "id": "1062",
+      "name": "Gisambai",
+      "countyCode": "038",
+      "constituencyId": "213"
+    },
+    {
+      "id": "1063",
+      "name": "Shamakhokho",
+      "countyCode": "038",
+      "constituencyId": "213"
+    },
+    {
+      "id": "1064",
+      "name": "Banja",
+      "countyCode": "038",
+      "constituencyId": "213"
+    },
+    {
+      "id": "1065",
+      "name": "Muhudu",
+      "countyCode": "038",
+      "constituencyId": "213"
+    },
+    {
+      "id": "1066",
+      "name": "Tambua",
+      "countyCode": "038",
+      "constituencyId": "213"
+    },
+    {
+      "id": "1067",
+      "name": "Jepkoyai",
+      "countyCode": "038",
+      "constituencyId": "213"
+    },
+    {
+      "id": "1068",
+      "name": "Luanda Township",
+      "countyCode": "038",
+      "constituencyId": "214"
+    },
+    {
+      "id": "1069",
+      "name": "Wemilabi",
+      "countyCode": "038",
+      "constituencyId": "214"
+    },
+    {
+      "id": "1070",
+      "name": "Mwibona",
+      "countyCode": "038",
+      "constituencyId": "214"
+    },
+    {
+      "id": "1071",
+      "name": "Luanda South",
+      "countyCode": "038",
+      "constituencyId": "214"
+    },
+    {
+      "id": "1072",
+      "name": "Emabungo",
+      "countyCode": "038",
+      "constituencyId": "214"
+    },
+    {
+      "id": "1073",
+      "name": "North East Bunyore",
+      "countyCode": "038",
+      "constituencyId": "215"
+    },
+    {
+      "id": "1074",
+      "name": "Central Bunyore",
+      "countyCode": "038",
+      "constituencyId": "215"
+    },
+    {
+      "id": "1075",
+      "name": "West Bunyore",
+      "countyCode": "038",
+      "constituencyId": "215"
+    },
+    {
+      "id": "1076",
+      "name": "Cheptais",
+      "countyCode": "039",
+      "constituencyId": "216"
+    },
+    {
+      "id": "1077",
+      "name": "Chesikaki",
+      "countyCode": "039",
+      "constituencyId": "216"
+    },
+    {
+      "id": "1078",
+      "name": "Chepyuk",
+      "countyCode": "039",
+      "constituencyId": "216"
+    },
+    {
+      "id": "1079",
+      "name": "Kapkateny",
+      "countyCode": "039",
+      "constituencyId": "216"
+    },
+    {
+      "id": "1080",
+      "name": "Kaptama",
+      "countyCode": "039",
+      "constituencyId": "216"
+    },
+    {
+      "id": "1081",
+      "name": "Elgon",
+      "countyCode": "039",
+      "constituencyId": "216"
+    },
+    {
+      "id": "1082",
+      "name": "Namwela",
+      "countyCode": "039",
+      "constituencyId": "217"
+    },
+    {
+      "id": "1083",
+      "name": "Malakisi/South Kulisiru",
+      "countyCode": "039",
+      "constituencyId": "217"
+    },
+    {
+      "id": "1084",
+      "name": "Lwandanyi",
+      "countyCode": "039",
+      "constituencyId": "217"
+    },
+    {
+      "id": "1085",
+      "name": "Kabuchai/Chwele",
+      "countyCode": "039",
+      "constituencyId": "218"
+    },
+    {
+      "id": "1086",
+      "name": "West Nalondo",
+      "countyCode": "039",
+      "constituencyId": "218"
+    },
+    {
+      "id": "1087",
+      "name": "Bwake/Luuya",
+      "countyCode": "039",
+      "constituencyId": "218"
+    },
+    {
+      "id": "1088",
+      "name": "Mukuyuni",
+      "countyCode": "039",
+      "constituencyId": "218"
+    },
+    {
+      "id": "1089",
+      "name": "South Bukusu",
+      "countyCode": "039",
+      "constituencyId": "219"
+    },
+    {
+      "id": "1090",
+      "name": "Bumula",
+      "countyCode": "039",
+      "constituencyId": "219"
+    },
+    {
+      "id": "1091",
+      "name": "Khasoko",
+      "countyCode": "039",
+      "constituencyId": "219"
+    },
+    {
+      "id": "1092",
+      "name": "Kabula",
+      "countyCode": "039",
+      "constituencyId": "219"
+    },
+    {
+      "id": "1093",
+      "name": "Kimaeti",
+      "countyCode": "039",
+      "constituencyId": "219"
+    },
+    {
+      "id": "1094",
+      "name": "West Bukusu",
+      "countyCode": "039",
+      "constituencyId": "219"
+    },
+    {
+      "id": "1095",
+      "name": "Siboti",
+      "countyCode": "039",
+      "constituencyId": "219"
+    },
+    {
+      "id": "1096",
+      "name": "Bukembe West",
+      "countyCode": "039",
+      "constituencyId": "220"
+    },
+    {
+      "id": "1097",
+      "name": "Bukembe East",
+      "countyCode": "039",
+      "constituencyId": "220"
+    },
+    {
+      "id": "1098",
+      "name": "Township",
+      "countyCode": "039",
+      "constituencyId": "220"
+    },
+    {
+      "id": "1099",
+      "name": "Khalaba",
+      "countyCode": "039",
+      "constituencyId": "220"
+    },
+    {
+      "id": "1100",
+      "name": "Musikoma",
+      "countyCode": "039",
+      "constituencyId": "220"
+    },
+    {
+      "id": "1101",
+      "name": "East Sang'alo",
+      "countyCode": "039",
+      "constituencyId": "220"
+    },
+    {
+      "id": "1102",
+      "name": "Marakaru/Tuuti",
+      "countyCode": "039",
+      "constituencyId": "220"
+    },
+    {
+      "id": "1103",
+      "name": "West Sang'alo",
+      "countyCode": "039",
+      "constituencyId": "220"
+    },
+    {
+      "id": "1104",
+      "name": "Mihuu",
+      "countyCode": "039",
+      "constituencyId": "221"
+    },
+    {
+      "id": "1105",
+      "name": "Ndivisi",
+      "countyCode": "039",
+      "constituencyId": "221"
+    },
+    {
+      "id": "1106",
+      "name": "Maraka",
+      "countyCode": "039",
+      "constituencyId": "221"
+    },
+    {
+      "id": "1107",
+      "name": "Misikhu",
+      "countyCode": "039",
+      "constituencyId": "222"
+    },
+    {
+      "id": "1108",
+      "name": "Sitikho",
+      "countyCode": "039",
+      "constituencyId": "222"
+    },
+    {
+      "id": "1109",
+      "name": "Matulo",
+      "countyCode": "039",
+      "constituencyId": "222"
+    },
+    {
+      "id": "1110",
+      "name": "Bokoli",
+      "countyCode": "039",
+      "constituencyId": "222"
+    },
+    {
+      "id": "1111",
+      "name": "Kibingei",
+      "countyCode": "039",
+      "constituencyId": "223"
+    },
+    {
+      "id": "1112",
+      "name": "Kimilili",
+      "countyCode": "039",
+      "constituencyId": "223"
+    },
+    {
+      "id": "1113",
+      "name": "Maeni",
+      "countyCode": "039",
+      "constituencyId": "223"
+    },
+    {
+      "id": "1114",
+      "name": "Kamukuywa",
+      "countyCode": "039",
+      "constituencyId": "223"
+    },
+    {
+      "id": "1115",
+      "name": "Mbakalo",
+      "countyCode": "039",
+      "constituencyId": "224"
+    },
+    {
+      "id": "1116",
+      "name": "Naitiri/Kabuyefwe",
+      "countyCode": "039",
+      "constituencyId": "224"
+    },
+    {
+      "id": "1117",
+      "name": "Milima",
+      "countyCode": "039",
+      "constituencyId": "224"
+    },
+    {
+      "id": "1118",
+      "name": "Ndalu/ Tabani",
+      "countyCode": "039",
+      "constituencyId": "224"
+    },
+    {
+      "id": "1119",
+      "name": "Tongaren",
+      "countyCode": "039",
+      "constituencyId": "224"
+    },
+    {
+      "id": "1120",
+      "name": "Soysambu/ Mitua",
+      "countyCode": "039",
+      "constituencyId": "224"
+    },
+    {
+      "id": "1121",
+      "name": "Malaba Central",
+      "countyCode": "040",
+      "constituencyId": "225"
+    },
+    {
+      "id": "1122",
+      "name": "Malaba North",
+      "countyCode": "040",
+      "constituencyId": "225"
+    },
+    {
+      "id": "1123",
+      "name": "Ang'urai South",
+      "countyCode": "040",
+      "constituencyId": "225"
+    },
+    {
+      "id": "1124",
+      "name": "Ang'urai North",
+      "countyCode": "040",
+      "constituencyId": "225"
+    },
+    {
+      "id": "1125",
+      "name": "Ang'urai East",
+      "countyCode": "040",
+      "constituencyId": "225"
+    },
+    {
+      "id": "1126",
+      "name": "Malaba South",
+      "countyCode": "040",
+      "constituencyId": "225"
+    },
+    {
+      "id": "1127",
+      "name": "Ang'orom",
+      "countyCode": "040",
+      "constituencyId": "226"
+    },
+    {
+      "id": "1128",
+      "name": "Chakol South",
+      "countyCode": "040",
+      "constituencyId": "226"
+    },
+    {
+      "id": "1129",
+      "name": "Chakol North",
+      "countyCode": "040",
+      "constituencyId": "226"
+    },
+    {
+      "id": "1130",
+      "name": "Amukura West",
+      "countyCode": "040",
+      "constituencyId": "226"
+    },
+    {
+      "id": "1131",
+      "name": "Amukura East",
+      "countyCode": "040",
+      "constituencyId": "226"
+    },
+    {
+      "id": "1132",
+      "name": "Amukura Central",
+      "countyCode": "040",
+      "constituencyId": "226"
+    },
+    {
+      "id": "1133",
+      "name": "Nambale Township",
+      "countyCode": "040",
+      "constituencyId": "227"
+    },
+    {
+      "id": "1134",
+      "name": "Bukhayo North/Waltsi",
+      "countyCode": "040",
+      "constituencyId": "227"
+    },
+    {
+      "id": "1135",
+      "name": "Bukhayo East",
+      "countyCode": "040",
+      "constituencyId": "227"
+    },
+    {
+      "id": "1136",
+      "name": "Bukhayo Central",
+      "countyCode": "040",
+      "constituencyId": "227"
+    },
+    {
+      "id": "1137",
+      "name": "Bukhayo West",
+      "countyCode": "040",
+      "constituencyId": "228"
+    },
+    {
+      "id": "1138",
+      "name": "Mayenje",
+      "countyCode": "040",
+      "constituencyId": "228"
+    },
+    {
+      "id": "1139",
+      "name": "Matayos South",
+      "countyCode": "040",
+      "constituencyId": "228"
+    },
+    {
+      "id": "1140",
+      "name": "Busibwabo",
+      "countyCode": "040",
+      "constituencyId": "228"
+    },
+    {
+      "id": "1141",
+      "name": "Burumba",
+      "countyCode": "040",
+      "constituencyId": "228"
+    },
+    {
+      "id": "1142",
+      "name": "Marachi West",
+      "countyCode": "040",
+      "constituencyId": "229"
+    },
+    {
+      "id": "1143",
+      "name": "Kingandole",
+      "countyCode": "040",
+      "constituencyId": "229"
+    },
+    {
+      "id": "1144",
+      "name": "Marachi Central",
+      "countyCode": "040",
+      "constituencyId": "229"
+    },
+    {
+      "id": "1145",
+      "name": "Marachi East",
+      "countyCode": "040",
+      "constituencyId": "229"
+    },
+    {
+      "id": "1146",
+      "name": "Marachi North",
+      "countyCode": "040",
+      "constituencyId": "229"
+    },
+    {
+      "id": "1147",
+      "name": "Elugulu",
+      "countyCode": "040",
+      "constituencyId": "229"
+    },
+    {
+      "id": "1148",
+      "name": "Namboboto Nambuku",
+      "countyCode": "040",
+      "constituencyId": "230"
+    },
+    {
+      "id": "1149",
+      "name": "Nangina",
+      "countyCode": "040",
+      "constituencyId": "230"
+    },
+    {
+      "id": "1150",
+      "name": "Ageng'a Nanguba",
+      "countyCode": "040",
+      "constituencyId": "230"
+    },
+    {
+      "id": "1151",
+      "name": "Bwiri",
+      "countyCode": "040",
+      "constituencyId": "230"
+    },
+    {
+      "id": "1152",
+      "name": "Bunyala Central",
+      "countyCode": "040",
+      "constituencyId": "231"
+    },
+    {
+      "id": "1153",
+      "name": "Bunyala North",
+      "countyCode": "040",
+      "constituencyId": "231"
+    },
+    {
+      "id": "1154",
+      "name": "Bunyala West",
+      "countyCode": "040",
+      "constituencyId": "231"
+    },
+    {
+      "id": "1155",
+      "name": "Bunyala South",
+      "countyCode": "040",
+      "constituencyId": "231"
+    },
+    {
+      "id": "1156",
+      "name": "West Ugenya",
+      "countyCode": "041",
+      "constituencyId": "232"
+    },
+    {
+      "id": "1157",
+      "name": "Ukwala",
+      "countyCode": "041",
+      "constituencyId": "232"
+    },
+    {
+      "id": "1158",
+      "name": "North Ugenya",
+      "countyCode": "041",
+      "constituencyId": "232"
+    },
+    {
+      "id": "1159",
+      "name": "East Ugenya",
+      "countyCode": "041",
+      "constituencyId": "232"
+    },
+    {
+      "id": "1160",
+      "name": "Sidindi",
+      "countyCode": "041",
+      "constituencyId": "233"
+    },
+    {
+      "id": "1161",
+      "name": "Sigomere",
+      "countyCode": "041",
+      "constituencyId": "233"
+    },
+    {
+      "id": "1162",
+      "name": "Ugunja",
+      "countyCode": "041",
+      "constituencyId": "233"
+    },
+    {
+      "id": "1163",
+      "name": "Usonga",
+      "countyCode": "041",
+      "constituencyId": "234"
+    },
+    {
+      "id": "1164",
+      "name": "West Alego",
+      "countyCode": "041",
+      "constituencyId": "234"
+    },
+    {
+      "id": "1165",
+      "name": "Central Alego",
+      "countyCode": "041",
+      "constituencyId": "234"
+    },
+    {
+      "id": "1166",
+      "name": "Siaya Township",
+      "countyCode": "041",
+      "constituencyId": "234"
+    },
+    {
+      "id": "1167",
+      "name": "North Alego",
+      "countyCode": "041",
+      "constituencyId": "234"
+    },
+    {
+      "id": "1168",
+      "name": "South East Alego",
+      "countyCode": "041",
+      "constituencyId": "234"
+    },
+    {
+      "id": "1169",
+      "name": "North Gem",
+      "countyCode": "041",
+      "constituencyId": "235"
+    },
+    {
+      "id": "1170",
+      "name": "West Gem",
+      "countyCode": "041",
+      "constituencyId": "235"
+    },
+    {
+      "id": "1171",
+      "name": "Central Gem",
+      "countyCode": "041",
+      "constituencyId": "235"
+    },
+    {
+      "id": "1172",
+      "name": "Yala Township",
+      "countyCode": "041",
+      "constituencyId": "235"
+    },
+    {
+      "id": "1173",
+      "name": "East Gem",
+      "countyCode": "041",
+      "constituencyId": "235"
+    },
+    {
+      "id": "1174",
+      "name": "South Gem",
+      "countyCode": "041",
+      "constituencyId": "235"
+    },
+    {
+      "id": "1175",
+      "name": "West Yimbo",
+      "countyCode": "041",
+      "constituencyId": "236"
+    },
+    {
+      "id": "1176",
+      "name": "Central Sakwa",
+      "countyCode": "041",
+      "constituencyId": "236"
+    },
+    {
+      "id": "1177",
+      "name": "South Sakwa",
+      "countyCode": "041",
+      "constituencyId": "236"
+    },
+    {
+      "id": "1178",
+      "name": "Yimbo East",
+      "countyCode": "041",
+      "constituencyId": "236"
+    },
+    {
+      "id": "1179",
+      "name": "West Sakwa",
+      "countyCode": "041",
+      "constituencyId": "236"
+    },
+    {
+      "id": "1180",
+      "name": "North Sakwa",
+      "countyCode": "041",
+      "constituencyId": "236"
+    },
+    {
+      "id": "1181",
+      "name": "East Asembo",
+      "countyCode": "041",
+      "constituencyId": "237"
+    },
+    {
+      "id": "1182",
+      "name": "West Asembo",
+      "countyCode": "041",
+      "constituencyId": "237"
+    },
+    {
+      "id": "1183",
+      "name": "North Uyoma",
+      "countyCode": "041",
+      "constituencyId": "237"
+    },
+    {
+      "id": "1184",
+      "name": "South Uyoma",
+      "countyCode": "041",
+      "constituencyId": "237"
+    },
+    {
+      "id": "1185",
+      "name": "West Uyoma",
+      "countyCode": "041",
+      "constituencyId": "237"
+    },
+    {
+      "id": "1186",
+      "name": "Kajulu",
+      "countyCode": "042",
+      "constituencyId": "238"
+    },
+    {
+      "id": "1187",
+      "name": "Kolwa East",
+      "countyCode": "042",
+      "constituencyId": "238"
+    },
+    {
+      "id": "1188",
+      "name": "Manyatta 'B'",
+      "countyCode": "042",
+      "constituencyId": "238"
+    },
+    {
+      "id": "1189",
+      "name": "Nyalenda 'A'",
+      "countyCode": "042",
+      "constituencyId": "238"
+    },
+    {
+      "id": "1190",
+      "name": "Kolwa Central",
+      "countyCode": "042",
+      "constituencyId": "238"
+    },
+    {
+      "id": "1191",
+      "name": "South West Kisumu",
+      "countyCode": "042",
+      "constituencyId": "239"
+    },
+    {
+      "id": "1192",
+      "name": "Central Kisumu",
+      "countyCode": "042",
+      "constituencyId": "239"
+    },
+    {
+      "id": "1193",
+      "name": "Kisumu North",
+      "countyCode": "042",
+      "constituencyId": "239"
+    },
+    {
+      "id": "1194",
+      "name": "West Kisumu",
+      "countyCode": "042",
+      "constituencyId": "239"
+    },
+    {
+      "id": "1195",
+      "name": "North West Kisumu",
+      "countyCode": "042",
+      "constituencyId": "239"
+    },
+    {
+      "id": "1196",
+      "name": "Railways",
+      "countyCode": "042",
+      "constituencyId": "240"
+    },
+    {
+      "id": "1197",
+      "name": "Migosi",
+      "countyCode": "042",
+      "constituencyId": "240"
+    },
+    {
+      "id": "1198",
+      "name": "Shaurimoyo Kaloleni",
+      "countyCode": "042",
+      "constituencyId": "240"
+    },
+    {
+      "id": "1199",
+      "name": "Market Milimani",
+      "countyCode": "042",
+      "constituencyId": "240"
+    },
+    {
+      "id": "1200",
+      "name": "Kondele",
+      "countyCode": "042",
+      "constituencyId": "240"
+    },
+    {
+      "id": "1201",
+      "name": "Nyalenda B",
+      "countyCode": "042",
+      "constituencyId": "240"
+    },
+    {
+      "id": "1202",
+      "name": "West Seme",
+      "countyCode": "042",
+      "constituencyId": "241"
+    },
+    {
+      "id": "1203",
+      "name": "Central Seme",
+      "countyCode": "042",
+      "constituencyId": "241"
+    },
+    {
+      "id": "1204",
+      "name": "East Seme",
+      "countyCode": "042",
+      "constituencyId": "241"
+    },
+    {
+      "id": "1205",
+      "name": "North Seme",
+      "countyCode": "042",
+      "constituencyId": "241"
+    },
+    {
+      "id": "1206",
+      "name": "East Kano/Wawidhi",
+      "countyCode": "042",
+      "constituencyId": "242"
+    },
+    {
+      "id": "1207",
+      "name": "Awasi/Onjiko",
+      "countyCode": "042",
+      "constituencyId": "242"
+    },
+    {
+      "id": "1208",
+      "name": "Ahero",
+      "countyCode": "042",
+      "constituencyId": "242"
+    },
+    {
+      "id": "1209",
+      "name": "Kabonyo/Kanyagwal",
+      "countyCode": "042",
+      "constituencyId": "242"
+    },
+    {
+      "id": "1210",
+      "name": "Kobura",
+      "countyCode": "042",
+      "constituencyId": "242"
+    },
+    {
+      "id": "1211",
+      "name": "Miwani",
+      "countyCode": "042",
+      "constituencyId": "243"
+    },
+    {
+      "id": "1212",
+      "name": "Ombeyi",
+      "countyCode": "042",
+      "constituencyId": "243"
+    },
+    {
+      "id": "1213",
+      "name": "Masogo/Nyang'oma",
+      "countyCode": "042",
+      "constituencyId": "243"
+    },
+    {
+      "id": "1214",
+      "name": "Chemelil",
+      "countyCode": "042",
+      "constituencyId": "243"
+    },
+    {
+      "id": "1215",
+      "name": "Muhoroni/Koru",
+      "countyCode": "042",
+      "constituencyId": "243"
+    },
+    {
+      "id": "1216",
+      "name": "South West Nyakach",
+      "countyCode": "042",
+      "constituencyId": "244"
+    },
+    {
+      "id": "1217",
+      "name": "North Nyakach",
+      "countyCode": "042",
+      "constituencyId": "244"
+    },
+    {
+      "id": "1218",
+      "name": "Central Nyakach",
+      "countyCode": "042",
+      "constituencyId": "244"
+    },
+    {
+      "id": "1219",
+      "name": "West Nyakach",
+      "countyCode": "042",
+      "constituencyId": "244"
+    },
+    {
+      "id": "1220",
+      "name": "South East Nyakach",
+      "countyCode": "042",
+      "constituencyId": "244"
+    },
+    {
+      "id": "1221",
+      "name": "West Kasipul",
+      "countyCode": "043",
+      "constituencyId": "245"
+    },
+    {
+      "id": "1222",
+      "name": "South Kasipul",
+      "countyCode": "043",
+      "constituencyId": "245"
+    },
+    {
+      "id": "1223",
+      "name": "Central Kasipul",
+      "countyCode": "043",
+      "constituencyId": "245"
+    },
+    {
+      "id": "1224",
+      "name": "East Kamagak",
+      "countyCode": "043",
+      "constituencyId": "245"
+    },
+    {
+      "id": "1225",
+      "name": "West Kamagak",
+      "countyCode": "043",
+      "constituencyId": "245"
+    },
+    {
+      "id": "1226",
+      "name": "Kabondo East",
+      "countyCode": "043",
+      "constituencyId": "246"
+    },
+    {
+      "id": "1227",
+      "name": "Kabondo West",
+      "countyCode": "043",
+      "constituencyId": "246"
+    },
+    {
+      "id": "1228",
+      "name": "Kokwanyo/Kakelo",
+      "countyCode": "043",
+      "constituencyId": "246"
+    },
+    {
+      "id": "1229",
+      "name": "Kojwach",
+      "countyCode": "043",
+      "constituencyId": "246"
+    },
+    {
+      "id": "1230",
+      "name": "West Karachuonyo",
+      "countyCode": "043",
+      "constituencyId": "247"
+    },
+    {
+      "id": "1231",
+      "name": "North Karachuonyo",
+      "countyCode": "043",
+      "constituencyId": "247"
+    },
+    {
+      "id": "1232",
+      "name": "Central",
+      "countyCode": "043",
+      "constituencyId": "247"
+    },
+    {
+      "id": "1233",
+      "name": "Kanyaluo",
+      "countyCode": "043",
+      "constituencyId": "247"
+    },
+    {
+      "id": "1234",
+      "name": "Kibiri",
+      "countyCode": "043",
+      "constituencyId": "247"
+    },
+    {
+      "id": "1235",
+      "name": "Wangchieng",
+      "countyCode": "043",
+      "constituencyId": "247"
+    },
+    {
+      "id": "1236",
+      "name": "Kendu Bay Town",
+      "countyCode": "043",
+      "constituencyId": "247"
+    },
+    {
+      "id": "1237",
+      "name": "West Gem",
+      "countyCode": "043",
+      "constituencyId": "248"
+    },
+    {
+      "id": "1238",
+      "name": "East Gem",
+      "countyCode": "043",
+      "constituencyId": "248"
+    },
+    {
+      "id": "1239",
+      "name": "Kagan",
+      "countyCode": "043",
+      "constituencyId": "248"
+    },
+    {
+      "id": "1240",
+      "name": "Kochia",
+      "countyCode": "043",
+      "constituencyId": "248"
+    },
+    {
+      "id": "1241",
+      "name": "Homa Bay Central",
+      "countyCode": "043",
+      "constituencyId": "249"
+    },
+    {
+      "id": "1242",
+      "name": "Homa Bay Arujo",
+      "countyCode": "043",
+      "constituencyId": "249"
+    },
+    {
+      "id": "1243",
+      "name": "Homa Bay West",
+      "countyCode": "043",
+      "constituencyId": "249"
+    },
+    {
+      "id": "1244",
+      "name": "Homa Bay East",
+      "countyCode": "043",
+      "constituencyId": "249"
+    },
+    {
+      "id": "1245",
+      "name": "Kwabwai",
+      "countyCode": "043",
+      "constituencyId": "250"
+    },
+    {
+      "id": "1246",
+      "name": "Kanyadoto",
+      "countyCode": "043",
+      "constituencyId": "250"
+    },
+    {
+      "id": "1247",
+      "name": "Kanyikela",
+      "countyCode": "043",
+      "constituencyId": "250"
+    },
+    {
+      "id": "1248",
+      "name": "Kabuoch North",
+      "countyCode": "043",
+      "constituencyId": "250"
+    },
+    {
+      "id": "1249",
+      "name": "Kabuoch South/Pala",
+      "countyCode": "043",
+      "constituencyId": "250"
+    },
+    {
+      "id": "1250",
+      "name": "Kanyamwa Kologi",
+      "countyCode": "043",
+      "constituencyId": "250"
+    },
+    {
+      "id": "1251",
+      "name": "Kanyamwa Kosewe",
+      "countyCode": "043",
+      "constituencyId": "250"
+    },
+    {
+      "id": "1252",
+      "name": "Mfangano Island",
+      "countyCode": "043",
+      "constituencyId": "251"
+    },
+    {
+      "id": "1253",
+      "name": "Rusinga Island",
+      "countyCode": "043",
+      "constituencyId": "251"
+    },
+    {
+      "id": "1254",
+      "name": "Kasgunga",
+      "countyCode": "043",
+      "constituencyId": "251"
+    },
+    {
+      "id": "1255",
+      "name": "Gembe",
+      "countyCode": "043",
+      "constituencyId": "251"
+    },
+    {
+      "id": "1256",
+      "name": "Lambwe",
+      "countyCode": "043",
+      "constituencyId": "251"
+    },
+    {
+      "id": "1257",
+      "name": "Gwassi South",
+      "countyCode": "043",
+      "constituencyId": "252"
+    },
+    {
+      "id": "1258",
+      "name": "Gwassi North",
+      "countyCode": "043",
+      "constituencyId": "252"
+    },
+    {
+      "id": "1259",
+      "name": "Kaksingri West",
+      "countyCode": "043",
+      "constituencyId": "252"
+    },
+    {
+      "id": "1260",
+      "name": "Ruma-Kaksingri",
+      "countyCode": "043",
+      "constituencyId": "252"
+    },
+    {
+      "id": "1261",
+      "name": "North Kamagambo",
+      "countyCode": "044",
+      "constituencyId": "253"
+    },
+    {
+      "id": "1262",
+      "name": "Central Kamagambo",
+      "countyCode": "044",
+      "constituencyId": "253"
+    },
+    {
+      "id": "1263",
+      "name": "East Kamagambo",
+      "countyCode": "044",
+      "constituencyId": "253"
+    },
+    {
+      "id": "1264",
+      "name": "South Kamagambo",
+      "countyCode": "044",
+      "constituencyId": "253"
+    },
+    {
+      "id": "1265",
+      "name": "North Sakwa",
+      "countyCode": "044",
+      "constituencyId": "254"
+    },
+    {
+      "id": "1266",
+      "name": "South Sakwa",
+      "countyCode": "044",
+      "constituencyId": "254"
+    },
+    {
+      "id": "1267",
+      "name": "West Sakwa",
+      "countyCode": "044",
+      "constituencyId": "254"
+    },
+    {
+      "id": "1268",
+      "name": "Central Sakwa",
+      "countyCode": "044",
+      "constituencyId": "254"
+    },
+    {
+      "id": "1269",
+      "name": "God Jope",
+      "countyCode": "044",
+      "constituencyId": "255"
+    },
+    {
+      "id": "1270",
+      "name": "Suna Central",
+      "countyCode": "044",
+      "constituencyId": "255"
+    },
+    {
+      "id": "1271",
+      "name": "Kakrao",
+      "countyCode": "044",
+      "constituencyId": "255"
+    },
+    {
+      "id": "1272",
+      "name": "Kwa",
+      "countyCode": "044",
+      "constituencyId": "255"
+    },
+    {
+      "id": "1273",
+      "name": "Wiga",
+      "countyCode": "044",
+      "constituencyId": "256"
+    },
+    {
+      "id": "1274",
+      "name": "Wasweta Ii",
+      "countyCode": "044",
+      "constituencyId": "256"
+    },
+    {
+      "id": "1275",
+      "name": "Ragana-Oruba",
+      "countyCode": "044",
+      "constituencyId": "256"
+    },
+    {
+      "id": "1276",
+      "name": "Wasimbete",
+      "countyCode": "044",
+      "constituencyId": "256"
+    },
+    {
+      "id": "1277",
+      "name": "West Kanyamkago",
+      "countyCode": "044",
+      "constituencyId": "257"
+    },
+    {
+      "id": "1278",
+      "name": "North Kanyamkago",
+      "countyCode": "044",
+      "constituencyId": "257"
+    },
+    {
+      "id": "1279",
+      "name": "Central Kanyamkago",
+      "countyCode": "044",
+      "constituencyId": "257"
+    },
+    {
+      "id": "1280",
+      "name": "South Kanyamkago",
+      "countyCode": "044",
+      "constituencyId": "257"
+    },
+    {
+      "id": "1281",
+      "name": "East Kanyamkago",
+      "countyCode": "044",
+      "constituencyId": "257"
+    },
+    {
+      "id": "1282",
+      "name": "Kachien'g",
+      "countyCode": "044",
+      "constituencyId": "258"
+    },
+    {
+      "id": "1283",
+      "name": "Kanyasa",
+      "countyCode": "044",
+      "constituencyId": "258"
+    },
+    {
+      "id": "1284",
+      "name": "North Kadem",
+      "countyCode": "044",
+      "constituencyId": "258"
+    },
+    {
+      "id": "1285",
+      "name": "Macalder/Kanyarwanda",
+      "countyCode": "044",
+      "constituencyId": "258"
+    },
+    {
+      "id": "1286",
+      "name": "Kaler",
+      "countyCode": "044",
+      "constituencyId": "258"
+    },
+    {
+      "id": "1287",
+      "name": "Got Kachola",
+      "countyCode": "044",
+      "constituencyId": "258"
+    },
+    {
+      "id": "1288",
+      "name": "Muhuru",
+      "countyCode": "044",
+      "constituencyId": "258"
+    },
+    {
+      "id": "1289",
+      "name": "Bukira East",
+      "countyCode": "044",
+      "constituencyId": "259"
+    },
+    {
+      "id": "1290",
+      "name": "Bukira Centrl/Ikerege",
+      "countyCode": "044",
+      "constituencyId": "259"
+    },
+    {
+      "id": "1291",
+      "name": "Isibania",
+      "countyCode": "044",
+      "constituencyId": "259"
+    },
+    {
+      "id": "1292",
+      "name": "Makerero",
+      "countyCode": "044",
+      "constituencyId": "259"
+    },
+    {
+      "id": "1293",
+      "name": "Masaba",
+      "countyCode": "044",
+      "constituencyId": "259"
+    },
+    {
+      "id": "1294",
+      "name": "Tagare",
+      "countyCode": "044",
+      "constituencyId": "259"
+    },
+    {
+      "id": "1295",
+      "name": "Nyamosense/Komosoko",
+      "countyCode": "044",
+      "constituencyId": "259"
+    },
+    {
+      "id": "1296",
+      "name": "Gokeharaka/Getambwega",
+      "countyCode": "044",
+      "constituencyId": "260"
+    },
+    {
+      "id": "1297",
+      "name": "Ntimaru West",
+      "countyCode": "044",
+      "constituencyId": "260"
+    },
+    {
+      "id": "1298",
+      "name": "Ntimaru East",
+      "countyCode": "044",
+      "constituencyId": "260"
+    },
+    {
+      "id": "1299",
+      "name": "Nyabasi East",
+      "countyCode": "044",
+      "constituencyId": "260"
+    },
+    {
+      "id": "1300",
+      "name": "Nyabasi West",
+      "countyCode": "044",
+      "constituencyId": "260"
+    },
+    {
+      "id": "1301",
+      "name": "Bomariba",
+      "countyCode": "045",
+      "constituencyId": "261"
+    },
+    {
+      "id": "1302",
+      "name": "Bogiakumu",
+      "countyCode": "045",
+      "constituencyId": "261"
+    },
+    {
+      "id": "1303",
+      "name": "Bomorenda",
+      "countyCode": "045",
+      "constituencyId": "261"
+    },
+    {
+      "id": "1304",
+      "name": "Riana",
+      "countyCode": "045",
+      "constituencyId": "261"
+    },
+    {
+      "id": "1305",
+      "name": "Tabaka",
+      "countyCode": "045",
+      "constituencyId": "262"
+    },
+    {
+      "id": "1306",
+      "name": "Boikang'a",
+      "countyCode": "045",
+      "constituencyId": "262"
+    },
+    {
+      "id": "1307",
+      "name": "Bogetenga",
+      "countyCode": "045",
+      "constituencyId": "262"
+    },
+    {
+      "id": "1308",
+      "name": "Borabu / Chitago",
+      "countyCode": "045",
+      "constituencyId": "262"
+    },
+    {
+      "id": "1309",
+      "name": "Moticho",
+      "countyCode": "045",
+      "constituencyId": "262"
+    },
+    {
+      "id": "1310",
+      "name": "Getenga",
+      "countyCode": "045",
+      "constituencyId": "262"
+    },
+    {
+      "id": "1311",
+      "name": "Bombaba Borabu",
+      "countyCode": "045",
+      "constituencyId": "263"
+    },
+    {
+      "id": "1312",
+      "name": "Boochi Borabu",
+      "countyCode": "045",
+      "constituencyId": "263"
+    },
+    {
+      "id": "1313",
+      "name": "Bokimonge",
+      "countyCode": "045",
+      "constituencyId": "263"
+    },
+    {
+      "id": "1314",
+      "name": "Magenche",
+      "countyCode": "045",
+      "constituencyId": "263"
+    },
+    {
+      "id": "1315",
+      "name": "Masige West",
+      "countyCode": "045",
+      "constituencyId": "264"
+    },
+    {
+      "id": "1316",
+      "name": "Masige East",
+      "countyCode": "045",
+      "constituencyId": "264"
+    },
+    {
+      "id": "1317",
+      "name": "Basi Central",
+      "countyCode": "045",
+      "constituencyId": "264"
+    },
+    {
+      "id": "1318",
+      "name": "Nyacheki",
+      "countyCode": "045",
+      "constituencyId": "264"
+    },
+    {
+      "id": "1319",
+      "name": "Basi Bogetaorio",
+      "countyCode": "045",
+      "constituencyId": "264"
+    },
+    {
+      "id": "1320",
+      "name": "Bobasi Chache",
+      "countyCode": "045",
+      "constituencyId": "264"
+    },
+    {
+      "id": "1321",
+      "name": "Sameta/Mokwerero",
+      "countyCode": "045",
+      "constituencyId": "264"
+    },
+    {
+      "id": "1322",
+      "name": "Bobasi Boitangare",
+      "countyCode": "045",
+      "constituencyId": "264"
+    },
+    {
+      "id": "1323",
+      "name": "Majoge Basi",
+      "countyCode": "045",
+      "constituencyId": "265"
+    },
+    {
+      "id": "1324",
+      "name": "Boochi/Tendere",
+      "countyCode": "045",
+      "constituencyId": "265"
+    },
+    {
+      "id": "1325",
+      "name": "Bosoti/Sengera",
+      "countyCode": "045",
+      "constituencyId": "265"
+    },
+    {
+      "id": "1326",
+      "name": "Ichuni",
+      "countyCode": "045",
+      "constituencyId": "266"
+    },
+    {
+      "id": "1327",
+      "name": "Nyamasibi",
+      "countyCode": "045",
+      "constituencyId": "266"
+    },
+    {
+      "id": "1328",
+      "name": "Masimba",
+      "countyCode": "045",
+      "constituencyId": "266"
+    },
+    {
+      "id": "1329",
+      "name": "Gesusu",
+      "countyCode": "045",
+      "constituencyId": "266"
+    },
+    {
+      "id": "1330",
+      "name": "Kiamokama",
+      "countyCode": "045",
+      "constituencyId": "266"
+    },
+    {
+      "id": "1331",
+      "name": "Bobaracho",
+      "countyCode": "045",
+      "constituencyId": "267"
+    },
+    {
+      "id": "1332",
+      "name": "Kisii Central",
+      "countyCode": "045",
+      "constituencyId": "267"
+    },
+    {
+      "id": "1333",
+      "name": "Keumbu",
+      "countyCode": "045",
+      "constituencyId": "267"
+    },
+    {
+      "id": "1334",
+      "name": "Kiogoro",
+      "countyCode": "045",
+      "constituencyId": "267"
+    },
+    {
+      "id": "1335",
+      "name": "Birongo",
+      "countyCode": "045",
+      "constituencyId": "267"
+    },
+    {
+      "id": "1336",
+      "name": "Ibeno",
+      "countyCode": "045",
+      "constituencyId": "267"
+    },
+    {
+      "id": "1337",
+      "name": "Monyerero",
+      "countyCode": "045",
+      "constituencyId": "268"
+    },
+    {
+      "id": "1338",
+      "name": "Sensi",
+      "countyCode": "045",
+      "constituencyId": "268"
+    },
+    {
+      "id": "1339",
+      "name": "Marani",
+      "countyCode": "045",
+      "constituencyId": "268"
+    },
+    {
+      "id": "1340",
+      "name": "Kegogi",
+      "countyCode": "045",
+      "constituencyId": "268"
+    },
+    {
+      "id": "1341",
+      "name": "Bogusero",
+      "countyCode": "045",
+      "constituencyId": "269"
+    },
+    {
+      "id": "1342",
+      "name": "Bogeka",
+      "countyCode": "045",
+      "constituencyId": "269"
+    },
+    {
+      "id": "1343",
+      "name": "Nyakoe",
+      "countyCode": "045",
+      "constituencyId": "269"
+    },
+    {
+      "id": "1344",
+      "name": "Kitutu  Central",
+      "countyCode": "045",
+      "constituencyId": "269"
+    },
+    {
+      "id": "1345",
+      "name": "Nyatieko",
+      "countyCode": "045",
+      "constituencyId": "269"
+    },
+    {
+      "id": "1346",
+      "name": "Rigoma",
+      "countyCode": "046",
+      "constituencyId": "270"
+    },
+    {
+      "id": "1347",
+      "name": "Gachuba",
+      "countyCode": "046",
+      "constituencyId": "270"
+    },
+    {
+      "id": "1348",
+      "name": "Kemera",
+      "countyCode": "046",
+      "constituencyId": "270"
+    },
+    {
+      "id": "1349",
+      "name": "Magombo",
+      "countyCode": "046",
+      "constituencyId": "270"
+    },
+    {
+      "id": "1350",
+      "name": "Manga",
+      "countyCode": "046",
+      "constituencyId": "270"
+    },
+    {
+      "id": "1351",
+      "name": "Gesima",
+      "countyCode": "046",
+      "constituencyId": "270"
+    },
+    {
+      "id": "1352",
+      "name": "Nyamaiya",
+      "countyCode": "046",
+      "constituencyId": "271"
+    },
+    {
+      "id": "1353",
+      "name": "Bogichora",
+      "countyCode": "046",
+      "constituencyId": "271"
+    },
+    {
+      "id": "1354",
+      "name": "Bosamaro",
+      "countyCode": "046",
+      "constituencyId": "271"
+    },
+    {
+      "id": "1355",
+      "name": "Bonyamatuta",
+      "countyCode": "046",
+      "constituencyId": "271"
+    },
+    {
+      "id": "1356",
+      "name": "Township",
+      "countyCode": "046",
+      "constituencyId": "271"
+    },
+    {
+      "id": "1357",
+      "name": "Itibo",
+      "countyCode": "046",
+      "constituencyId": "272"
+    },
+    {
+      "id": "1358",
+      "name": "Bomwagamo",
+      "countyCode": "046",
+      "constituencyId": "272"
+    },
+    {
+      "id": "1359",
+      "name": "Bokeira",
+      "countyCode": "046",
+      "constituencyId": "272"
+    },
+    {
+      "id": "1360",
+      "name": "Magwagwa",
+      "countyCode": "046",
+      "constituencyId": "272"
+    },
+    {
+      "id": "1361",
+      "name": "Ekerenyo",
+      "countyCode": "046",
+      "constituencyId": "272"
+    },
+    {
+      "id": "1362",
+      "name": "Mekenene",
+      "countyCode": "046",
+      "constituencyId": "273"
+    },
+    {
+      "id": "1363",
+      "name": "Kiabonyoru",
+      "countyCode": "046",
+      "constituencyId": "273"
+    },
+    {
+      "id": "1364",
+      "name": "Nyansiongo",
+      "countyCode": "046",
+      "constituencyId": "273"
+    },
+    {
+      "id": "1365",
+      "name": "Esise",
+      "countyCode": "046",
+      "constituencyId": "273"
+    },
+    {
+      "id": "1366",
+      "name": "Kitisuru",
+      "countyCode": "047",
+      "constituencyId": "274"
+    },
+    {
+      "id": "1367",
+      "name": "Parklands/Highridge",
+      "countyCode": "047",
+      "constituencyId": "274"
+    },
+    {
+      "id": "1368",
+      "name": "Karura",
+      "countyCode": "047",
+      "constituencyId": "274"
+    },
+    {
+      "id": "1369",
+      "name": "Kangemi",
+      "countyCode": "047",
+      "constituencyId": "274"
+    },
+    {
+      "id": "1370",
+      "name": "Mountain View",
+      "countyCode": "047",
+      "constituencyId": "274"
+    },
+    {
+      "id": "1371",
+      "name": "Kilimani",
+      "countyCode": "047",
+      "constituencyId": "275"
+    },
+    {
+      "id": "1372",
+      "name": "Kawangware",
+      "countyCode": "047",
+      "constituencyId": "275"
+    },
+    {
+      "id": "1373",
+      "name": "Gatina",
+      "countyCode": "047",
+      "constituencyId": "275"
+    },
+    {
+      "id": "1374",
+      "name": "Kileleshwa",
+      "countyCode": "047",
+      "constituencyId": "275"
+    },
+    {
+      "id": "1375",
+      "name": "Kabiro",
+      "countyCode": "047",
+      "constituencyId": "275"
+    },
+    {
+      "id": "1376",
+      "name": "Mutu-Ini",
+      "countyCode": "047",
+      "constituencyId": "276"
+    },
+    {
+      "id": "1377",
+      "name": "Ngando",
+      "countyCode": "047",
+      "constituencyId": "276"
+    },
+    {
+      "id": "1378",
+      "name": "Riruta",
+      "countyCode": "047",
+      "constituencyId": "276"
+    },
+    {
+      "id": "1379",
+      "name": "Uthiru/Ruthimitu",
+      "countyCode": "047",
+      "constituencyId": "276"
+    },
+    {
+      "id": "1380",
+      "name": "Waithaka",
+      "countyCode": "047",
+      "constituencyId": "276"
+    },
+    {
+      "id": "1381",
+      "name": "Karen",
+      "countyCode": "047",
+      "constituencyId": "277"
+    },
+    {
+      "id": "1382",
+      "name": "Nairobi West",
+      "countyCode": "047",
+      "constituencyId": "277"
+    },
+    {
+      "id": "1383",
+      "name": "Mugumu-Ini",
+      "countyCode": "047",
+      "constituencyId": "277"
+    },
+    {
+      "id": "1384",
+      "name": "South C",
+      "countyCode": "047",
+      "constituencyId": "277"
+    },
+    {
+      "id": "1385",
+      "name": "Nyayo Highrise",
+      "countyCode": "047",
+      "constituencyId": "277"
+    },
+    {
+      "id": "1386",
+      "name": "Laini Saba",
+      "countyCode": "047",
+      "constituencyId": "278"
+    },
+    {
+      "id": "1387",
+      "name": "Lindi",
+      "countyCode": "047",
+      "constituencyId": "278"
+    },
+    {
+      "id": "1388",
+      "name": "Makina",
+      "countyCode": "047",
+      "constituencyId": "278"
+    },
+    {
+      "id": "1389",
+      "name": "Woodley/Kenyatta Golf Course",
+      "countyCode": "047",
+      "constituencyId": "278"
+    },
+    {
+      "id": "1390",
+      "name": "Sarangombe",
+      "countyCode": "047",
+      "constituencyId": "278"
+    },
+    {
+      "id": "1391",
+      "name": "Githurai",
+      "countyCode": "047",
+      "constituencyId": "279"
+    },
+    {
+      "id": "1392",
+      "name": "Kahawa West",
+      "countyCode": "047",
+      "constituencyId": "279"
+    },
+    {
+      "id": "1393",
+      "name": "Zimmerman",
+      "countyCode": "047",
+      "constituencyId": "279"
+    },
+    {
+      "id": "1394",
+      "name": "Roysambu",
+      "countyCode": "047",
+      "constituencyId": "279"
+    },
+    {
+      "id": "1395",
+      "name": "Kahawa",
+      "countyCode": "047",
+      "constituencyId": "279"
+    },
+    {
+      "id": "1396",
+      "name": "Clay City",
+      "countyCode": "047",
+      "constituencyId": "280"
+    },
+    {
+      "id": "1397",
+      "name": "Mwiki",
+      "countyCode": "047",
+      "constituencyId": "280"
+    },
+    {
+      "id": "1398",
+      "name": "Kasarani",
+      "countyCode": "047",
+      "constituencyId": "280"
+    },
+    {
+      "id": "1399",
+      "name": "Njiru",
+      "countyCode": "047",
+      "constituencyId": "280"
+    },
+    {
+      "id": "1400",
+      "name": "Ruai",
+      "countyCode": "047",
+      "constituencyId": "280"
+    },
+    {
+      "id": "1401",
+      "name": "Baba Dogo",
+      "countyCode": "047",
+      "constituencyId": "281"
+    },
+    {
+      "id": "1402",
+      "name": "Utalii",
+      "countyCode": "047",
+      "constituencyId": "281"
+    },
+    {
+      "id": "1403",
+      "name": "Mathare North",
+      "countyCode": "047",
+      "constituencyId": "281"
+    },
+    {
+      "id": "1404",
+      "name": "Lucky Summer",
+      "countyCode": "047",
+      "constituencyId": "281"
+    },
+    {
+      "id": "1405",
+      "name": "Korogocho",
+      "countyCode": "047",
+      "constituencyId": "281"
+    },
+    {
+      "id": "1406",
+      "name": "Imara Daima",
+      "countyCode": "047",
+      "constituencyId": "282"
+    },
+    {
+      "id": "1407",
+      "name": "Kwa Njenga",
+      "countyCode": "047",
+      "constituencyId": "282"
+    },
+    {
+      "id": "1408",
+      "name": "Kwa Reuben",
+      "countyCode": "047",
+      "constituencyId": "282"
+    },
+    {
+      "id": "1409",
+      "name": "Pipeline",
+      "countyCode": "047",
+      "constituencyId": "282"
+    },
+    {
+      "id": "1410",
+      "name": "Kware",
+      "countyCode": "047",
+      "constituencyId": "282"
+    },
+    {
+      "id": "1411",
+      "name": "Kariobangi North",
+      "countyCode": "047",
+      "constituencyId": "283"
+    },
+    {
+      "id": "1412",
+      "name": "Dandora Area I",
+      "countyCode": "047",
+      "constituencyId": "283"
+    },
+    {
+      "id": "1413",
+      "name": "Dandora Area Ii",
+      "countyCode": "047",
+      "constituencyId": "283"
+    },
+    {
+      "id": "1414",
+      "name": "Dandora Area Iii",
+      "countyCode": "047",
+      "constituencyId": "283"
+    },
+    {
+      "id": "1415",
+      "name": "Dandora Area Iv",
+      "countyCode": "047",
+      "constituencyId": "283"
+    },
+    {
+      "id": "1416",
+      "name": "Kayole North",
+      "countyCode": "047",
+      "constituencyId": "284"
+    },
+    {
+      "id": "1417",
+      "name": "Kayole Central",
+      "countyCode": "047",
+      "constituencyId": "284"
+    },
+    {
+      "id": "1418",
+      "name": "Kayole South",
+      "countyCode": "047",
+      "constituencyId": "284"
+    },
+    {
+      "id": "1419",
+      "name": "Komarock",
+      "countyCode": "047",
+      "constituencyId": "284"
+    },
+    {
+      "id": "1420",
+      "name": "Matopeni/Spring Valley",
+      "countyCode": "047",
+      "constituencyId": "284"
+    },
+    {
+      "id": "1421",
+      "name": "Upper Savannah",
+      "countyCode": "047",
+      "constituencyId": "285"
+    },
+    {
+      "id": "1422",
+      "name": "Lower Savannah",
+      "countyCode": "047",
+      "constituencyId": "285"
+    },
+    {
+      "id": "1423",
+      "name": "Embakasi",
+      "countyCode": "047",
+      "constituencyId": "285"
+    },
+    {
+      "id": "1424",
+      "name": "Utawala",
+      "countyCode": "047",
+      "constituencyId": "285"
+    },
+    {
+      "id": "1425",
+      "name": "Mihango",
+      "countyCode": "047",
+      "constituencyId": "285"
+    },
+    {
+      "id": "1426",
+      "name": "Umoja I",
+      "countyCode": "047",
+      "constituencyId": "286"
+    },
+    {
+      "id": "1427",
+      "name": "Umoja Ii",
+      "countyCode": "047",
+      "constituencyId": "286"
+    },
+    {
+      "id": "1428",
+      "name": "Mowlem",
+      "countyCode": "047",
+      "constituencyId": "286"
+    },
+    {
+      "id": "1429",
+      "name": "Kariobangi South",
+      "countyCode": "047",
+      "constituencyId": "286"
+    },
+    {
+      "id": "1430",
+      "name": "Maringo/Hamza",
+      "countyCode": "047",
+      "constituencyId": "287"
+    },
+    {
+      "id": "1431",
+      "name": "Viwandani",
+      "countyCode": "047",
+      "constituencyId": "287"
+    },
+    {
+      "id": "1432",
+      "name": "Harambee",
+      "countyCode": "047",
+      "constituencyId": "287"
+    },
+    {
+      "id": "1433",
+      "name": "Makongeni",
+      "countyCode": "047",
+      "constituencyId": "287"
+    },
+    {
+      "id": "1434",
+      "name": "Pumwani",
+      "countyCode": "047",
+      "constituencyId": "288"
+    },
+    {
+      "id": "1435",
+      "name": "Eastleigh North",
+      "countyCode": "047",
+      "constituencyId": "288"
+    },
+    {
+      "id": "1436",
+      "name": "Eastleigh South",
+      "countyCode": "047",
+      "constituencyId": "288"
+    },
+    {
+      "id": "1437",
+      "name": "Airbase",
+      "countyCode": "047",
+      "constituencyId": "288"
+    },
+    {
+      "id": "1438",
+      "name": "California",
+      "countyCode": "047",
+      "constituencyId": "288"
+    },
+    {
+      "id": "1439",
+      "name": "Nairobi Central",
+      "countyCode": "047",
+      "constituencyId": "289"
+    },
+    {
+      "id": "1440",
+      "name": "Ngara",
+      "countyCode": "047",
+      "constituencyId": "289"
+    },
+    {
+      "id": "1441",
+      "name": "Pangani",
+      "countyCode": "047",
+      "constituencyId": "289"
+    },
+    {
+      "id": "1442",
+      "name": "Ziwani/Kariokor",
+      "countyCode": "047",
+      "constituencyId": "289"
+    },
+    {
+      "id": "1443",
+      "name": "Landimawe",
+      "countyCode": "047",
+      "constituencyId": "289"
+    },
+    {
+      "id": "1444",
+      "name": "Nairobi South",
+      "countyCode": "047",
+      "constituencyId": "289"
+    },
+    {
+      "id": "1445",
+      "name": "Hospital",
+      "countyCode": "047",
+      "constituencyId": "290"
+    },
+    {
+      "id": "1446",
+      "name": "Mabatini",
+      "countyCode": "047",
+      "constituencyId": "290"
+    },
+    {
+      "id": "1447",
+      "name": "Huruma",
+      "countyCode": "047",
+      "constituencyId": "290"
+    },
+    {
+      "id": "1448",
+      "name": "Ngei",
+      "countyCode": "047",
+      "constituencyId": "290"
+    },
+    {
+      "id": "1449",
+      "name": "Mlango Kubwa",
+      "countyCode": "047",
+      "constituencyId": "290"
+    },
+    {
+      "id": "1450",
+      "name": "Kiamaiko",
+      "countyCode": "047",
+      "constituencyId": "290"
+    }
+  ]
+}

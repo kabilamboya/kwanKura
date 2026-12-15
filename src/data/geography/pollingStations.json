@@ -1,1 +1,1 @@
-{"status":"awaiting_verified_dataset","pollingStations":[],"schema":{"id":"string","name":"string","wardId":"string","constituencyId":"string","countyCode":"string"}}
+{"status":"not_published_in_imported_2022_source","source":"No polling-station directory was present in the imported IEBC-derived 2022 hierarchy source.","pollingStations":[],"schema":{"id":"string","name":"string","wardId":"string","constituencyId":"string","countyCode":"string"}}
