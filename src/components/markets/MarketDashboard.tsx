@@ -6,28 +6,31 @@ import { BetSlip } from '../wallet/BetSlip';
 import { MarketCard } from './MarketCard';
 import { Page } from '../../pages/Pages';
 
-type MarketFilter = 'All markets' | 'Presidential' | 'County';
-export type MarketSelection = { market: Market; outcome: Outcome } | null;
+type MarketFilter = 'All markets' | 'Presidential' | 'County offices' | 'Local seats';
+export type MarketSelection = { market: Market; outcome: Outcome };
 
 interface MarketDashboardProps {
   balance: number;
-  selection: MarketSelection;
+  selections: MarketSelection[];
   onSelect: (market: Market, outcome: Outcome) => void;
-  onPlace: (stake: number) => void;
+  onRemove: (marketId: string) => void;
+  onPlace: (stake: number, ticketType: 'Single' | 'Multi') => void;
+  onSave: (stake: number, ticketType: 'Single' | 'Multi') => void;
 }
 
-const filters: MarketFilter[] = ['All markets', 'Presidential', 'County'];
+const filters: MarketFilter[] = ['All markets', 'Presidential', 'County offices', 'Local seats'];
 
-export function MarketDashboard({ balance, selection, onSelect, onPlace }: MarketDashboardProps) {
+export function MarketDashboard({ balance, selections, onSelect, onRemove, onPlace, onSave }: MarketDashboardProps) {
   const [filter, setFilter] = useState<MarketFilter>('All markets');
   const visibleMarkets = useMemo(() => markets.filter((market) => {
     if (filter === 'All markets') return true;
-    if (filter === 'Presidential') return market.category === 'Presidential';
-    return market.category.startsWith('County');
+    if (filter === 'Presidential') return market.betCategory === 'President';
+    if (filter === 'County offices') return ['Governor', 'Senator', 'Woman Representative'].includes(market.betCategory ?? '');
+    return ['Member of National Assembly', 'Member of County Assembly'].includes(market.betCategory ?? '');
   }), [filter]);
 
   return (
-    <Page title="Election experience, reimagined." description="Explore fictional Kenya 2027 election markets with simulated odds and a virtual KES wallet. These examples are not polling, forecasts or official information.">
+    <Page title="Build your ticket." description="Pick one candidate in each category, then place a virtual single or multi ticket. All candidates and odds are fictional demo data—not polling or forecasts.">
       <div className="stats">
         <div className="stat"><span>Election focus</span><strong>Kenya 2027</strong><small>General Election</small></div>
         <div className="stat"><span>Demo markets</span><strong>{markets.length}</strong><small>Fictional scenarios</small></div>
@@ -37,9 +40,10 @@ export function MarketDashboard({ balance, selection, onSelect, onPlace }: Marke
       <div className="content-grid">
         <section aria-label="Simulated election markets">
           <div className="section-heading">
-            <div><span className="eyebrow">INTERACTIVE DEMO</span><h2>Prediction markets</h2></div>
+            <div><span className="eyebrow">KENYA 2027 · VIRTUAL BETTING</span><h2>Choose your outcomes</h2></div>
             <span className="pill green">SIMULATED ODDS</span>
           </div>
+          <p className="ticket-rule muted">One pick per category on a ticket. Add picks from different categories for a multi; choosing another pick in the same category replaces it.</p>
           <div className="market-filters" role="group" aria-label="Filter markets">
             {filters.map((item) => (
               <button key={item} type="button" className={`market-filter${filter === item ? ' selected' : ''}`} aria-pressed={filter === item} onClick={() => setFilter(item)}>
@@ -52,13 +56,13 @@ export function MarketDashboard({ balance, selection, onSelect, onPlace }: Marke
               <MarketCard
                 key={market.id}
                 market={market}
-                selected={selection ? `${selection.market.id}:${selection.outcome.id}` : undefined}
+                selected={selections.map(({ market, outcome }) => `${market.id}:${outcome.id}`)}
                 onSelect={onSelect}
               />
             ))}
           </div>
         </section>
-        <BetSlip selection={selection} balance={balance} onPlace={onPlace} />
+        <BetSlip selections={selections} balance={balance} onRemove={onRemove} onPlace={onPlace} onSave={onSave} />
       </div>
 
       <div className="panel bottom-banner">

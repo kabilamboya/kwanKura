@@ -6,8 +6,8 @@
 
 # Test info
 
-- Name: dashboard.spec.ts >> dashboard supports virtual prediction
-- Location: tests\e2e\dashboard.spec.ts:2:1
+- Name: dashboard.spec.ts >> multiple single bets charge stake per pick and validate total balance
+- Location: tests\e2e\dashboard.spec.ts:50:1
 
 # Error details
 

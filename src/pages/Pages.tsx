@@ -1,6 +1,6 @@
 import { lazy, Suspense, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import type { Prediction } from '../types/election';
+import type { Prediction, SavedTicket } from '../types/election';
 import { markets } from '../data/mockElections';
 const GeographyExplorer = lazy(() => import('../components/elections/GeographyExplorer').then((module) => ({ default: module.GeographyExplorer })));
 export function Page({title,description,children}:{title:string;description:string;children?:ReactNode}){return <section><div className="page-heading"><span className="eyebrow">KWANKURA / KENYA 2027</span><h1>{title}</h1><p>{description}</p></div>{children}</section>}
@@ -13,5 +13,39 @@ export function Coverage(){return <Page title="Election coverage" description="A
 <div className="list-row"><strong>Live broadcasts</strong><span className="muted">Only added where provider terms permit</span></div>
 </div></Page>}
 export function Results(){return <Page title="Election results" description="Official and provisional results will be distinguished and attributed to their sources."><div className="panel padded"><span className="pill">NOT REPORTED</span><h2>Results not available</h2><p className="muted">No official 2027 results are shown. This prototype does not infer winners, invent vote totals or present simulated market odds as election results.</p></div></Page>}
-export function History({predictions}:{predictions:Prediction[]}){return <Page title="Prediction history" description="Your virtual predictions are saved in this browser only. They are not votes, polling or real wagers."><div className="panel padded">{predictions.length?predictions.map(p=><div className="list-row" key={p.id}><div><strong>{p.outcome} · KES {p.stake.toFixed(2)}</strong><span className="muted history-detail">{p.market} · Simulated odds {p.odds.toFixed(2)} · Potential return KES {p.potentialReturn.toFixed(2)}</span></div><time className="muted" dateTime={p.createdAt}>{new Date(p.createdAt).toLocaleString()}</time></div>):<p className="muted">No virtual predictions placed yet. Select an outcome on the <Link to="/predictions">prediction dashboard</Link> to try the simulation.</p>}</div></Page>}
-export function Profile({balance}:{balance:number}){return <Page title="Demo profile" description="A local prototype account, with no sign-in or personal data collection."><div className="panel padded"><span className="eyebrow">SIMULATED WALLET</span><h2>Virtual balance</h2><div className="balance">KES {balance.toFixed(2)}</div><p className="muted">This Kenyan-shilling balance has no cash value. It is stored locally in this browser and is not connected to deposits, withdrawals, payments or prizes.</p></div></Page>}
+export function History({ predictions, savedTickets = [] }: { predictions: Prediction[]; savedTickets?: SavedTicket[] }) {
+	return (
+		<Page title="My bets" description="Your virtual single and multi tickets saved in this browser. No real money is wagered.">
+			<div className="panel padded">
+				{savedTickets.length > 0 && <section className="saved-tickets-section" aria-labelledby="saved-tickets-heading">
+					<div className="section-heading"><h2 id="saved-tickets-heading">Saved tickets</h2><span className="pill">{savedTickets.length} DRAFT{savedTickets.length === 1 ? '' : 'S'}</span></div>
+					<p className="muted">Drafts are stored in this browser and do not deduct virtual balance.</p>
+					{savedTickets.map((ticket) => <article className="saved-ticket" key={ticket.id}>
+						<div className="history-ticket-header"><strong>{ticket.ticketType} · {ticket.legs.length} {ticket.legs.length === 1 ? 'pick' : 'picks'}</strong><time className="muted" dateTime={ticket.createdAt}>{new Date(ticket.createdAt).toLocaleString()}</time></div>
+						<ul className="history-legs">{ticket.legs.map((leg, index) => <li key={`${ticket.id}-${index}`}><span>{leg.category} · {leg.market}</span><strong>{leg.outcome} <small>@ {leg.odds.toFixed(2)}</small></strong></li>)}</ul>
+						<div className="history-ticket-footer"><span>Planned stake KES {ticket.stake.toFixed(2)}</span><strong>Saved draft</strong></div>
+					</article>)}
+				</section>}
+				{predictions.length > 0 && <div className="section-heading"><h2>Placed virtual bets</h2></div>}
+				{predictions.length ? predictions.map((prediction) => {
+					const legs = prediction.legs?.length
+						? prediction.legs
+						: [{ market: prediction.market, category: 'Legacy ticket', outcome: prediction.outcome, odds: prediction.odds }];
+					return (
+						<article className="history-ticket" key={prediction.id}>
+							<div className="history-ticket-header">
+								<strong>{prediction.ticketType ?? (legs.length > 1 ? 'Multi' : 'Single')} · {legs.length} {legs.length === 1 ? 'pick' : 'picks'}</strong>
+								<time className="muted" dateTime={prediction.createdAt}>{new Date(prediction.createdAt).toLocaleString()}</time>
+							</div>
+							<ul className="history-legs">
+								{legs.map((leg, index) => <li key={`${prediction.id}-${index}`}><span>{leg.category} · {leg.market}</span><strong>{leg.outcome} <small>@ {leg.odds.toFixed(2)}</small></strong></li>)}
+							</ul>
+							<div className="history-ticket-footer"><span>Stake KES {prediction.stake.toFixed(2)} · Odds {prediction.odds.toFixed(2)}</span><strong>Potential return KES {prediction.potentialReturn.toFixed(2)}</strong></div>
+						</article>
+					);
+				}) : savedTickets.length === 0 && <p className="muted">No virtual bets or saved tickets yet. Choose an outcome on the <Link to="/predictions">betting dashboard</Link> to start a ticket.</p>}
+			</div>
+		</Page>
+	);
+}
+export function Profile({balance}:{balance:number}){return <Page title="Demo profile" description="A browser-only demo session. This is not a verified or secure account."><div className="panel padded"><span className="eyebrow">SIMULATED WALLET</span><h2>Virtual balance</h2><div className="balance">KES {balance.toFixed(2)}</div><p className="muted">This Kenyan-shilling balance has no cash value. It is stored locally in this browser and is not connected to deposits, withdrawals, payments or prizes. Demo sessions do not verify identity or protect account data.</p></div></Page>}

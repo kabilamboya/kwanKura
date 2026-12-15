@@ -57,7 +57,10 @@ export function GeographyExplorer() {
   const selectedConstituency = availableConstituencies.find((item) => item.id === constituencyId);
   const selectedWard = availableWards.find((item) => item.id === wardId);
   const selectedStation = availableStations.find((item) => item.id === stationId);
-  const canExplore = position === 'President' || Boolean(selectedCounty);
+  const needsConstituency = position === 'Member of National Assembly' || position === 'Member of County Assembly';
+  const needsWard = position === 'Member of County Assembly';
+  const canExplore = position === 'President'
+    || Boolean(selectedCounty && (!needsConstituency || selectedConstituency) && (!needsWard || selectedWard));
 
   function changeCounty(value: string) {
     setCountyCode(value);
@@ -99,13 +102,13 @@ export function GeographyExplorer() {
             {counties.map((county) => <option value={county.code} key={county.code}>{county.name}</option>)}
           </select>
 
-          <label htmlFor="geo-constituency">Constituency</label>
+          <label htmlFor="geo-constituency">Constituency{needsConstituency ? ' · required for this position' : ''}</label>
           <select id="geo-constituency" value={constituencyId} disabled={!availableConstituencies.length} onChange={(event) => changeConstituency(event.target.value)}>
             <option value="">{availableConstituencies.length ? 'Select constituency' : 'Historical dataset unavailable'}</option>
             {availableConstituencies.map((constituency) => <option value={constituency.id} key={constituency.id}>{constituency.name}</option>)}
           </select>
 
-          <label htmlFor="geo-ward">Ward</label>
+          <label htmlFor="geo-ward">Ward{needsWard ? ' · required for this position' : ''}</label>
           <select id="geo-ward" value={wardId} disabled={!availableWards.length} onChange={(event) => { setWardId(event.target.value); setStationId(''); setSubmitted(false); }}>
             <option value="">{availableWards.length ? 'Select ward' : 'Select a constituency first'}</option>
             {availableWards.map((ward) => <option value={ward.id} key={ward.id}>{ward.name}</option>)}
