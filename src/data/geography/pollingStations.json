@@ -1,0 +1,1 @@
+{"status":"awaiting_verified_dataset","pollingStations":[],"schema":{"id":"string","name":"string","wardId":"string","constituencyId":"string","countyCode":"string"}}

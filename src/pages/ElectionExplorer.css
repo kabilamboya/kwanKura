@@ -1,0 +1,39 @@
+/* KwanKura Election Explorer | Dark navy + emerald theme */
+.election-explorer {
+  --ee-bg: #090f1b;
+  --ee-surface: #111c2d;
+  --ee-border: #2b4059;
+  --ee-text: #eaf2ff;
+  --ee-muted: #9cb2ce;
+  --ee-accent: #18cba4;
+  min-height: 100%;
+  padding: clamp(16px, 3vw, 36px);
+  background: var(--ee-bg);
+  color: var(--ee-text);
+  font-family: Inter, system-ui, sans-serif;
+}
+.election-explorer *, .election-explorer *::before, .election-explorer *::after { box-sizing: border-box; }
+.election-explorer h1 { font-size: clamp(28px, 4vw, 44px); line-height: 1.15; margin: 12px 0; }
+.election-explorer h2 { font-size: 21px; margin: 0 0 12px; }
+.election-explorer p { line-height: 1.6; }
+.election-explorer .eyebrow { color: var(--ee-accent); text-transform: uppercase; font-size: 11px; font-weight: 800; letter-spacing: 1.8px; }
+.election-explorer .muted { color: var(--ee-muted); }
+.election-explorer .accent { color: var(--ee-accent); }
+.election-explorer .demo-banner { background: #292719; color: #ffd06a; border: 1px solid #6b5526; border-radius: 9px; padding: 13px 16px; margin: 20px 0; font-size: 13px; }
+.election-explorer .cards, .election-explorer .election-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 20px 0; }
+.election-explorer .card, .election-explorer .election-card { background: var(--ee-surface); border: 1px solid var(--ee-border); border-radius: 12px; padding: 20px; min-width: 0; }
+.election-explorer .card:hover, .election-explorer .election-card:hover { border-color: #287c70; }
+.election-explorer button, .election-explorer select, .election-explorer input { font: inherit; }
+.election-explorer button { cursor: pointer; }
+.election-explorer .primary-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--ee-accent); color: #06231d; border: 0; border-radius: 9px; padding: 12px 18px; font-weight: 800; text-decoration: none; }
+.election-explorer .secondary-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: #15283c; color: var(--ee-text); border: 1px solid #50647e; border-radius: 9px; padding: 12px 18px; text-decoration: none; }
+.election-explorer .primary-button:hover { background: #39dfba; }
+.election-explorer .secondary-button:hover { background: #203750; }
+.election-explorer button:disabled { opacity: .45; cursor: not-allowed; }
+.election-explorer button:focus-visible, .election-explorer a:focus-visible, .election-explorer select:focus-visible, .election-explorer input:focus-visible { outline: 2px solid #ffcf6d; outline-offset: 3px; }
+.election-explorer label { display: block; font-size: 13px; color: var(--ee-muted); margin-bottom: 7px; }
+.election-explorer select, .election-explorer input { width: 100%; background: #0b1524; color: var(--ee-text); border: 1px solid #435772; border-radius: 8px; padding: 11px; }
+.election-explorer .filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 18px 0; }
+.election-explorer .badge { display: inline-block; border-radius: 99px; padding: 5px 10px; background: #153b34; color: #8af3d3; font-size: 11px; font-weight: 700; }
+@media (max-width: 900px) { .election-explorer .cards, .election-explorer .election-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .election-explorer .cards, .election-explorer .election-grid, .election-explorer .filters { grid-template-columns: 1fr; } }
