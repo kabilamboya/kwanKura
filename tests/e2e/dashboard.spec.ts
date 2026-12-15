@@ -1,0 +1,2 @@
+import { test, expect } from '@playwright/test';
+test('dashboard supports virtual prediction',async({page})=>{await page.goto('/');await expect(page.getByRole('heading',{name:'Election experience, reimagined.'})).toBeVisible();await page.getByRole('button',{name:/Candidate A/}).click();await page.getByRole('button',{name:'Place virtual prediction'}).click();await expect(page.getByRole('status')).toContainText('Virtual prediction placed');await page.getByRole('link',{name:'History'}).click();await expect(page.getByText(/Candidate A · KES 50/)).toBeVisible();});
