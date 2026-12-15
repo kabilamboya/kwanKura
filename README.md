@@ -271,32 +271,41 @@ Contributions are welcome as the prototype develops.
 
 **KwanKura**: Explore election coverage, understand published results and experiment with virtual prediction markets, without real-money wagering.
 
-# KwanKura starter
+## Election data
 
-React + TypeScript + Vite + Tailwind CSS v4 starter for Kenya 2027 election coverage, sourced results, and fictional virtual prediction markets.
+The `src/data/` directory contains the datasets used by the prototype:
 
-**Prototype only.** No real-money betting, official results, or election forecasts. Not affiliated with IEBC.
+- `elections/electivePositions.json`: elected offices and their electoral levels.
+- `geography/counties.json`: Kenyan counties and their standard three-digit county codes.
+- Constituencies, wards and polling stations: intentionally incomplete pending an authoritative, current dataset.
+- Candidate nominations: intentionally incomplete pending official verification.
+- Results: intentionally empty; never invent 2027 vote totals.
+- Markets: fictional scenarios for virtual-money demonstrations only.
 
-## Start
+### Geography hierarchy
 
-Requires Node.js 20.19+ or 22.12+ and npm.
+Country → County → Constituency → Ward → Polling station.
 
-```bash
-npm install
-npm run dev
+Use the correct electoral scope for each contest:
+
+- President: national, with lower-level reporting breakdowns.
+- Governor, Senator and Woman Representative: county.
+- Member of National Assembly: constituency.
+- Member of County Assembly: ward.
+
+Do not treat every result as a county-level contest.
+
+### Import example
+
+```ts
+import positions from './data/elections/electivePositions.json';
+import counties from './data/geography/counties.json';
 ```
 
-## Check
+### Source references
 
-```bash
-npm run build
-npm test
-npx playwright install chromium
-npm run test:e2e
-```
+- IEBC Handbook on Elective Positions: https://www.iebc.or.ke/uploads/resources/wNa7w1TbBm.pdf
+- IEBC Elections (General) Amendment Regulations 2017: https://www.iebc.or.ke/uploads/resources/wNa7w1TbBm.pdf
+- IEBC election information: https://www.iebc.or.ke/election/?ppns
 
-The prototype uses in-memory data, so virtual wallet and history reset on refresh. Coverage and results pages are placeholders, not connected to live feeds.
-
-## Publish
-
-Copy these files into the root of the `kwanKura` repository, preserving its `.git` folder. Review changes, then commit and push.
+Before production, confirm geography, candidate lists, polling stations and results with current IEBC publications, and retain source metadata for every imported dataset.
