@@ -1,0 +1,1 @@
+{"currency":"VIRTUAL_KES","realMoney":false,"markets":[{"id":"demo-presidential-001","contestType":"president","scope":{"level":"national","id":"KE"},"title":"Fictional presidential simulation","status":"open","isSimulation":true,"outcomes":[{"id":"demo-a","label":"Fictional Candidate A","decimalOdds":2.5},{"id":"demo-b","label":"Fictional Candidate B","decimalOdds":3.0}]}]}
