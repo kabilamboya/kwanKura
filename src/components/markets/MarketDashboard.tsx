@@ -30,10 +30,10 @@ export function MarketDashboard({ balance, selections, onSelect, onRemove, onPla
   }), [filter]);
 
   return (
-    <Page title="Build your ticket." description="Pick one candidate in each category, then place a virtual single or multi ticket. All candidates and odds are fictional demo data—not polling or forecasts.">
+    <Page title="Build your ticket." description="Pick one candidate in each category. One or more picks are handled automatically; all names and odds are illustrative demo data, not official nominations or forecasts.">
       <div className="stats">
         <div className="stat"><span>Election focus</span><strong>Kenya 2027</strong><small>General Election</small></div>
-        <div className="stat"><span>Demo markets</span><strong>{markets.length}</strong><small>Fictional scenarios</small></div>
+        <div className="stat"><span>Demo markets</span><strong>{markets.length}</strong><small>Illustrative scenarios</small></div>
         <div className="stat"><span>Virtual wallet</span><strong>KES {balance.toFixed(2)}</strong><small>No monetary value</small></div>
       </div>
 
@@ -43,7 +43,7 @@ export function MarketDashboard({ balance, selections, onSelect, onRemove, onPla
             <div><span className="eyebrow">KENYA 2027 · VIRTUAL BETTING</span><h2>Choose your outcomes</h2></div>
             <span className="pill green">SIMULATED ODDS</span>
           </div>
-          <p className="ticket-rule muted">One pick per category on a ticket. Add picks from different categories for a multi; choosing another pick in the same category replaces it.</p>
+          <p className="ticket-rule muted">One pick per category. Add picks from different categories to include them together; choosing another pick in the same category replaces it.</p>
           <div className="market-filters" role="group" aria-label="Filter markets">
             {filters.map((item) => (
               <button key={item} type="button" className={`market-filter${filter === item ? ' selected' : ''}`} aria-pressed={filter === item} onClick={() => setFilter(item)}>

@@ -7,7 +7,7 @@
 # Test info
 
 - Name: dashboard.spec.ts >> account pages require a demo session and explain the limitation
-- Location: tests\e2e\dashboard.spec.ts:83:1
+- Location: tests\e2e\dashboard.spec.ts:92:1
 
 # Error details
 

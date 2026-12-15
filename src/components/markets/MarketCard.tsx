@@ -5,7 +5,7 @@ export function MarketCard({ market, onSelect, selected }: { market: Market; onS
 		<article className="panel market-card">
 			<div className="market-top"><span className="pill">{market.category}</span><span className={`status ${market.status === 'Open' ? 'open' : ''}`}>{market.status}</span></div>
 			<h3>{market.title}</h3>
-			<p className="muted">{market.location} · Fictional outcomes · One pick per {market.betCategory ?? market.category} category</p>
+			<p className="muted">{market.location} · Illustrative outcomes · One pick per {market.betCategory ?? market.category} category</p>
 			<div className="odds-grid">
 				{market.outcomes.map((outcome) => {
 					  const isSelected = selected.includes(`${market.id}:${outcome.id}`);

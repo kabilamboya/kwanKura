@@ -6,6 +6,7 @@ import { Coverage, Elections, History, Page, Profile, Results } from './pages/Pa
 import { Home } from './pages/Home';
 import { OverviewDashboard } from './pages/OverviewDashboard';
 import { DemoLoginPage } from './pages/DemoLoginPage';
+import { CandidateSubmissionPage } from './pages/CandidateSubmissionPage';
 import type { Prediction, SavedTicket } from './types/election';
 import { combinedOdds, potentialReturn, validateStake } from './utils/betting';
 import { loadPrototypeState, savePrototypeState } from './utils/prototypeStorage';
@@ -69,9 +70,9 @@ function App() {
   function placePrediction(stake: number, ticketType: 'Single' | 'Multi') {
     if (!selections.length) return;
 
-    const totalStake = ticketType === 'Single' ? stake * selections.length : stake;
+    const totalStake = stake;
     const error = validateStake(stake, prototype.balance);
-    const balanceError = totalStake > prototype.balance ? 'Insufficient virtual balance for all selected single bets.' : null;
+    const balanceError = totalStake > prototype.balance ? 'Insufficient virtual balance.' : null;
     if (error || balanceError || selections.some(({ market }) => market.status !== 'Open')) {
       setNotice(error ?? balanceError ?? 'Every selection on a ticket must be an open demo market.');
       return;
@@ -117,9 +118,7 @@ function App() {
       balance: Math.round((current.balance - totalStake) * 100) / 100,
       predictions: [...predictions.reverse(), ...current.predictions],
     }));
-    setNotice(ticketType === 'Single'
-      ? `Placed ${selections.length} virtual single bet${selections.length === 1 ? '' : 's'} for KES ${totalStake.toFixed(2)} total.`
-      : `Placed one virtual multi with ${selections.length} picks for KES ${stake.toFixed(2)}.`);
+    setNotice(`Virtual ticket placed with ${selections.length} pick${selections.length === 1 ? '' : 's'} for KES ${totalStake.toFixed(2)}.`);
     setSelections([]);
   }
 
@@ -163,7 +162,7 @@ function App() {
             <div className="topbar-account"><span>🇰🇪 Kenya · 2027</span>{demoUser ? <><span className="demo-user-label">· Demo session: {demoUser}</span><button type="button" onClick={endDemoSession}>Sign out</button></> : <Link to="/login">Sign in</Link>}</div>
           </header>
           <div className="main-content">
-            <div className="notice-banner">DEMO ONLY · Fictional candidates and simulated odds · No real-money betting · Not affiliated with IEBC</div>
+            <div className="notice-banner">DEMO ONLY · Illustrative candidate examples and simulated odds · Names are not confirmed nominees · No real-money betting · Not affiliated with IEBC</div>
             {notice && <div className="app-toast" role="status" aria-live="polite">{notice}</div>}
             <Routes>
               <Route path="/" element={dashboard} />
@@ -173,6 +172,7 @@ function App() {
               <Route path="/elections" element={<Elections />} />
               <Route path="/coverage" element={<Coverage />} />
               <Route path="/results" element={<Results />} />
+              <Route path="/candidate-submission" element={<CandidateSubmissionPage />} />
               <Route path="/predictions" element={<Navigate to="/" replace />} />
               <Route path="/history" element={demoUser ? <History predictions={prototype.predictions} savedTickets={prototype.savedTickets} /> : <Navigate to="/login?next=%2Fhistory" replace />} />
               <Route path="/profile" element={demoUser ? <Profile balance={prototype.balance} /> : <Navigate to="/login?next=%2Fprofile" replace />} />

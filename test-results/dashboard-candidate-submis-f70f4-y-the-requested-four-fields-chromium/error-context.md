@@ -6,8 +6,8 @@
 
 # Test info
 
-- Name: dashboard.spec.ts >> multiple single bets charge stake per pick and validate total balance
-- Location: tests\e2e\dashboard.spec.ts:50:1
+- Name: dashboard.spec.ts >> candidate submission collects only the requested four fields
+- Location: tests\e2e\dashboard.spec.ts:79:1
 
 # Error details
 

@@ -6,8 +6,8 @@
 
 # Test info
 
-- Name: dashboard.spec.ts >> one pick per category is enforced and multi odds are combined
-- Location: tests\e2e\dashboard.spec.ts:31:1
+- Name: dashboard.spec.ts >> presidential candidates are listed and every demo market remains open
+- Location: tests\e2e\dashboard.spec.ts:49:1
 
 # Error details
 

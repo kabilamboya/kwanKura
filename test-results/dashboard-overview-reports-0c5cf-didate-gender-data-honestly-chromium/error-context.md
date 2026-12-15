@@ -7,7 +7,7 @@
 # Test info
 
 - Name: dashboard.spec.ts >> overview reports missing official votes and candidate gender data honestly
-- Location: tests\e2e\dashboard.spec.ts:62:1
+- Location: tests\e2e\dashboard.spec.ts:58:1
 
 # Error details
 

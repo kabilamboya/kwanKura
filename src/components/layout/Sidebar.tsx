@@ -1,5 +1,6 @@
+import { useEffect, useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
-import { BarChart3, History, House, Landmark, LayoutDashboard, Newspaper, UserRound, Wallet } from 'lucide-react';
+import { BarChart3, ChevronLeft, ChevronRight, History, House, LayoutDashboard, Newspaper, UserPlus, UserRound, Wallet } from 'lucide-react';
 
 const bettingLinks = [
 	{ to: '/dashboard', label: 'Overview', icon: LayoutDashboard },
@@ -11,34 +12,66 @@ const bettingLinks = [
 const informationLinks = [
 	{ to: '/coverage', label: 'Coverage', icon: Newspaper },
 	{ to: '/results', label: 'Results', icon: BarChart3 },
+	{ to: '/candidate-submission', label: 'Submit candidate', icon: UserPlus },
 ];
 
 function NavigationLinks({ links }: { links: typeof bettingLinks | typeof informationLinks }) {
 	return links.map(({ to, label, icon: Icon, ...options }) => (
-		<NavLink key={to} to={to} end={'end' in options ? options.end : false} className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
-			<Icon size={18} />{label}
+		<NavLink
+			key={to}
+			to={to}
+			end={'end' in options ? options.end : false}
+			className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
+			title={label}
+			aria-label={label}
+			data-label={label}
+		>
+			<Icon size={18} aria-hidden="true" /><span className="nav-label">{label}</span>
 		</NavLink>
 	));
 }
 
 export function Sidebar({ demoUser }: { demoUser: string | null }) {
+	const [isCollapsed, setIsCollapsed] = useState(() => {
+		try { return window.localStorage.getItem('kwankura-sidebar-collapsed') === 'true'; } catch { return false; }
+	});
+
+	useEffect(() => {
+		try { window.localStorage.setItem('kwankura-sidebar-collapsed', String(isCollapsed)); } catch { /* Sidebar state remains active for this page view. */ }
+	}, [isCollapsed]);
+
 	return (
-		<aside className="sidebar">
+		<aside className={`sidebar ${isCollapsed ? 'collapsed' : 'expanded'}`}>
+			<button
+				type="button"
+				className="sidebar-toggle"
+				aria-label={isCollapsed ? 'Expand sidebar' : 'Collapse sidebar'}
+				aria-expanded={!isCollapsed}
+				onClick={() => setIsCollapsed((current) => !current)}
+			>
+				{isCollapsed ? <ChevronRight size={16} /> : <ChevronLeft size={16} />}
+			</button>
 			<Link to="/" className="brand" aria-label="KwanKura betting dashboard home">
 				<span className="brand-icon">◆</span>
-				<div><strong>KwanKura</strong><small>KENYA 2027 · DEMO</small></div>
+				<div className="brand-copy"><strong>KwanKura</strong><small>KENYA 2027 · DEMO</small></div>
 			</Link>
 			<nav aria-label="Betting navigation"><NavigationLinks links={bettingLinks} /></nav>
 			<nav aria-label="Account navigation">
-				<NavLink to={demoUser ? '/profile' : '/login'} className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
-					<UserRound size={18} />{demoUser ? 'Demo profile' : 'Sign in'}
+				<NavLink
+					to={demoUser ? '/profile' : '/login'}
+					className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
+					title={demoUser ? 'Demo profile' : 'Sign in'}
+					aria-label={demoUser ? 'Demo profile' : 'Sign in'}
+					data-label={demoUser ? 'Demo profile' : 'Sign in'}
+				>
+					<UserRound size={18} aria-hidden="true" /><span className="nav-label">{demoUser ? 'Demo profile' : 'Sign in'}</span>
 				</NavLink>
 			</nav>
 			<div className="sidebar-secondary">
 				<span className="sidebar-group-label">ELECTION INFO</span>
 				<nav aria-label="Election information"><NavigationLinks links={informationLinks} /></nav>
 			</div>
-			<div className="sidebar-footer"><span className="online-dot" /> Virtual simulation only</div>
+			<div className="sidebar-footer"><span className="online-dot" /><span className="footer-copy">Virtual simulation only</span></div>
 		</aside>
 	);
 }

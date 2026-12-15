@@ -7,7 +7,7 @@
 # Test info
 
 - Name: dashboard.spec.ts >> saved ticket is persisted and produces a toast without placing a bet
-- Location: tests\e2e\dashboard.spec.ts:71:1
+- Location: tests\e2e\dashboard.spec.ts:67:1
 
 # Error details
 

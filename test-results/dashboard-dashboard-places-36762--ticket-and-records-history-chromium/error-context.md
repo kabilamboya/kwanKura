@@ -6,7 +6,7 @@
 
 # Test info
 
-- Name: dashboard.spec.ts >> dashboard places a validated single bet and records history
+- Name: dashboard.spec.ts >> dashboard places a validated one-pick ticket and records history
 - Location: tests\e2e\dashboard.spec.ts:9:1
 
 # Error details
