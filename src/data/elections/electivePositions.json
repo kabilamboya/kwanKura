@@ -1,8 +1,0 @@
-[
- {"id":"president","name":"President","level":"national","contests":1,"ballotOrder":1},
- {"id":"governor","name":"Governor","level":"county","contests":47,"ballotOrder":2},
- {"id":"senator","name":"Senator","level":"county","contests":47,"ballotOrder":3},
- {"id":"member_national_assembly","name":"Member of National Assembly","level":"constituency","contests":290,"ballotOrder":4},
- {"id":"woman_representative","name":"County Woman Member of National Assembly","level":"county","contests":47,"ballotOrder":5},
- {"id":"member_county_assembly","name":"Member of County Assembly","level":"ward","contests":1450,"ballotOrder":6}
-]

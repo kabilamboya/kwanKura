@@ -13,9 +13,9 @@ export function Coverage(){return <Page title="Election coverage" description="A
 <div className="list-row"><strong>Live broadcasts</strong><span className="muted">Only added where provider terms permit</span></div>
 </div></Page>}
 export function Results(){return <Page title="Election results" description="Official and provisional results will be distinguished and attributed to their sources."><div className="panel padded"><span className="pill">NOT REPORTED</span><h2>Results not available</h2><p className="muted">No official 2027 results are shown. This prototype does not infer winners, invent vote totals or present simulated market odds as election results.</p></div></Page>}
-export function History({ predictions, savedTickets = [] }: { predictions: Prediction[]; savedTickets?: SavedTicket[] }) {
+export function History({ predictions, savedTickets = [], title = 'My bets', description = 'Your virtual tickets saved in this browser. No real money is wagered.' }: { predictions: Prediction[]; savedTickets?: SavedTicket[]; title?: string; description?: string }) {
 	return (
-		<Page title="My bets" description="Your virtual tickets saved in this browser. No real money is wagered.">
+		<Page title={title} description={description}>
 			<div className="panel padded">
 				{savedTickets.length > 0 && <section className="saved-tickets-section" aria-labelledby="saved-tickets-heading">
 					<div className="section-heading"><h2 id="saved-tickets-heading">Saved tickets</h2><span className="pill">{savedTickets.length} DRAFT{savedTickets.length === 1 ? '' : 'S'}</span></div>
@@ -48,4 +48,19 @@ export function History({ predictions, savedTickets = [] }: { predictions: Predi
 		</Page>
 	);
 }
-export function Profile({balance}:{balance:number}){return <Page title="Demo profile" description="A browser-only demo session. This is not a verified or secure account."><div className="panel padded"><span className="eyebrow">SIMULATED WALLET</span><h2>Virtual balance</h2><div className="balance">KES {balance.toFixed(2)}</div><p className="muted">This Kenyan-shilling balance has no cash value. It is stored locally in this browser and is not connected to deposits, withdrawals, payments or prizes. Demo sessions do not verify identity or protect account data.</p></div></Page>}
+export function Wallet({ balance }: { balance: number }) {
+	return (
+		<Page title="Wallet" description="A browser-only virtual balance. No real money or payments are involved.">
+			<div className="panel padded wallet-card">
+				<span className="eyebrow">SIMULATED WALLET</span>
+				<h2>Virtual balance</h2>
+				<div className="balance">KES {balance.toFixed(2)}</div>
+				<p className="muted">This Kenyan-shilling balance has no cash value and is stored locally in this browser. It is not connected to deposits, withdrawals, payments or prizes.</p>
+			</div>
+		</Page>
+	);
+}
+
+export function Profile({ predictions, savedTickets = [] }: { predictions: Prediction[]; savedTickets?: SavedTicket[] }) {
+	return <History predictions={predictions} savedTickets={savedTickets} />;
+}

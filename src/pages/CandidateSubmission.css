@@ -1,0 +1,73 @@
+/* Candidate submission form */
+.candidate-submission {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+.candidate-data-note {
+  margin: 0 0 24px;
+  color: #a8b7cb;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.candidate-submission form {
+  display: grid;
+  gap: 10px;
+}
+
+.candidate-submission label {
+  margin-top: 8px;
+  color: #d4deed;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.candidate-submission input,
+.candidate-submission select {
+  width: 100%;
+  min-height: 46px;
+  margin: 0;
+  padding: 11px 13px;
+  border: 1px solid #34435b;
+  border-radius: 8px;
+  background: #0d1523;
+  color: #edf4ff;
+}
+
+.candidate-submission input:focus,
+.candidate-submission select:focus {
+  border-color: #19c99c;
+  outline: 2px solid #19c99c22;
+  outline-offset: 2px;
+}
+
+.candidate-submission form .primary-btn {
+  width: 100%;
+  min-height: 46px;
+  margin-top: 16px;
+  padding: 12px 16px;
+}
+
+.candidate-submit-notice {
+  margin: 18px 0 0;
+  padding: 12px 14px;
+  border: 1px solid #1e6a56;
+  border-radius: 8px;
+  background: #10352e;
+  color: #a6f2d9;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+@media (max-width: 760px) {
+  .candidate-submission {
+    padding: 20px 16px;
+  }
+
+  .candidate-data-note {
+    margin-bottom: 20px;
+  }
+}

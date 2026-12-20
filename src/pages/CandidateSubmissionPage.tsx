@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { Page } from './Pages';
+import './CandidateSubmission.css';
 
 type CandidateDetails = {
   name: string;

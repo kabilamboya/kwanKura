@@ -5,17 +5,21 @@ import { BarChart3, ChevronLeft, ChevronRight, History, House, LayoutDashboard, 
 const bettingLinks = [
 	{ to: '/dashboard', label: 'Overview', icon: LayoutDashboard },
 	{ to: '/', label: 'Betting dashboard', icon: House, end: true },
-	{ to: '/history', label: 'My bets', icon: History },
-	{ to: '/profile', label: 'Virtual wallet', icon: Wallet },
 ];
 
 const informationLinks = [
 	{ to: '/coverage', label: 'Coverage', icon: Newspaper },
 	{ to: '/results', label: 'Results', icon: BarChart3 },
-	{ to: '/candidate-submission', label: 'Submit candidate', icon: UserPlus },
 ];
 
-function NavigationLinks({ links }: { links: typeof bettingLinks | typeof informationLinks }) {
+const profileLinks = [
+	{ to: '/candidate-submission', label: 'Add candidate', icon: UserPlus },
+	{ to: '/profile', label: 'My bets', icon: History },
+	{ to: '/wallet', label: 'Wallet', icon: Wallet },
+	{ to: '/history', label: 'History', icon: History },
+];
+
+function NavigationLinks({ links }: { links: typeof bettingLinks | typeof informationLinks | typeof profileLinks }) {
 	return links.map(({ to, label, icon: Icon, ...options }) => (
 		<NavLink
 			key={to}
@@ -57,15 +61,26 @@ export function Sidebar({ demoUser }: { demoUser: string | null }) {
 			</Link>
 			<nav aria-label="Betting navigation"><NavigationLinks links={bettingLinks} /></nav>
 			<nav aria-label="Account navigation">
-				<NavLink
-					to={demoUser ? '/profile' : '/login'}
-					className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
-					title={demoUser ? 'Demo profile' : 'Sign in'}
-					aria-label={demoUser ? 'Demo profile' : 'Sign in'}
-					data-label={demoUser ? 'Demo profile' : 'Sign in'}
-				>
-					<UserRound size={18} aria-hidden="true" /><span className="nav-label">{demoUser ? 'Demo profile' : 'Sign in'}</span>
-				</NavLink>
+				{demoUser ? (
+					<div className="profile-navigation">
+						<div className="profile-heading" role="heading" aria-level={2}>
+							<UserRound size={18} aria-hidden="true" /><span className="nav-label">Demo profile</span>
+						</div>
+						<div className="profile-submenu" aria-label="Demo profile subcategories">
+							<NavigationLinks links={profileLinks} />
+						</div>
+					</div>
+				) : (
+					<NavLink
+						to="/login"
+						className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
+						title="Sign in"
+						aria-label="Sign in"
+						data-label="Sign in"
+					>
+						<UserRound size={18} aria-hidden="true" /><span className="nav-label">Sign in</span>
+					</NavLink>
+				)}
 			</nav>
 			<div className="sidebar-secondary">
 				<span className="sidebar-group-label">ELECTION INFO</span>

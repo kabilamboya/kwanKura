@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { BrowserRouter, Link, Navigate, Route, Routes } from 'react-router-dom';
 import { Sidebar } from './components/layout/Sidebar';
 import { MarketDashboard, type MarketSelection } from './components/markets/MarketDashboard';
-import { Coverage, Elections, History, Page, Profile, Results } from './pages/Pages';
+import { Coverage, Elections, History, Page, Profile, Results, Wallet } from './pages/Pages';
 import { Home } from './pages/Home';
 import { OverviewDashboard } from './pages/OverviewDashboard';
 import { DemoLoginPage } from './pages/DemoLoginPage';
@@ -174,8 +174,9 @@ function App() {
               <Route path="/results" element={<Results />} />
               <Route path="/candidate-submission" element={<CandidateSubmissionPage />} />
               <Route path="/predictions" element={<Navigate to="/" replace />} />
-              <Route path="/history" element={demoUser ? <History predictions={prototype.predictions} savedTickets={prototype.savedTickets} /> : <Navigate to="/login?next=%2Fhistory" replace />} />
-              <Route path="/profile" element={demoUser ? <Profile balance={prototype.balance} /> : <Navigate to="/login?next=%2Fprofile" replace />} />
+              <Route path="/profile" element={demoUser ? <Profile predictions={prototype.predictions} savedTickets={prototype.savedTickets} /> : <Navigate to="/login?next=%2Fprofile" replace />} />
+              <Route path="/wallet" element={demoUser ? <Wallet balance={prototype.balance} /> : <Navigate to="/login?next=%2Fwallet" replace />} />
+              <Route path="/history" element={demoUser ? <History predictions={prototype.predictions} savedTickets={prototype.savedTickets} title="History" description="A chronological view of virtual bets and saved tickets." /> : <Navigate to="/login?next=%2Fhistory" replace />} />
               <Route path="*" element={<Page title="Page not found" description="The requested page does not exist."><Link to="/">Return to dashboard</Link></Page>} />
             </Routes>
             <footer className="app-footer">KwanKura is an independent prototype. Virtual balances have no cash value.</footer>
