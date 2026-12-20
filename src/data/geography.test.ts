@@ -3,6 +3,8 @@ import counties from './counties.json';
 import constituencyData from './geography/constituencies.json';
 import wardData from './geography/wards.json';
 import pollingStationData from './geography/pollingStations.json';
+import candidateData from './elections/candidates.json';
+import electivePositions from './electivePositions.json';
 
 describe('historical electoral geography baseline', () => {
   it('contains the expected county, constituency, and ward hierarchy', () => {
@@ -18,5 +20,17 @@ describe('historical electoral geography baseline', () => {
   it('does not invent polling-station records when the imported source has none', () => {
     expect(pollingStationData.pollingStations).toEqual([]);
     expect(pollingStationData.status).toBe('not_published_in_imported_2022_source');
+  });
+
+  it('provides illustrative candidates for every elective position', () => {
+    expect(candidateData.status).toBe('illustrative');
+
+    const configuredPositionIds = new Set(electivePositions.map((position) => position.id));
+    const candidatePositionIds = new Set(candidateData.candidates.map((candidate) => candidate.positionId));
+
+    expect(candidateData.candidates.length).toBeGreaterThan(0);
+    expect([...configuredPositionIds].every((positionId) => candidatePositionIds.has(positionId))).toBe(true);
+    expect(candidateData.candidates.every((candidate) => candidate.odds > 1)).toBe(true);
+    expect(candidateData.candidates.every((candidate) => candidate.name.trim().length > 0)).toBe(true);
   });
 });

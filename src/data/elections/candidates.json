@@ -1,1 +1,618 @@
-{"status":"not_loaded","source":null,"lastVerifiedAt":null,"candidates":[],"note":"Populate only from verified candidate nominations; do not treat aspirants as approved ballot candidates."}
+{
+  "status": "illustrative",
+  "source": "declared_aspirants_press_report_snapshot_2026-12-20",
+  "lastVerifiedAt": "2026-12-20",
+  "candidates": [
+    {
+      "id": "pres-ruto",
+      "name": "WILLIAM RUTO",
+      "positionId": "president",
+      "positionName": "President",
+      "scopeLevel": "national",
+      "location": "Nationwide",
+      "odds": 2.4
+    },
+    {
+      "id": "pres-sifuna",
+      "name": "WATENYA SIFUNA",
+      "positionId": "president",
+      "positionName": "President",
+      "scopeLevel": "national",
+      "location": "Nationwide",
+      "odds": 3.1
+    },
+    {
+      "id": "pres-dida",
+      "name": "MOHAMED DIDA",
+      "positionId": "president",
+      "positionName": "President",
+      "scopeLevel": "national",
+      "location": "Nationwide",
+      "odds": 4.5
+    },
+    {
+      "id": "pres-kalonzo",
+      "name": "KALONZO MUSYOKA",
+      "positionId": "president",
+      "positionName": "President",
+      "scopeLevel": "national",
+      "location": "Nationwide",
+      "odds": 5.2
+    },
+    {
+      "id": "pres-matiangi",
+      "name": "FRED MATIANGI",
+      "positionId": "president",
+      "positionName": "President",
+      "scopeLevel": "national",
+      "location": "Nationwide",
+      "odds": 5.8
+    },
+    {
+      "id": "gov-kisumu-d",
+      "name": "DR ORON",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Kisumu County",
+      "odds": 1.8
+    },
+    {
+      "id": "gov-kisumu-e",
+      "name": "PROF. TOM OJIENDA",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Kisumu County",
+      "odds": 2.8
+    },
+    {
+      "id": "gov-kisumu-m",
+      "name": "Candidate M",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Kisumu County",
+      "odds": 3.3
+    },
+    {
+      "id": "gov-mombasa-mohali",
+      "name": "Mohamed Ali",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Mombasa County",
+      "odds": 2.2
+    },
+    {
+      "id": "gov-mombasa-i",
+      "name": "Candidate I",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Mombasa County",
+      "odds": 3.4
+    },
+    {
+      "id": "gov-mombasa-abdulswamad",
+      "name": "ABDULSWAMAD SHERRIF",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Mombasa County",
+      "odds": 2.6
+    },
+    {
+      "id": "gov-nairobi-babuo",
+      "name": "BABU OWINO",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Nairobi City County",
+      "odds": 3.2
+    },
+    {
+      "id": "gov-nairobi-sakaja",
+      "name": "JOHNSON SAKAJA",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Nairobi City County",
+      "odds": 2.5
+    },
+    {
+      "id": "gov-nairobi-karuri",
+      "name": "KARURI",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Nairobi City County",
+      "odds": 4.8
+    },
+    {
+      "id": "gov-homabay-wanga",
+      "name": "GLADYS WANGA",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Homa Bay County",
+      "odds": 2.1
+    },
+    {
+      "id": "gov-homabay-kidero",
+      "name": "DR KIDERO",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Homa Bay County",
+      "odds": 2.7
+    },
+    {
+      "id": "gov-homabay-magwanga",
+      "name": "OYUGI MAGWANGA",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Homa Bay County",
+      "odds": 2.2
+    },
+    {
+      "id": "gov-migori-ayako",
+      "name": "Ochillo Ayako",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Migori County",
+      "odds": 2.8
+    },
+    {
+      "id": "gov-migori-nyamitta",
+      "name": "Mark Nyamitta",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Migori County",
+      "odds": 3.6
+    },
+    {
+      "id": "sen-nairobi-f",
+      "name": "Candidate F",
+      "positionId": "senator",
+      "positionName": "Senator",
+      "scopeLevel": "county",
+      "location": "Nairobi City County",
+      "odds": 2.1
+    },
+    {
+      "id": "sen-nairobi-g",
+      "name": "Candidate G",
+      "positionId": "senator",
+      "positionName": "Senator",
+      "scopeLevel": "county",
+      "location": "Nairobi City County",
+      "odds": 2.7
+    },
+    {
+      "id": "sen-nairobi-n",
+      "name": "Candidate N",
+      "positionId": "senator",
+      "positionName": "Senator",
+      "scopeLevel": "county",
+      "location": "Nairobi City County",
+      "odds": 3.4
+    },
+    {
+      "id": "sen-kisumu-j",
+      "name": "Candidate J",
+      "positionId": "senator",
+      "positionName": "Senator",
+      "scopeLevel": "county",
+      "location": "Kisumu County",
+      "odds": 1.9
+    },
+    {
+      "id": "sen-kisumu-k",
+      "name": "Candidate K",
+      "positionId": "senator",
+      "positionName": "Senator",
+      "scopeLevel": "county",
+      "location": "Kisumu County",
+      "odds": 2.6
+    },
+    {
+      "id": "sen-nairobi-jalangol",
+      "name": "JALANG'O",
+      "positionId": "senator",
+      "positionName": "Senator",
+      "scopeLevel": "county",
+      "location": "Nairobi City County",
+      "odds": 3
+    },
+    {
+      "id": "sen-nairobi-winnie",
+      "name": "WINNIE ODINGA",
+      "positionId": "senator",
+      "positionName": "Senator",
+      "scopeLevel": "county",
+      "location": "Nairobi City County",
+      "odds": 2.9
+    },
+    {
+      "id": "mp-westlands-q",
+      "name": "Candidate Q",
+      "positionId": "member_national_assembly",
+      "positionName": "Member of National Assembly",
+      "scopeLevel": "constituency",
+      "location": "Westlands Constituency",
+      "odds": 1.9
+    },
+    {
+      "id": "mp-westlands-r",
+      "name": "Candidate R",
+      "positionId": "member_national_assembly",
+      "positionName": "Member of National Assembly",
+      "scopeLevel": "constituency",
+      "location": "Westlands Constituency",
+      "odds": 2.9
+    },
+    {
+      "id": "woman-kisumu-o",
+      "name": "Candidate O",
+      "positionId": "woman_representative",
+      "positionName": "County Woman Representative",
+      "scopeLevel": "county",
+      "location": "Kisumu County",
+      "odds": 2
+    },
+    {
+      "id": "woman-kisumu-p",
+      "name": "Candidate P",
+      "positionId": "woman_representative",
+      "positionName": "County Woman Representative",
+      "scopeLevel": "county",
+      "location": "Kisumu County",
+      "odds": 3
+    },
+    {
+      "id": "mca-railways-s",
+      "name": "Candidate S",
+      "positionId": "member_county_assembly",
+      "positionName": "Member of County Assembly",
+      "scopeLevel": "ward",
+      "location": "Railways Ward, Kisumu Central",
+      "odds": 2.1
+    },
+    {
+      "id": "mca-railways-t",
+      "name": "Candidate T",
+      "positionId": "member_county_assembly",
+      "positionName": "Member of County Assembly",
+      "scopeLevel": "ward",
+      "location": "Railways Ward, Kisumu Central",
+      "odds": 2.8
+    },
+    {
+      "id": "mp-langata-erick",
+      "name": "ERICK OMONDI",
+      "positionId": "member_national_assembly",
+      "positionName": "Member of National Assembly",
+      "scopeLevel": "constituency",
+      "location": "Langata Constituency",
+      "odds": 3.1
+    },
+    {
+      "id": "mp-kisumu-central-swagga",
+      "name": "SWAGGA",
+      "positionId": "member_national_assembly",
+      "positionName": "Member of National Assembly",
+      "scopeLevel": "constituency",
+      "location": "Kisumu Central Constituency",
+      "odds": 3.3
+    },
+    {
+      "id": "mp-karachuonyo-jeff",
+      "name": "JEFF ONGORO",
+      "positionId": "member_national_assembly",
+      "positionName": "Member of National Assembly",
+      "scopeLevel": "constituency",
+      "location": "Karachuonyo Constituency",
+      "odds": 3.2
+    },
+    {
+      "id": "mp-karachuonyo-adipo",
+      "name": "ADIPO OKUOMO",
+      "positionId": "member_national_assembly",
+      "positionName": "Member of National Assembly",
+      "scopeLevel": "constituency",
+      "location": "Karachuonyo Constituency",
+      "odds": 3.2
+    },
+    {
+      "id": "mp-karachuonyo-abdul",
+      "name": "TING'A MALO ABDUL",
+      "positionId": "member_national_assembly",
+      "positionName": "Member of National Assembly",
+      "scopeLevel": "constituency",
+      "location": "Karachuonyo Constituency",
+      "odds": 3.2
+    },
+    {
+      "id": "gov-mombasa-hassan-omar",
+      "name": "HASSAN OMAR",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Mombasa County",
+      "odds": 3.2,
+      "reportStatus": "declared_aspirant"
+    },
+    {
+      "id": "gov-nairobi-ronald-karauri",
+      "name": "RONALD KARAURI",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Nairobi City County",
+      "odds": 3.2,
+      "reportStatus": "declared_aspirant"
+    },
+    {
+      "id": "gov-nairobi-babu-owino",
+      "name": "BABU OWINO",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Nairobi City County",
+      "odds": 3.4,
+      "reportStatus": "potential_aspirant"
+    },
+    {
+      "id": "gov-kisumu-rozaah-buyu",
+      "name": "ROZAAH BUYU",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Kisumu County",
+      "odds": 3.1,
+      "reportStatus": "declared_aspirant"
+    },
+    {
+      "id": "gov-kakamega-elsie-muhanda",
+      "name": "ELSIE MUHANDA",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Kakamega County",
+      "odds": 3.2,
+      "reportStatus": "declared_aspirant"
+    },
+    {
+      "id": "gov-kakamega-william-oduol",
+      "name": "WILLIAM ODUOL",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Kakamega County",
+      "odds": 3.7,
+      "reportStatus": "older_report_verify_before_use",
+      "verificationNote": "Named in an older Nation report; verify this name and current status."
+    },
+    {
+      "id": "gov-kakamega-david-ochieng",
+      "name": "DAVID OCHIENG",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Kakamega County",
+      "odds": 3.7,
+      "reportStatus": "older_report_verify_before_use",
+      "verificationNote": "Named in an older Nation report; verify this name and current status."
+    },
+    {
+      "id": "gov-kakamega-nicholas-gumbo",
+      "name": "NICHOLAS GUMBO",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Kakamega County",
+      "odds": 3.7,
+      "reportStatus": "older_report_verify_before_use",
+      "verificationNote": "Named in an older Nation report; verify this name and current status."
+    },
+    {
+      "id": "gov-kisii-ezekiel-machogu",
+      "name": "EZEKIEL MACHOGU",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Kisii County",
+      "odds": 3.2,
+      "reportStatus": "declared_challenger"
+    },
+    {
+      "id": "gov-kisii-richard-onwonka",
+      "name": "RICHARD ONYONKA",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Kisii County",
+      "odds": 3.2,
+      "reportStatus": "declared_challenger"
+    },
+    {
+      "id": "gov-kisii-omingo-magara",
+      "name": "OMINGO MAGARA",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Kisii County",
+      "odds": 3.4,
+      "reportStatus": "declared_challenger"
+    },
+    {
+      "id": "gov-bungoma-jennifer-mbatiany",
+      "name": "JENNIFER MBATIANY",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Bungoma County",
+      "odds": 3.2,
+      "reportStatus": "declared_aspirant"
+    },
+    {
+      "id": "gov-kajiado-martin-moshisho",
+      "name": "MARTIN MOSHISHO",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Kajiado County",
+      "odds": 3.2,
+      "reportStatus": "declared_aspirant"
+    },
+    {
+      "id": "gov-elgeyo-marakwet-cheserek",
+      "name": "PROF. CHESEREK",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Elgeyo Marakwet County",
+      "odds": 3.2,
+      "reportStatus": "declared_aspirant"
+    },
+    {
+      "id": "gov-elgeyo-marakwet-timothy-bosire",
+      "name": "TIMOTHY BOSIRE",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Elgeyo Marakwet County",
+      "odds": 3.7,
+      "reportStatus": "reported_name_verify_before_use",
+      "verificationNote": "Source wording for the latter names is muddled; verify this name and status."
+    },
+    {
+      "id": "gov-elgeyo-marakwet-samson-okioma",
+      "name": "SAMSON MWANCHA OKIOMA",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Elgeyo Marakwet County",
+      "odds": 3.7,
+      "reportStatus": "reported_name_verify_before_use",
+      "verificationNote": "Source wording for the latter names is muddled; verify this name and status."
+    },
+    {
+      "id": "gov-elgeyo-marakwet-walter-ntambati",
+      "name": "WALTER NTAMBATI",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Elgeyo Marakwet County",
+      "odds": 3.7,
+      "reportStatus": "reported_name_verify_before_use",
+      "verificationNote": "Source wording for the latter names is muddled; verify this name and status."
+    },
+    {
+      "id": "gov-nandi-yutila-mitei",
+      "name": "DR YUTILA CHEBOTIP MITEI",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Nandi County",
+      "odds": 3.2,
+      "reportStatus": "declared_aspirant"
+    },
+    {
+      "id": "gov-isiolo-fatuma-dullo",
+      "name": "FATUMA DULLO",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Isiolo County",
+      "odds": 3.2,
+      "reportStatus": "declared_aspirant"
+    },
+    {
+      "id": "gov-garissa-abdul-haji",
+      "name": "ABDUL HAJI",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Garissa County",
+      "odds": 3.2,
+      "reportStatus": "endorsed_successor",
+      "verificationNote": "Endorsed by Governor Jama; official candidacy was not reported."
+    },
+    {
+      "id": "gov-taita-taveta-granton-samboja",
+      "name": "GRANTON SAMBOJA",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Taita Taveta County",
+      "odds": 3.2,
+      "reportStatus": "reported_aspirant"
+    },
+    {
+      "id": "gov-kiambu-alice-nganga",
+      "name": "ALICE NG'ANG'A",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Kiambu County",
+      "odds": 3.2,
+      "reportStatus": "uda_ticket_applicant"
+    },
+    {
+      "id": "gov-kiambu-kimani-waceke",
+      "name": "KIMANI WACEKE",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Kiambu County",
+      "odds": 3.2,
+      "reportStatus": "uda_ticket_applicant"
+    },
+    {
+      "id": "gov-kiambu-robert-ndirangu",
+      "name": "ROBERT NDIRANGU",
+      "positionId": "governor",
+      "positionName": "Governor",
+      "scopeLevel": "county",
+      "location": "Kiambu County",
+      "odds": 3.2,
+      "reportStatus": "uda_ticket_applicant"
+    },
+    {
+      "id": "sen-muranga-wa-iria",
+      "name": "WA IRIA",
+      "positionId": "senator",
+      "positionName": "Senator",
+      "scopeLevel": "county",
+      "location": "Murang'a County",
+      "odds": 3.2,
+      "reportStatus": "declared_aspirant"
+    },
+    {
+      "id": "sen-muranga-joe-nyutu",
+      "name": "JOE NYUTU",
+      "positionId": "senator",
+      "positionName": "Senator",
+      "scopeLevel": "county",
+      "location": "Murang'a County",
+      "odds": 3.2,
+      "reportStatus": "incumbent_reported_to_face_challenger"
+    },
+    {
+      "id": "sen-garissa-nathif-jama",
+      "name": "NATHIF JAMA",
+      "positionId": "senator",
+      "positionName": "Senator",
+      "scopeLevel": "county",
+      "location": "Garissa County",
+      "odds": 3.2,
+      "reportStatus": "declared_aspirant"
+    }
+  ],
+  "note": "Snapshot of reported 2027 aspirants and illustrative scenarios compiled 20 December 2026 from the supplied press-report summary. Names and odds are not official nominations, polling, or forecasts; aspirants may drop out or change parties, and some reported names require verification."
+}

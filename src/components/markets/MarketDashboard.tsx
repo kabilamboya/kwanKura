@@ -30,10 +30,10 @@ export function MarketDashboard({ balance, selections, onSelect, onRemove, onPla
   }), [filter]);
 
   return (
-    <Page title="Build your ticket." description="Pick one candidate in each category. One or more picks are handled automatically; all names and odds are illustrative demo data, not official nominations or forecasts.">
+    <Page title="Build your ticket." description="Choose one outcome in each category. Names and odds are illustrative and are not official nominations, polling, or forecasts.">
       <div className="stats">
         <div className="stat"><span>Election focus</span><strong>Kenya 2027</strong><small>General Election</small></div>
-        <div className="stat"><span>Demo markets</span><strong>{markets.length}</strong><small>Illustrative scenarios</small></div>
+        <div className="stat"><span>Illustrative markets</span><strong>{markets.length}</strong><small>Simulated scenarios</small></div>
         <div className="stat"><span>Virtual wallet</span><strong>KES {balance.toFixed(2)}</strong><small>No monetary value</small></div>
       </div>
 
@@ -66,7 +66,7 @@ export function MarketDashboard({ balance, selections, onSelect, onRemove, onPla
       </div>
 
       <div className="panel bottom-banner">
-        <div><strong>Election coverage &amp; results</strong><p className="muted">No official 2027 results are available in this prototype. Coverage and results remain separate from simulated markets.</p></div>
+        <div><strong>Election coverage &amp; results</strong><p className="muted">No official 2027 results are available. Coverage and results remain separate from simulated markets.</p></div>
         <Link className="secondary-btn" to="/coverage">Explore coverage →</Link>
       </div>
     </Page>

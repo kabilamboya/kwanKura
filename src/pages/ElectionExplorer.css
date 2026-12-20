@@ -19,7 +19,6 @@
 .election-explorer .eyebrow { color: var(--ee-accent); text-transform: uppercase; font-size: 11px; font-weight: 800; letter-spacing: 1.8px; }
 .election-explorer .muted { color: var(--ee-muted); }
 .election-explorer .accent { color: var(--ee-accent); }
-.election-explorer .demo-banner { background: #292719; color: #ffd06a; border: 1px solid #6b5526; border-radius: 9px; padding: 13px 16px; margin: 20px 0; font-size: 13px; }
 .election-explorer .cards, .election-explorer .election-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 20px 0; }
 .election-explorer .card, .election-explorer .election-card { background: var(--ee-surface); border: 1px solid var(--ee-border); border-radius: 12px; padding: 20px; min-width: 0; }
 .election-explorer .card:hover, .election-explorer .election-card:hover { border-color: #287c70; }

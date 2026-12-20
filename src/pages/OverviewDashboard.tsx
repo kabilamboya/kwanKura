@@ -34,13 +34,13 @@ const positionStats = positions.map((position) => ({
 }));
 const maxScenarios = Math.max(...positionStats.map(({ candidateScenarios }) => candidateScenarios), 1);
 const topMarkets = [...markets].sort((a, b) => b.outcomes.length - a.outcomes.length).slice(0, 4);
-const demoCandidates = markets.flatMap((market) => market.outcomes.map((outcome) => ({
+const marketCandidates = markets.flatMap((market) => market.outcomes.map((outcome) => ({
   ...outcome,
   market: market.title,
   location: market.location,
   category: market.betCategory ?? market.category,
 })));
-const shortestOddsCandidate = [...demoCandidates].sort((a, b) => a.odds - b.odds)[0];
+const shortestOddsCandidate = [...marketCandidates].sort((a, b) => a.odds - b.odds)[0];
 const openMarkets = markets.filter((market) => market.status === 'Open').length;
 const totalCandidateScenarios = markets.reduce((total, market) => total + market.outcomes.length, 0);
 const candidateSubmissionKey = 'kwankura-candidate-submissions-v1';
@@ -71,19 +71,19 @@ export function OverviewDashboard() {
         <div>
           <span className="eyebrow">KWANKURA / KENYA 2027</span>
           <h1>Election overview</h1>
-          <p>One place to explore the electoral landscape, demo markets, and verified results as they become available.</p>
+          <p>One place to explore the electoral landscape, illustrative scenarios, and verified results as they become available.</p>
         </div>
         <Link className="overview-action" to="/elections">Explore elections <ArrowRight size={16} /></Link>
       </header>
 
       <div className="overview-data-note" role="note">
         <CircleHelp size={17} />
-        <span><strong>Data integrity:</strong> Candidate examples and odds are illustrative demo data, not confirmed nominations. No 2027 vote totals are loaded; market activity is not a poll.</span>
+        <span><strong>Data integrity:</strong> Candidate examples and odds are illustrative, not confirmed nominations. No 2027 vote totals are loaded; market activity is not a poll.</span>
       </div>
 
       <div className="overview-kpis" aria-label="Election overview metrics">
         <article className="overview-kpi"><span><Vote size={16} /> Elective positions</span><strong>{positions.length}</strong><small>Across the national ballot</small></article>
-        <article className="overview-kpi"><span><BarChart3 size={16} /> Demo election markets</span><strong>{markets.length}</strong><small>{openMarkets} open · simulated only</small></article>
+        <article className="overview-kpi"><span><BarChart3 size={16} /> Illustrative markets</span><strong>{markets.length}</strong><small>{openMarkets} open · simulated only</small></article>
         <article className="overview-kpi"><span><Users size={16} /> Candidate examples</span><strong>{totalCandidateScenarios}</strong><small>Illustrative outcomes, not confirmed nominees</small></article>
         <article className="overview-kpi"><span><Vote size={16} /> Counties</span><strong>{counties.length}</strong><small>Historical electoral geography</small></article>
       </div>
@@ -101,7 +101,7 @@ export function OverviewDashboard() {
               </div>
             ))}
           </div>
-          <div className="overview-chart-footnote">This chart measures demo-market coverage only—not candidate registrations, polling, or votes.</div>
+          <div className="overview-chart-footnote">This chart measures configured illustrative scenarios only—not candidate registrations, polling, or votes.</div>
         </article>
 
         <article className="panel overview-panel overview-results-panel">
@@ -115,7 +115,7 @@ export function OverviewDashboard() {
         </article>
 
         <article className="panel overview-panel">
-          <div className="overview-panel-heading"><div><span className="eyebrow">TOP ELECTIONS</span><h2>Most demo outcomes</h2></div><span className="overview-tag">MARKET COVERAGE</span></div>
+          <div className="overview-panel-heading"><div><span className="eyebrow">TOP ELECTIONS</span><h2>Most listed outcomes</h2></div><span className="overview-tag">SCENARIO COVERAGE</span></div>
           <p className="overview-caption">Ranked by the number of illustrative outcomes in each market, not public support.</p>
           <div className="top-election-list">
             {topMarkets.map((market, index) => (
@@ -126,13 +126,13 @@ export function OverviewDashboard() {
               </div>
             ))}
           </div>
-          <Link className="overview-inline-link" to="/">Browse demo markets <ArrowRight size={14} /></Link>
+          <Link className="overview-inline-link" to="/">Browse illustrative markets <ArrowRight size={14} /></Link>
         </article>
 
         <article className="panel overview-panel">
-          <div className="overview-panel-heading"><div><span className="eyebrow">CANDIDATE SNAPSHOT</span><h2>Demo odds leader</h2></div><span className="overview-tag">NOT A POLL</span></div>
+          <div className="overview-panel-heading"><div><span className="eyebrow">CANDIDATE SNAPSHOT</span><h2>Lowest listed odds</h2></div><span className="overview-tag">NOT A POLL</span></div>
           <p className="overview-caption">Lowest simulated odds among the current illustrative market outcomes.</p>
-          <div className="candidate-highlight"><div className="candidate-avatar">{shortestOddsCandidate.label.slice(-1)}</div><div><strong>{shortestOddsCandidate.label}</strong><span>{shortestOddsCandidate.category} · {shortestOddsCandidate.location}</span></div><b>{shortestOddsCandidate.odds.toFixed(2)}<small>demo odds</small></b></div>
+          <div className="candidate-highlight"><div className="candidate-avatar">{shortestOddsCandidate.label.slice(-1)}</div><div><strong>{shortestOddsCandidate.label}</strong><span>{shortestOddsCandidate.category} · {shortestOddsCandidate.location}</span></div><b>{shortestOddsCandidate.odds.toFixed(2)}<small>simulated odds</small></b></div>
           <div className="candidate-votes-note"><Vote size={16} /><span>Votes: <strong>not available</strong> — no verified candidates or result records are loaded.</span></div>
         </article>
 
@@ -154,7 +154,7 @@ export function OverviewDashboard() {
           <div className="overview-panel-heading"><div><span className="eyebrow">DATA STATUS</span><h2>What’s available</h2></div></div>
           <div className="data-status-list">
             <div><span className="data-status-dot available" /><span>Electoral geography</span><strong>Available</strong></div>
-            <div><span className="data-status-dot demo" /><span>Demo markets</span><strong>Simulated</strong></div>
+            <div><span className="data-status-dot simulated" /><span>Illustrative markets</span><strong>Simulated</strong></div>
             <div><span className="data-status-dot pending" /><span>Verified candidates</span><strong>Pending</strong></div>
             <div><span className="data-status-dot pending" /><span>Official vote totals</span><strong>Not reported</strong></div>
           </div>

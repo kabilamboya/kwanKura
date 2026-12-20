@@ -19,7 +19,7 @@ export function BetSlip({ selections, balance, onRemove, onPlace, onSave }: { se
 	return (
 		<section className="panel betslip" aria-label="Virtual prediction slip">
 			<div className="section-heading"><h2>Bet slip</h2><span className="pill green">VIRTUAL</span></div>
-			<p className="muted">Available demo balance</p>
+			<p className="muted">Available virtual balance</p>
 			<div className="balance">KES {balance.toFixed(2)}</div>
 			<div className="ticket-type" aria-live="polite">{selections.length ? `${selections.length} pick${selections.length === 1 ? '' : 's'} on this ticket` : 'No picks yet'}</div>
 			{selections.length ? (

@@ -16,7 +16,7 @@ export function MarketCard({ market, onSelect, selected }: { market: Market; onS
 					);
 				})}
 			</div>
-			<small className="market-odds-note">Simulated odds for prototype demonstration only · Not polling</small>
+			<small className="market-odds-note">Illustrative simulated odds · Not polling or a forecast</small>
 		</article>
 	);
 }

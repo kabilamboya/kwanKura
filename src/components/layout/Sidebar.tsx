@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
-import { BarChart3, ChevronLeft, ChevronRight, History, House, LayoutDashboard, Newspaper, UserPlus, UserRound, Wallet } from 'lucide-react';
+import { BarChart3, ChevronLeft, ChevronRight, House, Map, Newspaper } from 'lucide-react';
 
-const bettingLinks = [
-	{ to: '/dashboard', label: 'Overview', icon: LayoutDashboard },
-	{ to: '/', label: 'Betting dashboard', icon: House, end: true },
+const primaryLinks = [
+	{ to: '/overview', label: 'Overview', icon: House },
+	{ to: '/elections', label: 'Election explorer', icon: Map },
 ];
 
 const informationLinks = [
@@ -12,19 +12,11 @@ const informationLinks = [
 	{ to: '/results', label: 'Results', icon: BarChart3 },
 ];
 
-const profileLinks = [
-	{ to: '/candidate-submission', label: 'Add candidate', icon: UserPlus },
-	{ to: '/profile', label: 'My bets', icon: History },
-	{ to: '/wallet', label: 'Wallet', icon: Wallet },
-	{ to: '/history', label: 'History', icon: History },
-];
-
-function NavigationLinks({ links }: { links: typeof bettingLinks | typeof informationLinks | typeof profileLinks }) {
-	return links.map(({ to, label, icon: Icon, ...options }) => (
+function NavigationLinks({ links }: { links: Array<{ to: string; label: string; icon: typeof House }> }) {
+	return links.map(({ to, label, icon: Icon }) => (
 		<NavLink
 			key={to}
 			to={to}
-			end={'end' in options ? options.end : false}
 			className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
 			title={label}
 			aria-label={label}
@@ -35,7 +27,7 @@ function NavigationLinks({ links }: { links: typeof bettingLinks | typeof inform
 	));
 }
 
-export function Sidebar({ demoUser }: { demoUser: string | null }) {
+export function Sidebar() {
 	const [isCollapsed, setIsCollapsed] = useState(() => {
 		try { return window.localStorage.getItem('kwankura-sidebar-collapsed') === 'true'; } catch { return false; }
 	});
@@ -55,38 +47,16 @@ export function Sidebar({ demoUser }: { demoUser: string | null }) {
 			>
 				{isCollapsed ? <ChevronRight size={16} /> : <ChevronLeft size={16} />}
 			</button>
-			<Link to="/" className="brand" aria-label="KwanKura betting dashboard home">
+			<Link to="/overview" className="brand" aria-label="KwanKura election information home">
 				<span className="brand-icon">◆</span>
-				<div className="brand-copy"><strong>KwanKura</strong><small>KENYA 2027 · DEMO</small></div>
+				<div className="brand-copy"><strong>KwanKura</strong><small>KENYA 2027</small></div>
 			</Link>
-			<nav aria-label="Betting navigation"><NavigationLinks links={bettingLinks} /></nav>
-			<nav aria-label="Account navigation">
-				{demoUser ? (
-					<div className="profile-navigation">
-						<div className="profile-heading" role="heading" aria-level={2}>
-							<UserRound size={18} aria-hidden="true" /><span className="nav-label">Demo profile</span>
-						</div>
-						<div className="profile-submenu" aria-label="Demo profile subcategories">
-							<NavigationLinks links={profileLinks} />
-						</div>
-					</div>
-				) : (
-					<NavLink
-						to="/login"
-						className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
-						title="Sign in"
-						aria-label="Sign in"
-						data-label="Sign in"
-					>
-						<UserRound size={18} aria-hidden="true" /><span className="nav-label">Sign in</span>
-					</NavLink>
-				)}
-			</nav>
+			<nav aria-label="Primary navigation"><NavigationLinks links={primaryLinks} /></nav>
 			<div className="sidebar-secondary">
 				<span className="sidebar-group-label">ELECTION INFO</span>
 				<nav aria-label="Election information"><NavigationLinks links={informationLinks} /></nav>
 			</div>
-			<div className="sidebar-footer"><span className="online-dot" /><span className="footer-copy">Virtual simulation only</span></div>
+			<div className="sidebar-footer"><span className="online-dot" /><span className="footer-copy">Independent information</span></div>
 		</aside>
 	);
 }
